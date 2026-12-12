@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "UrchinFactory", "verts": 61607, "edges": 130596, "faces": 70848, "tris": 0, "quads": 70848, "ngons": 0, "non_manifold_edges": 22200, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 0, "modifiers": [], "cage_faces": 70848, "cage_tris": 0, "cage_quads": 70848, "cage_ngons": 0, "subsurf_levels": 0}]}

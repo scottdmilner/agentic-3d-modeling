@@ -1,0 +1,334 @@
+{
+ "gt_flow": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T152427Z_flow_gt",
+ "stages": {
+  "attempt0": {
+   "all": {
+    "n": 60,
+    "high_valence_frac": {
+     "n": 21,
+     "mean": 0.011,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 21,
+     "mean": 13.0251,
+     "median": 0.0
+    },
+    "betti_norm_l1": {
+     "n": 21,
+     "mean": 10.9615,
+     "median": 0.9375
+    },
+    "fscore_1_ty": {
+     "n": 21,
+     "mean": 0.3123,
+     "median": 0.2131
+    },
+    "fscore_2_ty": {
+     "n": 21,
+     "mean": 0.4859,
+     "median": 0.3858
+    },
+    "normal_consistency_ty": {
+     "n": 21,
+     "mean": 0.6598,
+     "median": 0.7183
+    },
+    "non_manifold_frac": {
+     "n": 21,
+     "mean": 0.055,
+     "median": 0.0105
+    },
+    "closed_parts_frac": {
+     "n": 21,
+     "mean": 0.6288,
+     "median": 0.8545
+    },
+    "self_intersect_face_frac": {
+     "n": 18,
+     "mean": 0.0381,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "organic": {
+    "n": 30,
+    "high_valence_frac": {
+     "n": 10,
+     "mean": 0.0102,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 10,
+     "mean": 10.1574,
+     "median": 0.0
+    },
+    "betti_norm_l1": {
+     "n": 10,
+     "mean": 1.9769,
+     "median": 0.9994
+    },
+    "fscore_1_ty": {
+     "n": 10,
+     "mean": 0.2453,
+     "median": 0.1675
+    },
+    "fscore_2_ty": {
+     "n": 10,
+     "mean": 0.4373,
+     "median": 0.3364
+    },
+    "normal_consistency_ty": {
+     "n": 10,
+     "mean": 0.5875,
+     "median": 0.531
+    },
+    "non_manifold_frac": {
+     "n": 10,
+     "mean": 0.0606,
+     "median": 0.0098
+    },
+    "closed_parts_frac": {
+     "n": 10,
+     "mean": 0.657,
+     "median": 0.882
+    },
+    "self_intersect_face_frac": {
+     "n": 8,
+     "mean": 0.0111,
+     "median": 0.001
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "manufactured": {
+    "n": 30,
+    "high_valence_frac": {
+     "n": 11,
+     "mean": 0.0117,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 11,
+     "mean": 15.6321,
+     "median": 6.7315
+    },
+    "betti_norm_l1": {
+     "n": 11,
+     "mean": 19.1294,
+     "median": 0.8267
+    },
+    "fscore_1_ty": {
+     "n": 11,
+     "mean": 0.3731,
+     "median": 0.2874
+    },
+    "fscore_2_ty": {
+     "n": 11,
+     "mean": 0.53,
+     "median": 0.4972
+    },
+    "normal_consistency_ty": {
+     "n": 11,
+     "mean": 0.7256,
+     "median": 0.7928
+    },
+    "non_manifold_frac": {
+     "n": 11,
+     "mean": 0.0498,
+     "median": 0.0105
+    },
+    "closed_parts_frac": {
+     "n": 11,
+     "mean": 0.6032,
+     "median": 0.8333
+    },
+    "self_intersect_face_frac": {
+     "n": 10,
+     "mean": 0.0597,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   }
+  },
+  "iter0": {
+   "all": {
+    "n": 60,
+    "high_valence_frac": {
+     "n": 56,
+     "mean": 0.0105,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 56,
+     "mean": 17.4418,
+     "median": 0.2199
+    },
+    "betti_norm_l1": {
+     "n": 56,
+     "mean": 115.0013,
+     "median": 0.9175
+    },
+    "fscore_1_ty": {
+     "n": 56,
+     "mean": 0.2637,
+     "median": 0.2166
+    },
+    "fscore_2_ty": {
+     "n": 56,
+     "mean": 0.4411,
+     "median": 0.4086
+    },
+    "normal_consistency_ty": {
+     "n": 56,
+     "mean": 0.6466,
+     "median": 0.6297
+    },
+    "non_manifold_frac": {
+     "n": 56,
+     "mean": 0.0437,
+     "median": 0.0041
+    },
+    "closed_parts_frac": {
+     "n": 56,
+     "mean": 0.6758,
+     "median": 0.9832
+    },
+    "self_intersect_face_frac": {
+     "n": 48,
+     "mean": 0.0262,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 56,
+     "mean": 0.8827,
+     "median": 0.8771
+    },
+    "dinov3_clay": {
+     "n": 56,
+     "mean": 0.6182,
+     "median": 0.6221
+    }
+   },
+   "organic": {
+    "n": 30,
+    "high_valence_frac": {
+     "n": 27,
+     "mean": 0.0083,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 27,
+     "mean": 16.8184,
+     "median": 0.0
+    },
+    "betti_norm_l1": {
+     "n": 27,
+     "mean": 146.9985,
+     "median": 0.926
+    },
+    "fscore_1_ty": {
+     "n": 27,
+     "mean": 0.2327,
+     "median": 0.1989
+    },
+    "fscore_2_ty": {
+     "n": 27,
+     "mean": 0.4065,
+     "median": 0.3858
+    },
+    "normal_consistency_ty": {
+     "n": 27,
+     "mean": 0.627,
+     "median": 0.5674
+    },
+    "non_manifold_frac": {
+     "n": 27,
+     "mean": 0.0556,
+     "median": 0.0005
+    },
+    "closed_parts_frac": {
+     "n": 27,
+     "mean": 0.6269,
+     "median": 0.9968
+    },
+    "self_intersect_face_frac": {
+     "n": 22,
+     "mean": 0.016,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 27,
+     "mean": 0.8751,
+     "median": 0.8751
+    },
+    "dinov3_clay": {
+     "n": 27,
+     "mean": 0.6009,
+     "median": 0.6253
+    }
+   },
+   "manufactured": {
+    "n": 30,
+    "high_valence_frac": {
+     "n": 29,
+     "mean": 0.0125,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 29,
+     "mean": 18.0222,
+     "median": 8.7227
+    },
+    "betti_norm_l1": {
+     "n": 29,
+     "mean": 85.2108,
+     "median": 0.9091
+    },
+    "fscore_1_ty": {
+     "n": 29,
+     "mean": 0.2925,
+     "median": 0.2438
+    },
+    "fscore_2_ty": {
+     "n": 29,
+     "mean": 0.4733,
+     "median": 0.4516
+    },
+    "normal_consistency_ty": {
+     "n": 29,
+     "mean": 0.665,
+     "median": 0.6877
+    },
+    "non_manifold_frac": {
+     "n": 29,
+     "mean": 0.0325,
+     "median": 0.0056
+    },
+    "closed_parts_frac": {
+     "n": 29,
+     "mean": 0.7214,
+     "median": 0.9796
+    },
+    "self_intersect_face_frac": {
+     "n": 26,
+     "mean": 0.0348,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 29,
+     "mean": 0.8898,
+     "median": 0.8853
+    },
+    "dinov3_clay": {
+     "n": 29,
+     "mean": 0.6344,
+     "median": 0.6212
+    }
+   }
+  }
+ },
+ "clay_gt": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T180414Z_clay_gt"
+}

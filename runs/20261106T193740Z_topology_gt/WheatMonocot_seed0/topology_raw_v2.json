@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "WheatMonocotFactory", "verts": 51933, "edges": 122161, "faces": 70460, "tris": 42643, "quads": 27813, "ngons": 4, "non_manifold_edges": 5044, "boundary_edges": 4995, "loose_parts": 126, "closed_parts": 106, "modifiers": [], "cage_faces": 70460, "cage_tris": 42643, "cage_quads": 27813, "cage_ngons": 4, "subsurf_levels": 0}]}

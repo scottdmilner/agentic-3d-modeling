@@ -1,0 +1,7 @@
+instance,group,reliable,floating0,floating1,parts0,parts1,islands0,islands1,pen0,pen1,buried0,buried1,faces0,faces1,d_cd_trueyaw,d_cd_yawmin,d_siglip2,d_dinov3,d_siglip2_centered,d_dinov3_centered,mechanism,flag_defect_up_shape_down
+Auger_seed0,manufactured,True,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,93672,70592,0.002782,-0.00019,0.019384,0.054558,0.019323,0.054496,no_floating_at_iter0,False
+FlyingBird_seed0,organic,True,0.0,0.0,145.0,159.0,1.0,1.0,0.0,0.0,0.0,0.0,7950,8678,-0.001873,-0.003416,-0.001053,0.047605,-0.001375,0.047606,no_floating_at_iter0,False
+FruitBlackberry_seed0,organic,True,13.0,0.0,297.0,364.0,14.0,1.0,0.5387,0.5247,0.4764,0.7468,80566,81365,-0.00064,-0.000882,-0.058243,-0.116502,-0.057516,-0.116766,sunk,False
+LeafPalmPlant_seed0,organic,True,0.0,0.0,36.0,4.0,2.0,1.0,0.0,0.0,0.0,0.0007,81936,13068,-0.006876,-0.004047,0.079353,0.075286,0.079822,0.075304,no_floating_at_iter0,False
+MushroomGrowth_seed0,organic,True,0.0,0.0,50.0,62.0,1.0,1.0,0.98,0.9839,0.0352,0.0961,7584,10704,-0.006483,-0.004425,-0.033741,-0.02921,-0.033618,-0.029163,no_floating_at_iter0,False
+Shirt_seed0,manufactured,True,0.0,0.0,4.0,2.0,1.0,1.0,0.0,0.0,0.0,0.0,50784,46368,-0.000384,-0.003065,-0.004087,0.005719,-0.004021,0.00576,no_floating_at_iter0,False

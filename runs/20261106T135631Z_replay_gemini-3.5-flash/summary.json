@@ -1,0 +1,83 @@
+{
+  "model": "gemini-3.5-flash",
+  "settings": {
+    "text_to_3D": {
+      "all": {
+        "n": 212,
+        "exec_rate": 0.4623,
+        "cd_yawmin_mean_cond": 0.0675,
+        "cd_yawmin_median_cond": 0.0335,
+        "cd_mean_cond": 0.0799
+      },
+      "reliable": {
+        "n": 191,
+        "exec_rate": 0.4712,
+        "cd_yawmin_mean_cond": 0.0681,
+        "cd_yawmin_median_cond": 0.0335,
+        "cd_mean_cond": 0.077
+      },
+      "organic_reliable": {
+        "n": 95,
+        "exec_rate": 0.4632,
+        "cd_yawmin_mean_cond": 0.0401,
+        "cd_yawmin_median_cond": 0.027,
+        "cd_mean_cond": 0.0501
+      },
+      "manufactured_reliable": {
+        "n": 96,
+        "exec_rate": 0.4792,
+        "cd_yawmin_mean_cond": 0.0943,
+        "cd_yawmin_median_cond": 0.0414,
+        "cd_mean_cond": 0.1022
+      },
+      "chamfer_tool_summary": [
+        "=== shape Chamfer \u2014 text_to_3D ===",
+        "  Instances:                212",
+        "  Generated GLBs loaded:    97",
+        "  CD             cond=   0.0799  pen=   0.5076",
+        "  CD (yaw-min)   cond=   0.0675  pen=   0.5019",
+        "  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261106T135631Z_replay_gemini-3.5-flash/text_to_3D/_metrics/shape_chamfer.json"
+      ]
+    },
+    "text_to_3D_visual_feedback_v0": {
+      "all": {
+        "n": 75,
+        "exec_rate": 1.0,
+        "cd_yawmin_mean_cond": 0.0667,
+        "cd_yawmin_median_cond": 0.0319,
+        "cd_mean_cond": 0.0779
+      },
+      "reliable": {
+        "n": 69,
+        "exec_rate": 1.0,
+        "cd_yawmin_mean_cond": 0.0682,
+        "cd_yawmin_median_cond": 0.0319,
+        "cd_mean_cond": 0.08
+      },
+      "organic_reliable": {
+        "n": 31,
+        "exec_rate": 1.0,
+        "cd_yawmin_mean_cond": 0.0425,
+        "cd_yawmin_median_cond": 0.0289,
+        "cd_mean_cond": 0.0547
+      },
+      "manufactured_reliable": {
+        "n": 38,
+        "exec_rate": 1.0,
+        "cd_yawmin_mean_cond": 0.0891,
+        "cd_yawmin_median_cond": 0.036,
+        "cd_mean_cond": 0.1007
+      },
+      "chamfer_tool_summary": [
+        "=== shape Chamfer \u2014 text_to_3D_visual_feedback_v0 ===",
+        "  Instances:                75",
+        "  Generated GLBs loaded:    75",
+        "  CD             cond=   0.0779  pen=   0.0779",
+        "  CD (yaw-min)   cond=   0.0667  pen=   0.0667",
+        "  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261106T135631Z_replay_gemini-3.5-flash/text_to_3D_visual_feedback_v0/_metrics/shape_chamfer.json"
+      ]
+    }
+  },
+  "blender": "/Users/milner/Documents/VSCode/CS329Z/project/harness/bin/blender5",
+  "started_utc": "2026-11-06T13:56:31+00:00"
+}

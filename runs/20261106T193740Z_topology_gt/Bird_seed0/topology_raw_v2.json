@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BirdFactory_codex", "verts": 48255, "edges": 94720, "faces": 46622, "tris": 104, "quads": 46518, "ngons": 0, "non_manifold_edges": 3576, "boundary_edges": 3376, "loose_parts": 145, "closed_parts": 76, "modifiers": [], "cage_faces": 46622, "cage_tris": 104, "cage_quads": 46518, "cage_ngons": 0, "subsurf_levels": 0}]}

@@ -1,0 +1,207 @@
+exec(compile(__import__("base64").b64decode("IiIiVDMgbW9kZWxpbmcgaGVscGVycyBmb3IgQmxlbmRlciA1LjAgKGJweSwgYm1lc2gsIG1hdGh1dGlscyBvbmx5KS4KClByZXBlbmRlZCB0byBldmVyeSBjcmVhdG9yIHNjcmlwdCBpbiB0aGUgQjErVDMgY29uZGl0aW9uIGFzIG9uZSBsaW5lIChzZWUgcnVuX2xvb3AucHkgYGhlbHBlcnM6YCksIHNvIHRoZSBzYXZlZApzY3JpcHQgc3RheXMgc2VsZi1jb250YWluZWQuIERvY3VtZW50ZWQgZm9yIHRoZSBtb2RlbCBpbiBoYXJuZXNzL2xvb3AvcHJvbXB0cy90M19oZWxwZXJzX2RvYy50eHQ7IGtlZXAgdGhlIHR3byBpbgpzeW5jLiBFdmVyeSBoZWxwZXIgYnVpbGRzIHF1YWQgdG9wb2xvZ3kgYW5kIHJldHVybnMgdGhlIGJweSBvYmplY3QgaXQgbWFkZSBvciBjaGFuZ2VkLgoKTm90aGluZyBoZXJlIHJlYWRzIGFueXRoaW5nIGJ1dCB0aGUgc2NlbmUgdGhlIHNjcmlwdCBpdHNlbGYgYnVpbHQgKG5vIGdyb3VuZCB0cnV0aCwgbm8gZmlsZXMpLgoiIiIKCmltcG9ydCBtYXRoCgppbXBvcnQgYm1lc2gKaW1wb3J0IGJweQpmcm9tIG1hdGh1dGlscyBpbXBvcnQgTWF0cml4LCBWZWN0b3IKZnJvbSBtYXRodXRpbHMuYnZodHJlZSBpbXBvcnQgQlZIVHJlZQoKX19hbGxfXyA9IFsiYm94IiwgImV4dHJ1ZGVfZmFjZXMiLCAiaW5zZXRfZmFjZXMiLCAibGF0aGUiLCAic3dlZXAiLCAiYXR0YWNoIiwgInVuaW9uIiwgIm1pcnJvciIsICJzbW9vdGgiLCAiYmV2ZWwiXQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBpbnRlcm5hbHMKZGVmIF9uZXdfb2JqZWN0KG5hbWUsIGJtLCBsb2NhdGlvbj0oMCwgMCwgMCkpOgogICAgYm1lc2gub3BzLnJlY2FsY19mYWNlX25vcm1hbHMoYm0sIGZhY2VzPWxpc3QoYm0uZmFjZXMpKQogICAgbWUgPSBicHkuZGF0YS5tZXNoZXMubmV3KG5hbWUpCiAgICBibS50b19tZXNoKG1lKQogICAgYm0uZnJlZSgpCiAgICBvYmogPSBicHkuZGF0YS5vYmplY3RzLm5ldyhuYW1lLCBtZSkKICAgIGJweS5jb250ZXh0LmNvbGxlY3Rpb24ub2JqZWN0cy5saW5rKG9iaikKICAgIG9iai5sb2NhdGlvbiA9IFZlY3Rvcihsb2NhdGlvbikKICAgIGJweS5jb250ZXh0LnZpZXdfbGF5ZXIudXBkYXRlKCkKICAgIHJldHVybiBvYmoKCgpkZWYgX2VkaXQob2JqKToKICAgIGJtID0gYm1lc2gubmV3KCkKICAgIGJtLmZyb21fbWVzaChvYmouZGF0YSkKICAgIHJldHVybiBibQoKCmRlZiBfY29tbWl0KG9iaiwgYm0pOgogICAgYm1lc2gub3BzLnJlY2FsY19mYWNlX25vcm1hbHMoYm0sIGZhY2VzPWxpc3QoYm0uZmFjZXMpKQogICAgYm0udG9fbWVzaChvYmouZGF0YSkKICAgIGJtLmZyZWUoKQogICAgb2JqLmRhdGEudXBkYXRlKCkKICAgIGJweS5jb250ZXh0LnZpZXdfbGF5ZXIudXBkYXRlKCkKCgpkZWYgX3N0cmlwX2NhcChibSwgcmluZyk6CiAgICAiIiJDbG9zZSBhIHJpbmcgb2YgYW4gZXZlbiBudW1iZXIgb2YgdmVydGljZXMgd2l0aCBxdWFkcyBqb2luaW5nIG9wcG9zaXRlIHZlcnRpY2VzIChhbGwgcXVhZHMsIDQgdmFsZW5jZS0zCiAgICBwb2xlcykuIEZhbGxzIGJhY2sgdG8gb25lIG4tZ29uIGZvciBvZGQgcmluZ3MuIiIiCiAgICBuID0gbGVuKHJpbmcpCiAgICBpZiBuIDwgNCBvciBuICUgMjoKICAgICAgICByZXR1cm4gW2JtLmZhY2VzLm5ldyhyaW5nKV0KICAgIGZhY2VzID0gW10KICAgIGZvciBpIGluIHJhbmdlKG4gLy8gMiAtIDEpOgogICAgICAgIGZhY2VzLmFwcGVuZChibS5mYWNlcy5uZXcoKHJpbmdbaV0sIHJpbmdbaSArIDFdLCByaW5nW24gLSAyIC0gaV0sIHJpbmdbbiAtIDEgLSBpXSkpKQogICAgcmV0dXJuIGZhY2VzCgoKZGVmIF9sb2NhbF9kaXIob2JqLCBkaXJlY3Rpb24pOgogICAgZCA9IFZlY3RvcihkaXJlY3Rpb24pLm5vcm1hbGl6ZWQoKQogICAgcmV0dXJuIChvYmoubWF0cml4X3dvcmxkLnRvXzN4MygpLmludmVydGVkKCkgQCBkKS5ub3JtYWxpemVkKCkKCgpkZWYgX3NlbGVjdF9mYWNlcyhvYmosIGJtLCBkaXJlY3Rpb24sIHNlbGVjdCwgdG9sPTAuOSk6CiAgICBkID0gX2xvY2FsX2RpcihvYmosIGRpcmVjdGlvbikgaWYgZGlyZWN0aW9uIGlzIG5vdCBOb25lIGVsc2UgTm9uZQogICAgbXcgPSBvYmoubWF0cml4X3dvcmxkCiAgICBvdXQgPSBbXQogICAgZm9yIGYgaW4gYm0uZmFjZXM6CiAgICAgICAgaWYgZCBpcyBub3QgTm9uZSBhbmQgZi5ub3JtYWwuZG90KGQpIDwgdG9sOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIHNlbGVjdCBpcyBub3QgTm9uZSBhbmQgbm90IHNlbGVjdChtdyBAIGYuY2FsY19jZW50ZXJfbWVkaWFuKCkpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIG91dC5hcHBlbmQoZikKICAgIHJldHVybiBvdXQKCgpkZWYgX3dvcmxkX3ZlcnRzKG9iaiwgbGltaXQ9NDAwMCk6CiAgICBkZyA9IGJweS5jb250ZXh0LmV2YWx1YXRlZF9kZXBzZ3JhcGhfZ2V0KCkKICAgIGV2ID0gb2JqLmV2YWx1YXRlZF9nZXQoZGcpCiAgICBtZSA9IGV2LnRvX21lc2goKQogICAgbXcgPSBvYmoubWF0cml4X3dvcmxkCiAgICB2cyA9IFttdyBAIHYuY28gZm9yIHYgaW4gbWUudmVydGljZXNdCiAgICBldi50b19tZXNoX2NsZWFyKCkKICAgIGlmIGxlbih2cykgPiBsaW1pdDoKICAgICAgICBzdGVwID0gbGVuKHZzKSAvIGxpbWl0CiAgICAgICAgdnMgPSBbdnNbaW50KGkgKiBzdGVwKV0gZm9yIGkgaW4gcmFuZ2UobGltaXQpXQogICAgcmV0dXJuIHZzCgoKZGVmIF93b3JsZF9idmgob2JqKToKICAgIGRnID0gYnB5LmNvbnRleHQuZXZhbHVhdGVkX2RlcHNncmFwaF9nZXQoKQogICAgZXYgPSBvYmouZXZhbHVhdGVkX2dldChkZykKICAgIG1lID0gZXYudG9fbWVzaCgpCiAgICBibSA9IGJtZXNoLm5ldygpCiAgICBibS5mcm9tX21lc2gobWUpCiAgICBldi50b19tZXNoX2NsZWFyKCkKICAgIGJtLnRyYW5zZm9ybShvYmoubWF0cml4X3dvcmxkKQogICAgdHJlZSA9IEJWSFRyZWUuRnJvbUJNZXNoKGJtKQogICAgdnMgPSBbdi5jby5jb3B5KCkgZm9yIHYgaW4gYm0udmVydHNdCiAgICBibS5mcmVlKCkKICAgIHJldHVybiB0cmVlLCB2cwoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBwcmltaXRpdmVzIGJ1aWx0IGFzIHF1YWQgbWVzaGVzCmRlZiBib3goc2l6ZT0oMSwgMSwgMSksIGxvY2F0aW9uPSgwLCAwLCAwKSwgc2VnbWVudHM9KDEsIDEsIDEpLCBuYW1lPSJCb3giKToKICAgICIiIkF4aXMtYWxpZ25lZCBib3ggY2VudGVyZWQgYXQgYGxvY2F0aW9uYCwgYHNlZ21lbnRzYCBxdWFkIGRpdmlzaW9ucyBwZXIgYXhpcyAoeCwgeSwgeikuIiIiCiAgICBzeCwgc3ksIHN6ID0gKGZsb2F0KHMpIGZvciBzIGluIHNpemUpCiAgICBueCwgbnksIG56ID0gKG1heCgxLCBpbnQobikpIGZvciBuIGluIHNlZ21lbnRzKQogICAgYm0gPSBibWVzaC5uZXcoKQogICAgYm1lc2gub3BzLmNyZWF0ZV9jdWJlKGJtLCBzaXplPTEuMCkKICAgIGJtZXNoLm9wcy5zY2FsZShibSwgdmVjPShzeCwgc3ksIHN6KSwgdmVydHM9Ym0udmVydHMpCiAgICBmb3IgYXhpcywgbiBpbiAoKDAsIG54KSwgKDEsIG55KSwgKDIsIG56KSk6CiAgICAgICAgaWYgbiA+IDE6CiAgICAgICAgICAgIGVkZ2VzID0gW2UgZm9yIGUgaW4gYm0uZWRnZXMKICAgICAgICAgICAgICAgICAgICAgaWYgYWJzKChlLnZlcnRzWzBdLmNvIC0gZS52ZXJ0c1sxXS5jbykubm9ybWFsaXplZCgpW2F4aXNdKSA+IDAuOTldCiAgICAgICAgICAgIGJtZXNoLm9wcy5zdWJkaXZpZGVfZWRnZXMoYm0sIGVkZ2VzPWVkZ2VzLCBjdXRzPW4gLSAxLCB1c2VfZ3JpZF9maWxsPVRydWUpCiAgICByZXR1cm4gX25ld19vYmplY3QobmFtZSwgYm0sIGxvY2F0aW9uKQoKCmRlZiBsYXRoZShwcm9maWxlLCBzZWdtZW50cz0zMiwgbG9jYXRpb249KDAsIDAsIDApLCBuYW1lPSJMYXRoZSIsIGNhcF9lbmRzPVRydWUpOgogICAgIiIiU3VyZmFjZSBvZiByZXZvbHV0aW9uIGFyb3VuZCB0aGUgb2JqZWN0J3MgbG9jYWwgWiBheGlzLiBgcHJvZmlsZWAgPSBbKHJhZGl1cywgeiksIC4uLl0gZnJvbSBib3R0b20gdG8KICAgIHRvcC4gQWxsIHF1YWRzOyBlbmRzIHdpdGggcmFkaXVzID4gMCBhcmUgY2xvc2VkIHdpdGggcXVhZCBjYXBzIHdoZW4gY2FwX2VuZHMgaXMgVHJ1ZS4gQSByYWRpdXMgb2YgMCBhdCBhbgogICAgZW5kIG1ha2VzIGEgcG9pbnRlZCB0aXAgKHRyaWFuZ2xlcyB0aGVyZSkuIiIiCiAgICBzZWcgPSBtYXgoNCwgaW50KHNlZ21lbnRzKSArIChpbnQoc2VnbWVudHMpICUgMikpCiAgICBibSA9IGJtZXNoLm5ldygpCiAgICByaW5ncyA9IFtdCiAgICBmb3IgciwgeiBpbiBwcm9maWxlOgogICAgICAgIHIsIHogPSBmbG9hdChyKSwgZmxvYXQoeikKICAgICAgICBpZiByIDw9IDFlLTY6CiAgICAgICAgICAgIHJpbmdzLmFwcGVuZChbYm0udmVydHMubmV3KCgwLCAwLCB6KSldKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJpbmdzLmFwcGVuZChbYm0udmVydHMubmV3KChyICogbWF0aC5jb3MoMiAqIG1hdGgucGkgKiBpIC8gc2VnKSwgciAqIG1hdGguc2luKDIgKiBtYXRoLnBpICogaSAvIHNlZyksIHopKQogICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKHNlZyldKQogICAgZm9yIGEsIGIgaW4gemlwKHJpbmdzLCByaW5nc1sxOl0pOgogICAgICAgIGZvciBpIGluIHJhbmdlKHNlZyk6CiAgICAgICAgICAgIGogPSAoaSArIDEpICUgc2VnCiAgICAgICAgICAgIGlmIGxlbihhKSA9PSAxIGFuZCBsZW4oYikgPT0gMToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIGxlbihhKSA9PSAxOgogICAgICAgICAgICAgICAgYm0uZmFjZXMubmV3KChhWzBdLCBiW2ldLCBiW2pdKSkKICAgICAgICAgICAgZWxpZiBsZW4oYikgPT0gMToKICAgICAgICAgICAgICAgIGJtLmZhY2VzLm5ldygoYVtpXSwgYVtqXSwgYlswXSkpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBibS5mYWNlcy5uZXcoKGFbaV0sIGFbal0sIGJbal0sIGJbaV0pKQogICAgaWYgY2FwX2VuZHM6CiAgICAgICAgZm9yIHJpbmcgaW4gKHJpbmdzWzBdLCByaW5nc1stMV0pOgogICAgICAgICAgICBpZiBsZW4ocmluZykgPiAxOgogICAgICAgICAgICAgICAgX3N0cmlwX2NhcChibSwgcmluZykKICAgIHJldHVybiBfbmV3X29iamVjdChuYW1lLCBibSwgbG9jYXRpb24pCgoKZGVmIHN3ZWVwKHBvaW50cywgcmFkaXVzPTAuMDUsIHJhZGlpPU5vbmUsIHNlZ21lbnRzPTEyLCBuYW1lPSJTd2VlcCIsIGNhcF9lbmRzPVRydWUpOgogICAgIiIiVHViZSBhbG9uZyBhIHBvbHlsaW5lIG9mIHdvcmxkLXNwYWNlIGBwb2ludHNgIFsoeCwgeSwgeiksIC4uLl0gd2l0aCBhIGNpcmN1bGFyIGNyb3NzLXNlY3Rpb24gb2YKICAgIGByYWRpdXNgIChvciBwZXItcG9pbnQgYHJhZGlpYCwgZm9yIHRhcGVyaW5nKS4gQWxsIHF1YWRzLCBwYXJhbGxlbC10cmFuc3BvcnQgZnJhbWVzIChubyB0d2lzdGluZyksIHF1YWQKICAgIGVuZCBjYXBzLiIiIgogICAgcHRzID0gW1ZlY3RvcihwKSBmb3IgcCBpbiBwb2ludHNdCiAgICBpZiBsZW4ocHRzKSA8IDI6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigic3dlZXAgbmVlZHMgYXQgbGVhc3QgMiBwb2ludHMiKQogICAgcnMgPSBbZmxvYXQocikgZm9yIHIgaW4gcmFkaWldIGlmIHJhZGlpIGlzIG5vdCBOb25lIGVsc2UgW2Zsb2F0KHJhZGl1cyldICogbGVuKHB0cykKICAgIHNlZyA9IG1heCg0LCBpbnQoc2VnbWVudHMpICsgKGludChzZWdtZW50cykgJSAyKSkKICAgIHRhbmdlbnRzID0gW10KICAgIGZvciBpIGluIHJhbmdlKGxlbihwdHMpKToKICAgICAgICB0ID0gKHB0c1ttaW4oaSArIDEsIGxlbihwdHMpIC0gMSldIC0gcHRzW21heChpIC0gMSwgMCldKQogICAgICAgIHRhbmdlbnRzLmFwcGVuZCh0Lm5vcm1hbGl6ZWQoKSBpZiB0Lmxlbmd0aCA+IDFlLTEyIGVsc2UgVmVjdG9yKCgwLCAwLCAxKSkpCiAgICByZWYgPSBWZWN0b3IoKDAsIDAsIDEpKSBpZiBhYnModGFuZ2VudHNbMF0ueikgPCAwLjkgZWxzZSBWZWN0b3IoKDEsIDAsIDApKQogICAgbiA9IHRhbmdlbnRzWzBdLmNyb3NzKHJlZikubm9ybWFsaXplZCgpCiAgICBibSA9IGJtZXNoLm5ldygpCiAgICByaW5ncyA9IFtdCiAgICBmb3IgaSwgKHAsIHQpIGluIGVudW1lcmF0ZSh6aXAocHRzLCB0YW5nZW50cykpOgogICAgICAgIGlmIGk6CiAgICAgICAgICAgIG4gPSAobiAtIHQgKiBuLmRvdCh0KSkKICAgICAgICAgICAgbiA9IG4ubm9ybWFsaXplZCgpIGlmIG4ubGVuZ3RoID4gMWUtMTIgZWxzZSB0Lm9ydGhvZ29uYWwoKS5ub3JtYWxpemVkKCkKICAgICAgICBiID0gdC5jcm9zcyhuKQogICAgICAgIHJpbmdzLmFwcGVuZChbYm0udmVydHMubmV3KHAgKyByc1tpXSAqIChtYXRoLmNvcygyICogbWF0aC5waSAqIGsgLyBzZWcpICogbiArIG1hdGguc2luKDIgKiBtYXRoLnBpICogayAvIHNlZykgKiBiKSkKICAgICAgICAgICAgICAgICAgICAgIGZvciBrIGluIHJhbmdlKHNlZyldKQogICAgZm9yIGEsIGMgaW4gemlwKHJpbmdzLCByaW5nc1sxOl0pOgogICAgICAgIGZvciBrIGluIHJhbmdlKHNlZyk6CiAgICAgICAgICAgIG0gPSAoayArIDEpICUgc2VnCiAgICAgICAgICAgIGJtLmZhY2VzLm5ldygoYVtrXSwgYVttXSwgY1ttXSwgY1trXSkpCiAgICBpZiBjYXBfZW5kczoKICAgICAgICBfc3RyaXBfY2FwKGJtLCByaW5nc1swXSkKICAgICAgICBfc3RyaXBfY2FwKGJtLCByaW5nc1stMV0pCiAgICByZXR1cm4gX25ld19vYmplY3QobmFtZSwgYm0pCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGVkaXRpbmcgKGJveCBtb2RlbGluZykKZGVmIGV4dHJ1ZGVfZmFjZXMob2JqLCBkaXJlY3Rpb249KDAsIDAsIDEpLCBkaXN0YW5jZT0xLjAsIHNlbGVjdD1Ob25lLCBzY2FsZT0xLjAsIGluZGl2aWR1YWw9RmFsc2UpOgogICAgIiIiRXh0cnVkZSB0aGUgZmFjZXMgb2YgYG9iamAgdGhhdCBmYWNlIGBkaXJlY3Rpb25gICh3b3JsZCBzcGFjZTsgTm9uZSA9IGFsbCBmYWNlcykgYW5kLCBpZiBnaXZlbiwgd2hvc2UKICAgIHdvcmxkLXNwYWNlIGNlbnRlciBwYXNzZXMgYHNlbGVjdChjZW50ZXIpIC0+IGJvb2xgLiBNb3ZlcyB0aGVtIGBkaXN0YW5jZWAgYWxvbmcgYGRpcmVjdGlvbmAsIHRoZW4gc2NhbGVzCiAgICB0aGUgbmV3IGVuZCBmYWNlcyBieSBgc2NhbGVgIGFib3V0IHRoZWlyIGNlbnRlciAodGFwZXIpLiBgaW5kaXZpZHVhbD1UcnVlYCBleHRydWRlcyBlYWNoIGZhY2Ugc2VwYXJhdGVseQogICAgKGUuZy4gZm91ciBsZWdzIGZyb20gZm91ciBjb3JuZXIgZmFjZXMpLiBSZXR1cm5zIG9iai4iIiIKICAgIGJtID0gX2VkaXQob2JqKQogICAgZmFjZXMgPSBfc2VsZWN0X2ZhY2VzKG9iaiwgYm0sIGRpcmVjdGlvbiwgc2VsZWN0KQogICAgaWYgbm90IGZhY2VzOgogICAgICAgIGJtLmZyZWUoKQogICAgICAgIHByaW50KGYiZXh0cnVkZV9mYWNlczogbm8gZmFjZXMgb2Yge29iai5uYW1lfSBtYXRjaGVkIikKICAgICAgICByZXR1cm4gb2JqCiAgICBkID0gX2xvY2FsX2RpcihvYmosIGRpcmVjdGlvbikgaWYgZGlyZWN0aW9uIGlzIG5vdCBOb25lIGVsc2UgTm9uZQogICAgZ3JvdXBzID0gW10KICAgIGlmIGluZGl2aWR1YWw6CiAgICAgICAgcmVzID0gYm1lc2gub3BzLmV4dHJ1ZGVfZGlzY3JldGVfZmFjZXMoYm0sIGZhY2VzPWZhY2VzKQogICAgICAgIGdyb3VwcyA9IFtbZl0gZm9yIGYgaW4gcmVzWyJmYWNlcyJdXQogICAgZWxzZToKICAgICAgICAjIGxpa2UgQmxlbmRlcidzIG93biBleHRydWRlOiBvbiBhIGNsb3NlZCBzdXJmYWNlIHRoZSBvcmlnaW5hbCBmYWNlcyBhcmUgcmVtb3ZlZCAob3RoZXJ3aXNlIHRoZXkgc3RheQogICAgICAgICMgYnVyaWVkIGluc2lkZSB0aGUgZXh0cnVzaW9uKTsgb24gYW4gb3BlbiBzaGVldCB0aGV5J3JlIGtlcHQgYXMgdGhlIG90aGVyIHNpZGUKICAgICAgICBjbG9zZWQgPSBhbGwobGVuKGUubGlua19mYWNlcykgPT0gMiBmb3IgZiBpbiBmYWNlcyBmb3IgZSBpbiBmLmVkZ2VzKQogICAgICAgIHJlcyA9IGJtZXNoLm9wcy5leHRydWRlX2ZhY2VfcmVnaW9uKGJtLCBnZW9tPWZhY2VzKQogICAgICAgIGdyb3VwcyA9IFtbZyBmb3IgZyBpbiByZXNbImdlb20iXSBpZiBpc2luc3RhbmNlKGcsIGJtZXNoLnR5cGVzLkJNRmFjZSldXQogICAgICAgIGlmIGNsb3NlZDoKICAgICAgICAgICAgYm1lc2gub3BzLmRlbGV0ZShibSwgZ2VvbT1mYWNlcywgY29udGV4dD0iRkFDRVNfT05MWSIpCiAgICBzID0gb2JqLm1hdHJpeF93b3JsZC50b19zY2FsZSgpCiAgICBmb3IgZ3JwIGluIGdyb3VwczoKICAgICAgICB2ZXJ0cyA9IGxpc3Qoe3YgZm9yIGYgaW4gZ3JwIGZvciB2IGluIGYudmVydHN9KQogICAgICAgIHN0ZXAgPSBkIGlmIGQgaXMgbm90IE5vbmUgZWxzZSAoc3VtKChmLm5vcm1hbCBmb3IgZiBpbiBncnApLCBWZWN0b3IoKSkgLyBsZW4oZ3JwKSkubm9ybWFsaXplZCgpCiAgICAgICAgbG9jYWwgPSBWZWN0b3IoKHN0ZXAueCAqIGRpc3RhbmNlIC8gcy54LCBzdGVwLnkgKiBkaXN0YW5jZSAvIHMueSwgc3RlcC56ICogZGlzdGFuY2UgLyBzLnopKQogICAgICAgIGJtZXNoLm9wcy50cmFuc2xhdGUoYm0sIHZlYz1sb2NhbCwgdmVydHM9dmVydHMpCiAgICAgICAgaWYgc2NhbGUgIT0gMS4wOgogICAgICAgICAgICBjID0gc3VtKCh2LmNvIGZvciB2IGluIHZlcnRzKSwgVmVjdG9yKCkpIC8gbGVuKHZlcnRzKQogICAgICAgICAgICBmb3IgdiBpbiB2ZXJ0czoKICAgICAgICAgICAgICAgIHYuY28gPSBjICsgKHYuY28gLSBjKSAqIHNjYWxlCiAgICBfY29tbWl0KG9iaiwgYm0pCiAgICByZXR1cm4gb2JqCgoKZGVmIGluc2V0X2ZhY2VzKG9iaiwgZGlyZWN0aW9uPSgwLCAwLCAxKSwgdGhpY2tuZXNzPTAuMDUsIGRlcHRoPTAuMCwgc2VsZWN0PU5vbmUpOgogICAgIiIiSW5zZXQgdGhlIHNlbGVjdGVkIGZhY2VzIChzYW1lIHNlbGVjdGlvbiBhcyBleHRydWRlX2ZhY2VzKSBieSBgdGhpY2tuZXNzYCwgb3B0aW9uYWxseSBwdXNoaW5nIHRoZSBpbm5lcgogICAgZmFjZXMgYnkgYGRlcHRoYCAobmVnYXRpdmUgPSByZWNlc3MpLiBBZGRzIGEgcXVhZCByaW07IHVzZSBpdCBiZWZvcmUgZXh0cnVkZV9mYWNlcyBmb3IgcGFuZWxzLCByaW1zLCBsaWRzLiIiIgogICAgYm0gPSBfZWRpdChvYmopCiAgICBmYWNlcyA9IF9zZWxlY3RfZmFjZXMob2JqLCBibSwgZGlyZWN0aW9uLCBzZWxlY3QpCiAgICBpZiBmYWNlczoKICAgICAgICBibWVzaC5vcHMuaW5zZXRfcmVnaW9uKGJtLCBmYWNlcz1mYWNlcywgdGhpY2tuZXNzPWZsb2F0KHRoaWNrbmVzcyksIGRlcHRoPWZsb2F0KGRlcHRoKSwgdXNlX2V2ZW5fb2Zmc2V0PVRydWUpCiAgICBlbHNlOgogICAgICAgIHByaW50KGYiaW5zZXRfZmFjZXM6IG5vIGZhY2VzIG9mIHtvYmoubmFtZX0gbWF0Y2hlZCIpCiAgICBfY29tbWl0KG9iaiwgYm0pCiAgICByZXR1cm4gb2JqCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGFzc2VtYmx5CmRlZiBhdHRhY2goY2hpbGQsIHBhcmVudCwgZGlyZWN0aW9uPSgwLCAwLCAtMSksIGdhcD0wLjApOgogICAgIiIiTW92ZSBgY2hpbGRgIGFsb25nIGBkaXJlY3Rpb25gICh3b3JsZCBzcGFjZSkgdW50aWwgaXRzIHN1cmZhY2UganVzdCB0b3VjaGVzIGBwYXJlbnRgJ3Mgc3VyZmFjZSwgbGVhdmluZwogICAgYGdhcGAuIEZpeGVzIGZsb2F0aW5nIHBhcnRzIHdpdGhvdXQgc2lua2luZyB0aGVtIGludG8gZWFjaCBvdGhlci4gSWYgdGhlIHR3byBhbHJlYWR5IG92ZXJsYXAsIHRoZSBjaGlsZCBpcwogICAgZmlyc3QgYmFja2VkIG91dCBhbG9uZyAtZGlyZWN0aW9uLiBSZXR1cm5zIHRoZSBkaXN0YW5jZSBtb3ZlZCwgb3IgTm9uZSBpZiB0aGUgY2hpbGQgY2FuJ3QgcmVhY2ggdGhlIHBhcmVudAogICAgYWxvbmcgdGhhdCBkaXJlY3Rpb24gKHRoZW4gaXQgaXNuJ3QgbW92ZWQpLiIiIgogICAgYnB5LmNvbnRleHQudmlld19sYXllci51cGRhdGUoKQogICAgZCA9IFZlY3RvcihkaXJlY3Rpb24pLm5vcm1hbGl6ZWQoKQogICAgdHJlZSwgcHZlcnRzID0gX3dvcmxkX2J2aChwYXJlbnQpCiAgICBjdmVydHMgPSBfd29ybGRfdmVydHMoY2hpbGQpCiAgICBpZiBub3QgcHZlcnRzIG9yIG5vdCBjdmVydHM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHN0YXJ0ID0gY2hpbGQubWF0cml4X3dvcmxkLnRyYW5zbGF0aW9uLmNvcHkoKQogICAgYmFjayA9IG1heChjLmRvdChkKSBmb3IgYyBpbiBjdmVydHMpIC0gbWluKHAuZG90KGQpIGZvciBwIGluIHB2ZXJ0cykKICAgIHByZSA9IG1heCgwLjAsIGJhY2spICsgMWUtNAogICAgYmVzdCA9IE5vbmUKICAgIGZvciBjIGluIGN2ZXJ0czogICAjIGNoaWxkIHZlcnRpY2VzIHRyYXZlbGxpbmcgYWxvbmcgZCBvbnRvIHRoZSBwYXJlbnQncyBzdXJmYWNlCiAgICAgICAgaGl0ID0gdHJlZS5yYXlfY2FzdChjIC0gZCAqIHByZSwgZCkKICAgICAgICBpZiBoaXRbMF0gaXMgbm90IE5vbmUgYW5kIChiZXN0IGlzIE5vbmUgb3IgaGl0WzNdIDwgYmVzdCk6CiAgICAgICAgICAgIGJlc3QgPSBoaXRbM10KICAgIGN0cmVlLCBfID0gX3dvcmxkX2J2aChjaGlsZCkKICAgIGZvciBwIGluIHB2ZXJ0c1s6NDAwMF06ICAgIyBwYXJlbnQgdmVydGljZXMgKHNwaWtlcywgcmltcykgbWVldGluZyB0aGUgY2hpbGQncyBzdXJmYWNlCiAgICAgICAgaGl0ID0gY3RyZWUucmF5X2Nhc3QocCArIGQgKiBwcmUsIC1kKQogICAgICAgIGlmIGhpdFswXSBpcyBub3QgTm9uZSBhbmQgKGJlc3QgaXMgTm9uZSBvciBoaXRbM10gPCBiZXN0KToKICAgICAgICAgICAgYmVzdCA9IGhpdFszXQogICAgaWYgYmVzdCBpcyBOb25lOgogICAgICAgIHByaW50KGYiYXR0YWNoOiB7Y2hpbGQubmFtZX0gbmV2ZXIgcmVhY2hlcyB7cGFyZW50Lm5hbWV9IGFsb25nIHt0dXBsZShkKX07IG5vdCBtb3ZlZCIpCiAgICAgICAgcmV0dXJuIE5vbmUKICAgIG1vdmUgPSBiZXN0IC0gcHJlIC0gZmxvYXQoZ2FwKQogICAgY2hpbGQubWF0cml4X3dvcmxkLnRyYW5zbGF0aW9uID0gc3RhcnQgKyBkICogbW92ZQogICAgYnB5LmNvbnRleHQudmlld19sYXllci51cGRhdGUoKQogICAgcmV0dXJuIG1vdmUKCgpkZWYgdW5pb24ob2JqZWN0cywgbmFtZT1Ob25lLCBzb2x2ZXI9IkVYQUNUIik6CiAgICAiIiJCb29sZWFuLXVuaW9uIGBvYmplY3RzYCBpbnRvIHRoZSBmaXJzdCBvbmUgKG9uZSBjbG9zZWQgbWVzaCwgbm8gaGlkZGVuIGludGVyaW9yIGZhY2VzKSBhbmQgZGVsZXRlIHRoZQogICAgcmVzdC4gVGhlIGZpcnN0IG9iamVjdCdzIGV4aXN0aW5nIG1vZGlmaWVycyBhcmUgYXBwbGllZC4gUmV0dXJucyB0aGUgbWVyZ2VkIG9iamVjdC4iIiIKICAgIG9ianMgPSBbbyBmb3IgbyBpbiBvYmplY3RzIGlmIG8gaXMgbm90IE5vbmVdCiAgICBpZiBub3Qgb2JqczoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJ1bmlvbiBuZWVkcyBhdCBsZWFzdCBvbmUgb2JqZWN0IikKICAgIGJhc2UgPSBvYmpzWzBdCiAgICBmb3Igb3RoZXIgaW4gb2Jqc1sxOl06CiAgICAgICAgbSA9IGJhc2UubW9kaWZpZXJzLm5ldygidDNfdW5pb24iLCAiQk9PTEVBTiIpCiAgICAgICAgbS5vcGVyYXRpb24sIG0uc29sdmVyLCBtLm9iamVjdCA9ICJVTklPTiIsIHNvbHZlciwgb3RoZXIKICAgICAgICBkZyA9IGJweS5jb250ZXh0LmV2YWx1YXRlZF9kZXBzZ3JhcGhfZ2V0KCkKICAgICAgICBuZXcgPSBicHkuZGF0YS5tZXNoZXMubmV3X2Zyb21fb2JqZWN0KGJhc2UuZXZhbHVhdGVkX2dldChkZykpCiAgICAgICAgaWYgbGVuKG5ldy5wb2x5Z29ucykgPT0gMDogICAjIGJvb2xlYW4gZmFpbGVkOiBrZWVwIHRoZSBiYXNlIHVuY2hhbmdlZCwgam9pbiB0aGUgb3RoZXIgYXMgYSBzZXBhcmF0ZSBwYXJ0CiAgICAgICAgICAgIGJweS5kYXRhLm1lc2hlcy5yZW1vdmUobmV3KQogICAgICAgICAgICBiYXNlLm1vZGlmaWVycy5yZW1vdmUobSkKICAgICAgICAgICAgcHJpbnQoZiJ1bmlvbjogYm9vbGVhbiB3aXRoIHtvdGhlci5uYW1lfSBmYWlsZWQ7IGpvaW5lZCB3aXRob3V0IG1lcmdpbmciKQogICAgICAgICAgICBibSA9IF9lZGl0KGJhc2UpCiAgICAgICAgICAgIHRtcCA9IGJtZXNoLm5ldygpCiAgICAgICAgICAgIHRtcC5mcm9tX21lc2gob3RoZXIuZGF0YSkKICAgICAgICAgICAgdG1wLnRyYW5zZm9ybShiYXNlLm1hdHJpeF93b3JsZC5pbnZlcnRlZCgpIEAgb3RoZXIubWF0cml4X3dvcmxkKQogICAgICAgICAgICBtZSA9IGJweS5kYXRhLm1lc2hlcy5uZXcoIl90M3RtcCIpCiAgICAgICAgICAgIHRtcC50b19tZXNoKG1lKQogICAgICAgICAgICB0bXAuZnJlZSgpCiAgICAgICAgICAgIGJtLmZyb21fbWVzaChtZSkKICAgICAgICAgICAgYnB5LmRhdGEubWVzaGVzLnJlbW92ZShtZSkKICAgICAgICAgICAgX2NvbW1pdChiYXNlLCBibSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBiYXNlLm1vZGlmaWVycy5jbGVhcigpCiAgICAgICAgICAgIG9sZCA9IGJhc2UuZGF0YQogICAgICAgICAgICBiYXNlLmRhdGEgPSBuZXcKICAgICAgICAgICAgaWYgb2xkLnVzZXJzID09IDA6CiAgICAgICAgICAgICAgICBicHkuZGF0YS5tZXNoZXMucmVtb3ZlKG9sZCkKICAgICAgICBicHkuZGF0YS5vYmplY3RzLnJlbW92ZShvdGhlciwgZG9fdW5saW5rPVRydWUpCiAgICAgICAgYnB5LmNvbnRleHQudmlld19sYXllci51cGRhdGUoKQogICAgaWYgbmFtZToKICAgICAgICBiYXNlLm5hbWUgPSBuYW1lCiAgICByZXR1cm4gYmFzZQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBtb2RpZmllcnMKZGVmIG1pcnJvcihvYmosIGF4aXM9IlgiLCBtZXJnZT1UcnVlKToKICAgICIiIk1pcnJvciBtb2RpZmllciBhY3Jvc3MgdGhlIG9iamVjdCdzIGxvY2FsIGBheGlzYCAoJ1gnLCAnWScgb3IgJ1onKSwgbWVyZ2luZyB0aGUgc2VhbTogbW9kZWwgb25lIGhhbGYuIiIiCiAgICBtID0gb2JqLm1vZGlmaWVycy5uZXcoIk1pcnJvciIsICJNSVJST1IiKQogICAgbS51c2VfYXhpcyA9IFthIGluIGF4aXMudXBwZXIoKSBmb3IgYSBpbiAiWFlaIl0KICAgIG0udXNlX2NsaXAgPSBtZXJnZQogICAgbS51c2VfbWlycm9yX21lcmdlID0gbWVyZ2UKICAgIHJldHVybiBvYmoKCgpkZWYgc21vb3RoKG9iaiwgbGV2ZWxzPTIsIHNoYWRlPVRydWUpOgogICAgIiIiU3ViZGl2aXNpb24gU3VyZmFjZSAoQ2F0bXVsbC1DbGFyaykgKyBzbW9vdGggc2hhZGluZy4gV29ya3MgYmVzdCBvbiBhIHF1YWQgY2FnZS4iIiIKICAgIG0gPSBvYmoubW9kaWZpZXJzLm5ldygiU3ViZGl2aXNpb24iLCAiU1VCU1VSRiIpCiAgICBtLmxldmVscyA9IG0ucmVuZGVyX2xldmVscyA9IGludChsZXZlbHMpCiAgICBpZiBzaGFkZToKICAgICAgICBmb3IgcCBpbiBvYmouZGF0YS5wb2x5Z29uczoKICAgICAgICAgICAgcC51c2Vfc21vb3RoID0gVHJ1ZQogICAgcmV0dXJuIG9iagoKCmRlZiBiZXZlbChvYmosIHdpZHRoPTAuMDIsIHNlZ21lbnRzPTIsIGFuZ2xlX2RlZz0zMC4wKToKICAgICIiIkJldmVsIG1vZGlmaWVyIG9uIGVkZ2VzIHNoYXJwZXIgdGhhbiBgYW5nbGVfZGVnYDogcm91bmRzIGhhcmQgZWRnZXMgb2YgbWFudWZhY3R1cmVkIHBhcnRzLiIiIgogICAgbSA9IG9iai5tb2RpZmllcnMubmV3KCJCZXZlbCIsICJCRVZFTCIpCiAgICBtLndpZHRoLCBtLnNlZ21lbnRzID0gZmxvYXQod2lkdGgpLCBpbnQoc2VnbWVudHMpCiAgICBtLmxpbWl0X21ldGhvZCA9ICJBTkdMRSIKICAgIG0uYW5nbGVfbGltaXQgPSBtYXRoLnJhZGlhbnMoYW5nbGVfZGVnKQogICAgcmV0dXJuIG9iago="), "t3_helpers.py", "exec"))  # T3_HELPERS_PREAMBLE t3_helpers.py sha256:3a74454497d5
+import bpy
+import bmesh
+import math
+import random
+from mathutils import Vector, Quaternion
+
+# 1. Clear existing objects in scene
+for obj in list(bpy.data.objects):
+    bpy.data.objects.remove(obj, do_unlink=True)
+for mesh in list(bpy.data.meshes):
+    bpy.data.meshes.remove(mesh, do_unlink=True)
+for curve in list(bpy.data.curves):
+    bpy.data.curves.remove(curve, do_unlink=True)
+
+# 2. Generator for natural curved branch paths
+def generate_branch_path(start_pos, initial_dir, length, num_points, base_radius, tip_radius, curvature=0.12, seed=0):
+    rng = random.Random(seed)
+    points = []
+    radii = []
+
+    dir_vec = Vector(initial_dir).normalized()
+    if abs(dir_vec.z) < 0.9:
+        ortho1 = dir_vec.cross(Vector((0, 0, 1))).normalized()
+    else:
+        ortho1 = dir_vec.cross(Vector((1, 0, 0))).normalized()
+    ortho2 = dir_vec.cross(ortho1).normalized()
+
+    curr_pos = Vector(start_pos)
+    curr_dir = dir_vec.copy()
+    step_len = length / (num_points - 1)
+
+    for i in range(num_points):
+        t = i / (num_points - 1)
+        points.append(tuple(curr_pos))
+
+        # Taper radius gracefully
+        r = base_radius * ((1.0 - t) ** 0.85) + tip_radius * t
+        radii.append(max(r, 0.0006))
+
+        if i < num_points - 1:
+            angle1 = rng.uniform(-curvature, curvature)
+            angle2 = rng.uniform(-curvature, curvature)
+            curr_dir = (curr_dir + ortho1 * angle1 + ortho2 * angle2).normalized()
+            curr_pos = curr_pos + curr_dir * step_len
+
+    return points, radii, curr_dir
+
+# 3. Leaf generator function
+def create_leaf_template(name="LeafTemplate"):
+    mesh = bpy.data.meshes.new(name)
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+
+    bm = bmesh.new()
+
+    # Leaf Petiole (stem)
+    v_base = bm.verts.new((0.0, 0.0, 0.0))
+    v_pet = bm.verts.new((0.0, 0.015, 0.0005))
+
+    # Leaf Blade nodes
+    v1_l = bm.verts.new((-0.005, 0.022, 0.0015))
+    v1_c = bm.verts.new((0.0,    0.024, -0.001))
+    v1_r = bm.verts.new((0.005,  0.022, 0.0015))
+
+    v2_l = bm.verts.new((-0.010, 0.038, 0.0025))
+    v2_c = bm.verts.new((0.0,    0.040, -0.0015))
+    v2_r = bm.verts.new((0.010,  0.038, 0.0025))
+
+    v3_l = bm.verts.new((-0.005, 0.052, 0.0015))
+    v3_c = bm.verts.new((0.0,    0.054, -0.0008))
+    v3_r = bm.verts.new((0.005,  0.052, 0.0015))
+
+    v_tip = bm.verts.new((0.0, 0.065, 0.0))
+
+    # Base petiole faces (thin stalk)
+    bm.faces.new((v_base, v1_l, v1_c, v_pet))
+    bm.faces.new((v_base, v_pet, v1_c, v1_r))
+
+    # Blade quads
+    bm.faces.new((v1_l, v2_l, v2_c, v1_c))
+    bm.faces.new((v1_c, v2_c, v2_r, v1_r))
+
+    bm.faces.new((v2_l, v3_l, v3_c, v2_c))
+    bm.faces.new((v2_c, v3_c, v3_r, v2_r))
+
+    bm.faces.new((v3_l, v_tip, v3_c))
+    bm.faces.new((v3_c, v_tip, v3_r))
+
+    bm.to_mesh(mesh)
+    bm.free()
+
+    # Add subtle organic thickness
+    mod_sol = obj.modifiers.new("Solidify", 'SOLIDIFY')
+    mod_sol.thickness = 0.0003
+
+    smooth(obj, levels=1)
+    return obj
+
+# 4. Generate Branch Structure
+all_objects = []
+
+# Main Stem
+main_pts, main_radii, main_end_dir = generate_branch_path(
+    start_pos=(0.0, -0.2, -0.1),
+    initial_dir=(0.15, 0.3, 0.9),
+    length=0.75,
+    num_points=16,
+    base_radius=0.0055,
+    tip_radius=0.001,
+    curvature=0.10,
+    seed=101
+)
+main_stem = sweep(main_pts, radii=main_radii, segments=10, name="MainStem", cap_ends=True)
+all_objects.append(main_stem)
+
+# Secondary Offshoots (sparse, delicate)
+offshoot_configs = [
+    {"node_idx": 5, "dir": (0.5, -0.2, 0.6), "len": 0.22, "base_r": 0.0028, "tip_r": 0.0008, "seed": 202},
+    {"node_idx": 8, "dir": (-0.6, 0.3, 0.5), "len": 0.28, "base_r": 0.0030, "tip_r": 0.0008, "seed": 203},
+    {"node_idx": 11, "dir": (0.3, 0.6, 0.4), "len": 0.18, "base_r": 0.0022, "tip_r": 0.0007, "seed": 204},
+    {"node_idx": 13, "dir": (-0.4, -0.4, 0.6), "len": 0.12, "base_r": 0.0018, "tip_r": 0.0006, "seed": 205},
+]
+
+offshoot_tips = []
+
+for cfg in offshoot_configs:
+    attach_pt = main_pts[cfg["node_idx"]]
+    pts, radii, end_dir = generate_branch_path(
+        start_pos=attach_pt,
+        initial_dir=cfg["dir"],
+        length=cfg["len"],
+        num_points=10,
+        base_radius=cfg["base_r"],
+        tip_radius=cfg["tip_r"],
+        curvature=0.14,
+        seed=cfg["seed"]
+    )
+    branch_obj = sweep(pts, radii=radii, segments=8, name=f"Offshoot_{cfg['node_idx']}", cap_ends=True)
+    all_objects.append(branch_obj)
+
+    # Save tip location and direction for leaf placement
+    offshoot_tips.append((pts[-1], end_dir, pts[-2]))
+    # Also record mid-node for occasional sparse leaf
+    if len(pts) > 5:
+        offshoot_tips.append((pts[5], (Vector(pts[6]) - Vector(pts[4])).normalized(), pts[4]))
+
+# Add main stem tip
+offshoot_tips.append((main_pts[-1], main_end_dir, main_pts[-2]))
+
+# 5. Place Sparse Pale Leaves
+leaf_template = create_leaf_template()
+
+leaf_placements = [
+    # Selective sparse indices from available nodes/tips
+    (0, 0.8, 12),
+    (1, 0.65, 34),
+    (2, 0.9, 56),
+    (3, 0.75, 78),
+    (4, 1.0, 90),
+    (5, 0.7, 112),
+]
+
+rng_leaf = random.Random(42)
+
+for tip_idx, scale, leaf_seed in leaf_placements:
+    if tip_idx >= len(offshoot_tips):
+        continue
+    pos, grow_dir, prev_pos = offshoot_tips[tip_idx]
+
+    leaf_inst = leaf_template.copy()
+    leaf_inst.data = leaf_template.data.copy()
+    bpy.context.collection.objects.link(leaf_inst)
+
+    leaf_inst.location = pos
+
+    # Orientation logic: fan out naturally away from branch direction
+    branch_vec = (Vector(pos) - Vector(prev_pos)).normalized()
+    outward_dir = (branch_vec + Vector((rng_leaf.uniform(-0.5, 0.5), rng_leaf.uniform(-0.5, 0.5), rng_leaf.uniform(0.2, 0.7)))).normalized()
+
+    rot_q = Vector((0, 1, 0)).rotation_difference(outward_dir)
+    twist = Quaternion(outward_dir, rng_leaf.uniform(-0.4, 0.4))
+    leaf_inst.rotation_mode = 'QUATERNION'
+    leaf_inst.rotation_quaternion = twist @ rot_q
+
+    s = scale * rng_leaf.uniform(0.85, 1.15)
+    leaf_inst.scale = (s, s, s)
+
+    all_objects.append(leaf_inst)
+
+# Remove template object
+bpy.data.objects.remove(leaf_template, do_unlink=True)
+
+# 6. Merge all parts into a single object
+bpy.ops.object.select_all(action='DESELECT')
+for obj in all_objects:
+    obj.select_set(True)
+
+bpy.context.view_layer.objects.active = all_objects[0]
+bpy.ops.object.join()
+
+final_twig = bpy.context.view_layer.objects.active
+final_twig.name = "ThinTwig"
+
+# Center origin to bounds center
+bpy.ops.object.origin_set(type='ORIGIN_GEOMETRY', center='BOUNDS')
+final_twig.location = (0, 0, 0)

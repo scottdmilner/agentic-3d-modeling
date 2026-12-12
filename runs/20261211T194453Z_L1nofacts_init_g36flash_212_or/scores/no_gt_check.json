@@ -1,0 +1,25 @@
+{
+ "run": "20261211T194453Z_L1nofacts_init_g36flash_212_or",
+ "fail": [],
+ "warn": [
+  {
+   "inst": "FanCoral_seed0",
+   "check": "E",
+   "file": "iter1.a0.p0.prompt.txt",
+   "n_lines": 1,
+   "examples": [
+    "curve_data.bevel_depth = 0.001"
+   ]
+  }
+ ],
+ "checked": {
+  "instances": 212,
+  "prompts": 452,
+  "images": 1605,
+  "unique_scripts": 433,
+  "gt_reference_images_hashed": 848,
+  "prompt_type": null,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+ },
+ "status": "PASS"
+}

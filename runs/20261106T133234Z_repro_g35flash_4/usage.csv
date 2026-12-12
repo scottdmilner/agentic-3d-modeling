@@ -1,0 +1,7 @@
+stage,instance,status,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,latency_s,parse_attempts,render_attempts,critique_iters,cost_usd_runner,cost_usd,price_warning
+single,ArmChair_seed0,OK,980,4986,11154,17120,0,0,81.74,1,1,,0.048909999999999995,0.048909999999999995,
+single,BrainCoral_seed0,OK,1017,2485,8031,11533,0,0,106.71,1,1,,0.0320565,0.0320565,
+single,Fish_seed0,OK,1050,5283,12321,18654,0,0,107.23,1,1,,0.053336999999999996,0.053336999999999996,
+single,SpiralStaircase_seed0,OK,961,4161,3503,8625,0,0,48.54,1,1,,0.0234725,0.0234725,
+vf2,ArmChair_seed0,OK,10407,44,628,11079,0,0,8.98,1,0,1,0.0072195,0.0072195,
+vf2,Fish_seed0,OK,21380,10287,8438,40105,0,0,219.42,2,2,2,0.06686500000000001,0.06686500000000001,

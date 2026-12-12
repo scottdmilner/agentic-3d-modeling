@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Toilet", "verts": 56154, "edges": 111824, "faces": 55681, "tris": 8, "quads": 55660, "ngons": 13, "non_manifold_edges": 634, "boundary_edges": 634, "loose_parts": 9, "closed_parts": 7, "modifiers": [], "cage_faces": 55681, "cage_tris": 8, "cage_quads": 55660, "cage_ngons": 13, "subsurf_levels": 0}]}

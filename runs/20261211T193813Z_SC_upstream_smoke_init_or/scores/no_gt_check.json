@@ -1,0 +1,15 @@
+{
+ "run": "20261211T193813Z_SC_upstream_smoke_init_or",
+ "fail": [],
+ "warn": [],
+ "checked": {
+  "instances": 4,
+  "prompts": 7,
+  "images": 28,
+  "unique_scripts": 12,
+  "gt_reference_images_hashed": 16,
+  "prompt_type": null,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+ },
+ "status": "PASS"
+}

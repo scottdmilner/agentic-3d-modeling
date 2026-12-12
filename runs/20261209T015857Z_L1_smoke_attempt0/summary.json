@@ -1,0 +1,19 @@
+{
+  "total_cost_usd": 0.4121,
+  "creator_cost_usd": 0.3979,
+  "judge_cost_usd": 0.0142,
+  "per_stage_cost_usd": {
+    "attempt0": 0.222,
+    "iter0": 0,
+    "iter1": 0.0575,
+    "iter2": 0.0774,
+    "iter3": 0.0552
+  },
+  "stop_reasons": {
+    "Bird_seed0": "max_iters",
+    "LeafBroadleaf_seed0": "judge_done@1",
+    "BedFrame_seed0": "judge_done@1",
+    "Pants_seed0": "judge_done@1"
+  },
+  "price_warnings": []
+}

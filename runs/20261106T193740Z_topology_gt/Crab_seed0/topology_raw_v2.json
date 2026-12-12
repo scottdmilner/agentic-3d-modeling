@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CrabFactory", "verts": 143226, "edges": 289866, "faces": 146590, "tris": 4300, "quads": 142290, "ngons": 0, "non_manifold_edges": 2054, "boundary_edges": 182, "loose_parts": 1, "closed_parts": 0, "modifiers": [], "cage_faces": 146590, "cage_tris": 4300, "cage_quads": 142290, "cage_ngons": 0, "subsurf_levels": 0}]}

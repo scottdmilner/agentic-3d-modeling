@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FallenTree", "verts": 119468, "edges": 238556, "faces": 119040, "tris": 6, "quads": 119028, "ngons": 6, "non_manifold_edges": 919, "boundary_edges": 886, "loose_parts": 15, "closed_parts": 7, "modifiers": [], "cage_faces": 119040, "cage_tris": 6, "cage_quads": 119028, "cage_ngons": 6, "subsurf_levels": 0}]}

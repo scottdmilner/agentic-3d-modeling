@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "MusselFactory", "verts": 132098, "edges": 263168, "faces": 131072, "tris": 0, "quads": 131072, "ngons": 0, "non_manifold_edges": 2048, "boundary_edges": 2048, "loose_parts": 2, "closed_parts": 0, "modifiers": [], "cage_faces": 131072, "cage_tris": 0, "cage_quads": 131072, "cage_ngons": 0, "subsurf_levels": 0}]}

@@ -1,0 +1,35 @@
+{
+  "total_cost_usd": 1.9806,
+  "creator_cost_usd": 1.9124,
+  "judge_cost_usd": 0.0682,
+  "per_stage_cost_usd": {
+    "attempt0": 1.0825,
+    "iter0": 0.3594,
+    "iter1": 0.438,
+    "iter2": 0.0953,
+    "iter3": 0.0054
+  },
+  "stop_reasons": {
+    "BushCoral_seed0": "judge_done@1",
+    "FlyingBird_seed0": "judge_done@2",
+    "FruitBlackberry_seed0": "judge_done@3",
+    "GlobularBaseCactus_seed0": "judge_done@1",
+    "GrassesMonocot_seed0": "judge_done@1",
+    "HoneycombCoral_seed0": "judge_done@3",
+    "LeafPalmPlant_seed0": "judge_done@2",
+    "MushroomCap_seed0": "judge_done@1",
+    "MushroomGrowth_seed0": "judge_done@2",
+    "PalmTree_seed0": "judge_done@1",
+    "Auger_seed0": "judge_done@2",
+    "Bed_seed0": "judge_done@2",
+    "Bowl_seed0": "judge_done@1",
+    "Comforter_seed0": "judge_done@1",
+    "NatureShelfTrinkets_seed0": "judge_done@1",
+    "Pillow_seed0": "never_executed",
+    "PlateBase_seed0": "judge_done@1",
+    "Rack_seed0": "judge_done@1",
+    "Shirt_seed0": "judge_done@1",
+    "SpiralStaircase_seed0": "judge_done@1"
+  },
+  "price_warnings": []
+}

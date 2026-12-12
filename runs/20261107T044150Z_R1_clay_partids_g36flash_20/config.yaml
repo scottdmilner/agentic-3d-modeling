@@ -1,0 +1,18 @@
+# R1: judge sees clay (turntable4+ortho3) + part_ids contact sheets instead of the upstream Cycles look. Otherwise identical to L1.
+# Differs from B1 (error feedback only) by adding judge rounds; from upstream VF by separating
+# critic and creator, adding measured geometry facts, and keeping error feedback on revisions.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml   # provider, thinking=medium, prompt_type...
+  model: gemini-3.6-flash                                       # what "3.5" is served as anyway
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 3                 # judge review rounds after the first running script
+error_retries: 2             # per creator turn, upstream multi-turn template (B1 protocol)
+budget_usd_per_instance: 0.50
+api_reference: null          # e.g. external/3dcodebench/prompts/blender_5_api_reference.txt
+creator_sees_renders: false  # loop_design open decision 3
+render_condition:            # one contact sheet per entry, all shown to the judge
+  - {shading: clay, views: turntable4+ortho3, framing: centered}
+  - {shading: part_ids, views: turntable4, framing: centered}

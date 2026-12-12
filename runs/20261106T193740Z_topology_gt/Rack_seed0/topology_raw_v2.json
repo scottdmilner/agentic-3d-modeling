@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "RackFactory", "verts": 23512, "edges": 29772, "faces": 5514, "tris": 0, "quads": 3638, "ngons": 1876, "non_manifold_edges": 20592, "boundary_edges": 20592, "loose_parts": 559, "closed_parts": 555, "modifiers": [], "cage_faces": 5514, "cage_tris": 0, "cage_quads": 3638, "cage_ngons": 1876, "subsurf_levels": 0}]}

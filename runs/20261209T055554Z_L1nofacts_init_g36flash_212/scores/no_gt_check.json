@@ -1,0 +1,15 @@
+{
+ "run": "20261209T055554Z_L1nofacts_init_g36flash_212",
+ "fail": [],
+ "warn": [],
+ "checked": {
+  "instances": 212,
+  "prompts": 467,
+  "images": 1620,
+  "unique_scripts": 445,
+  "gt_reference_images_hashed": 848,
+  "prompt_type": null,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+ },
+ "status": "PASS"
+}

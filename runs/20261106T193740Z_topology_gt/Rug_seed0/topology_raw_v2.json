@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "RugFactory", "verts": 256, "edges": 384, "faces": 130, "tris": 0, "quads": 128, "ngons": 2, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 130, "cage_tris": 0, "cage_quads": 128, "cage_ngons": 2, "subsurf_levels": 0}]}

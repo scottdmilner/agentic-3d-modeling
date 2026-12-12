@@ -1,0 +1,115 @@
+{
+ "A": "20261209T020459Z_L1_g36flash_212 (direct, restricted to the 60)",
+ "B": "20261209T192057Z_B1plain_or_ladder60 (OpenRouter)",
+ "n": 60,
+ "exec": {
+  "attempt0": {
+   "A": 0.5667,
+   "B": 0.45,
+   "B_gained": 8,
+   "B_lost": 15,
+   "p_mcnemar": 0.21003961563110352,
+   "agree": 37
+  },
+  "iter0": {
+   "A": 0.9667,
+   "B": 0.95,
+   "B_gained": 1,
+   "B_lost": 2,
+   "p_mcnemar": 1.0,
+   "agree": 57
+  }
+ },
+ "paired_iter0": {
+  "cd_trueyaw": {
+   "n": 56,
+   "B_better": 28,
+   "B_worse": 28,
+   "p_sign": 1.0,
+   "median_A": 0.02719,
+   "median_B": 0.02581
+  },
+  "cd_rot24": {
+   "n": 56,
+   "B_better": 29,
+   "B_worse": 27,
+   "p_sign": 0.8938530948350217,
+   "median_A": 0.02012,
+   "median_B": 0.0203
+  },
+  "dinov3_centered": {
+   "n": 56,
+   "B_better": 25,
+   "B_worse": 31,
+   "p_sign": 0.5044037600228256,
+   "median_A": 0.51326,
+   "median_B": 0.52045
+  },
+  "siglip2_centered": {
+   "n": 56,
+   "B_better": 31,
+   "B_worse": 25,
+   "p_sign": 0.5044037600228256,
+   "median_A": 0.80236,
+   "median_B": 0.81492
+  },
+  "fscore_2_ty": {
+   "n": 56,
+   "B_better": 30,
+   "B_worse": 26,
+   "p_sign": 0.6888797607233396,
+   "median_A": 0.34307,
+   "median_B": 0.34948
+  },
+  "floating_parts": {
+   "n": 55,
+   "B_better": 7,
+   "B_worse": 5,
+   "p_sign": 0.7744140625,
+   "median_A": 0.0,
+   "median_B": 0.0
+  },
+  "n_islands": {
+   "n": 55,
+   "B_better": 11,
+   "B_worse": 7,
+   "p_sign": 0.480682373046875,
+   "median_A": 1.0,
+   "median_B": 1.0
+  },
+  "loop_bad_term_per100": {
+   "n": 55,
+   "B_better": 35,
+   "B_worse": 19,
+   "p_sign": 0.0402235640957167,
+   "median_A": 22.38731,
+   "median_B": 17.52977
+  },
+  "high_valence_frac": {
+   "n": 55,
+   "B_better": 24,
+   "B_worse": 24,
+   "p_sign": 1.0,
+   "median_A": 0.00112,
+   "median_B": 0.00162
+  },
+  "dinov3_clay": {
+   "n": 56,
+   "B_better": 30,
+   "B_worse": 26,
+   "p_sign": 0.6888797607233396,
+   "median_A": 0.59227,
+   "median_B": 0.57139
+  }
+ },
+ "cost_usd_per_instance": {
+  "attempt0": {
+   "A": 0.062,
+   "B": 0.063
+  },
+  "iter0": {
+   "A": 0.0862,
+   "B": 0.0855
+  }
+ }
+}

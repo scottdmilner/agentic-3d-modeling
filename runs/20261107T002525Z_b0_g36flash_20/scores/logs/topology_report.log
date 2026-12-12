@@ -1,0 +1,101 @@
+
+== single vs GT [all]  n=10   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.132 [    0.426]   gen     0.000 [    0.287]     1 /   4
+  buried_area_frac           GT     0.003 [    0.223]   gen     0.000 [    0.077]     2 /   3
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.200]     1 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.200]     1 /   0
+  n_parts                    GT     2.500 [  144.500]   gen    51.500 [  193.600]     5 /   1
+  eff_parts                  GT     1.609 [  100.722]   gen     1.576 [   21.111]     3 /   4
+  largest_part_share         GT     0.702 [    0.580]   gen     0.748 [    0.628]     4 /   3
+  n_part_types               GT     2.000 [   10.800]   gen     3.500 [    9.200]     4 /   3
+  intersecting_part_frac     GT     0.696 [    0.539]   gen     0.113 [    0.297]     1 /   5
+  self_intersect_face_frac   GT     0.000 [    0.007]   gen     0.000 [    0.002]     1 /   1
+  cage_quad_ratio            GT     0.983 [    0.787]   gen     0.908 [    0.893]     3 /   7
+  cage_tri_ratio             GT     0.017 [    0.213]   gen     0.092 [    0.107]     7 /   3
+
+== single vs GT [organic]  n=6   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.632 [    0.544]   gen     0.000 [    0.161]     0 /   4
+  buried_area_frac           GT     0.208 [    0.354]   gen     0.000 [    0.063]     0 /   3
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.333]     1 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.333]     1 /   0
+  n_parts                    GT    23.000 [  240.000]   gen   104.000 [  160.000]     4 /   1
+  eff_parts                  GT    14.865 [  167.036]   gen     5.965 [   34.334]     2 /   3
+  largest_part_share         GT     0.143 [    0.383]   gen     0.357 [    0.460]     3 /   2
+  n_part_types               GT     4.500 [   17.333]   gen    11.500 [   14.167]     2 /   3
+  intersecting_part_frac     GT     0.985 [    0.732]   gen     0.185 [    0.304]     0 /   5
+  self_intersect_face_frac   GT     0.000 [    0.011]   gen     0.000 [    0.002]     1 /   1
+  cage_quad_ratio            GT     0.983 [    0.831]   gen     0.908 [    0.877]     1 /   5
+  cage_tri_ratio             GT     0.017 [    0.169]   gen     0.092 [    0.123]     5 /   1
+
+== single vs GT [manufactured]  n=4   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.000 [    0.250]   gen     0.452 [    0.476]     1 /   0
+  buried_area_frac           GT     0.000 [    0.027]   gen     0.013 [    0.099]     2 /   0
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.000]     0 /   0
+  n_parts                    GT     1.000 [    1.250]   gen     1.500 [  244.000]     1 /   0
+  eff_parts                  GT     1.000 [    1.250]   gen     1.088 [    1.276]     1 /   1
+  largest_part_share         GT     1.000 [    0.875]   gen     0.961 [    0.880]     1 /   1
+  n_part_types               GT     1.000 [    1.000]   gen     1.500 [    1.750]     2 /   0
+  intersecting_part_frac     GT     0.000 [    0.250]   gen     0.073 [    0.286]     1 /   0
+  self_intersect_face_frac   GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  cage_quad_ratio            GT     0.941 [    0.721]   gen     0.925 [    0.917]     2 /   2
+  cage_tri_ratio             GT     0.059 [    0.279]   gen     0.074 [    0.083]     2 /   2
+
+== vf2 vs GT [all]  n=10   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.132 [    0.426]   gen     0.000 [    0.286]     1 /   4
+  buried_area_frac           GT     0.003 [    0.223]   gen     0.000 [    0.075]     2 /   3
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.100]     1 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.100]     1 /   0
+  n_parts                    GT     2.500 [  144.500]   gen    30.500 [  191.400]     4 /   2
+  eff_parts                  GT     1.609 [  100.722]   gen     1.587 [   27.389]     3 /   4
+  largest_part_share         GT     0.702 [    0.580]   gen     0.743 [    0.643]     4 /   3
+  n_part_types               GT     2.000 [   10.800]   gen     3.000 [    9.000]     4 /   3
+  intersecting_part_frac     GT     0.696 [    0.539]   gen     0.111 [    0.330]     1 /   5
+  self_intersect_face_frac   GT     0.000 [    0.007]   gen     0.000 [    0.001]     1 /   1
+  cage_quad_ratio            GT     0.983 [    0.787]   gen     0.930 [    0.890]     4 /   6
+  cage_tri_ratio             GT     0.017 [    0.213]   gen     0.070 [    0.110]     6 /   4
+
+== vf2 vs GT [organic]  n=6   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.632 [    0.544]   gen     0.000 [    0.159]     0 /   4
+  buried_area_frac           GT     0.208 [    0.354]   gen     0.000 [    0.059]     0 /   3
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.167]     1 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.167]     1 /   0
+  n_parts                    GT    23.000 [  240.000]   gen    68.000 [  156.333]     3 /   2
+  eff_parts                  GT    14.865 [  167.036]   gen     3.727 [   44.798]     2 /   3
+  largest_part_share         GT     0.143 [    0.383]   gen     0.461 [    0.486]     3 /   2
+  n_part_types               GT     4.500 [   17.333]   gen    10.000 [   13.833]     2 /   3
+  intersecting_part_frac     GT     0.985 [    0.732]   gen     0.169 [    0.359]     0 /   5
+  self_intersect_face_frac   GT     0.000 [    0.011]   gen     0.000 [    0.002]     1 /   1
+  cage_quad_ratio            GT     0.983 [    0.831]   gen     0.931 [    0.872]     2 /   4
+  cage_tri_ratio             GT     0.017 [    0.169]   gen     0.068 [    0.127]     4 /   2
+
+== vf2 vs GT [manufactured]  n=4   (median [mean]; #categories gen higher / lower than GT)
+  penetrating_part_frac      GT     0.000 [    0.250]   gen     0.452 [    0.476]     1 /   0
+  buried_area_frac           GT     0.000 [    0.027]   gen     0.013 [    0.099]     2 /   0
+  floating_parts             GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  floating_area_frac         GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  n_islands                  GT     1.000 [    1.000]   gen     1.000 [    1.000]     0 /   0
+  n_parts                    GT     1.000 [    1.250]   gen     1.500 [  244.000]     1 /   0
+  eff_parts                  GT     1.000 [    1.250]   gen     1.088 [    1.276]     1 /   1
+  largest_part_share         GT     1.000 [    0.875]   gen     0.961 [    0.880]     1 /   1
+  n_part_types               GT     1.000 [    1.000]   gen     1.500 [    1.750]     2 /   0
+  intersecting_part_frac     GT     0.000 [    0.250]   gen     0.073 [    0.286]     1 /   0
+  self_intersect_face_frac   GT     0.000 [    0.000]   gen     0.000 [    0.000]     0 /   0
+  cage_quad_ratio            GT     0.941 [    0.721]   gen     0.922 [    0.916]     2 /   2
+  cage_tri_ratio             GT     0.059 [    0.279]   gen     0.078 [    0.084]     2 /   2
+
+== vf2 vs single  n=10
+  penetrating_part_frac      median Δ +0.0000 mean Δ -0.0013  lower(better) 0  higher(worse) 0
+  buried_area_frac           median Δ +0.0000 mean Δ -0.0022  lower(better) 1  higher(worse) 0
+  floating_parts             median Δ +0.0000 mean Δ -0.1000  lower(better) 1  higher(worse) 0
+  floating_area_frac         median Δ +0.0000 mean Δ -0.0001  lower(better) 0  higher(worse) 0
+  n_islands                  median Δ +0.0000 mean Δ -0.1000  lower(better) 1  higher(worse) 0
+
+wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261107T002525Z_b0_g36flash_20/snapshots/single/_metrics/topology_report.json
+
+--- stderr ---

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CauliflowerCoralFactory", "verts": 288812, "edges": 577656, "faces": 288828, "tris": 0, "quads": 288828, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 8, "closed_parts": 8, "modifiers": [], "cage_faces": 288828, "cage_tris": 0, "cage_quads": 288828, "cage_ngons": 0, "subsurf_levels": 0}]}

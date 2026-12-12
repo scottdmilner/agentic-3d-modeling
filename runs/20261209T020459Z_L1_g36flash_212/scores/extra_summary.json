@@ -1,0 +1,838 @@
+{
+ "gt_flow": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T152427Z_flow_gt",
+ "stages": {
+  "attempt0": {
+   "all": {
+    "n": 212,
+    "high_valence_frac": {
+     "n": 122,
+     "mean": 0.0325,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 122,
+     "mean": 33.4074,
+     "median": 19.42
+    },
+    "betti_norm_l1": {
+     "n": 122,
+     "mean": 8.2007,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 122,
+     "mean": 0.2388,
+     "median": 0.2089
+    },
+    "fscore_2_ty": {
+     "n": 122,
+     "mean": 0.4036,
+     "median": 0.4226
+    },
+    "normal_consistency_ty": {
+     "n": 122,
+     "mean": 0.6175,
+     "median": 0.6128
+    },
+    "non_manifold_frac": {
+     "n": 122,
+     "mean": 0.0802,
+     "median": 0.0002
+    },
+    "closed_parts_frac": {
+     "n": 122,
+     "mean": 0.6252,
+     "median": 0.9898
+    },
+    "self_intersect_face_frac": {
+     "n": 108,
+     "mean": 0.0181,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 120,
+     "mean": 0.8633,
+     "median": 0.8682
+    },
+    "dinov3_clay": {
+     "n": 120,
+     "mean": 0.5705,
+     "median": 0.5399
+    }
+   },
+   "organic": {
+    "n": 108,
+    "high_valence_frac": {
+     "n": 68,
+     "mean": 0.0498,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 68,
+     "mean": 34.7624,
+     "median": 15.1993
+    },
+    "betti_norm_l1": {
+     "n": 68,
+     "mean": 8.9657,
+     "median": 1.0014
+    },
+    "fscore_1_ty": {
+     "n": 68,
+     "mean": 0.2421,
+     "median": 0.2195
+    },
+    "fscore_2_ty": {
+     "n": 68,
+     "mean": 0.4036,
+     "median": 0.4238
+    },
+    "normal_consistency_ty": {
+     "n": 68,
+     "mean": 0.58,
+     "median": 0.5422
+    },
+    "non_manifold_frac": {
+     "n": 68,
+     "mean": 0.1203,
+     "median": 0.0033
+    },
+    "closed_parts_frac": {
+     "n": 68,
+     "mean": 0.5046,
+     "median": 0.4931
+    },
+    "self_intersect_face_frac": {
+     "n": 59,
+     "mean": 0.0181,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 66,
+     "mean": 0.8604,
+     "median": 0.8603
+    },
+    "dinov3_clay": {
+     "n": 66,
+     "mean": 0.546,
+     "median": 0.5288
+    }
+   },
+   "manufactured": {
+    "n": 104,
+    "high_valence_frac": {
+     "n": 54,
+     "mean": 0.0107,
+     "median": 0.0005
+    },
+    "loop_bad_term_per100": {
+     "n": 54,
+     "mean": 31.7012,
+     "median": 27.3499
+    },
+    "betti_norm_l1": {
+     "n": 54,
+     "mean": 7.2374,
+     "median": 0.9856
+    },
+    "fscore_1_ty": {
+     "n": 54,
+     "mean": 0.2347,
+     "median": 0.1917
+    },
+    "fscore_2_ty": {
+     "n": 54,
+     "mean": 0.4036,
+     "median": 0.4129
+    },
+    "normal_consistency_ty": {
+     "n": 54,
+     "mean": 0.6648,
+     "median": 0.6834
+    },
+    "non_manifold_frac": {
+     "n": 54,
+     "mean": 0.0296,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 54,
+     "mean": 0.777,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 49,
+     "mean": 0.018,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 54,
+     "mean": 0.8669,
+     "median": 0.8799
+    },
+    "dinov3_clay": {
+     "n": 54,
+     "mean": 0.6004,
+     "median": 0.5972
+    }
+   }
+  },
+  "iter0": {
+   "all": {
+    "n": 212,
+    "high_valence_frac": {
+     "n": 207,
+     "mean": 0.038,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 207,
+     "mean": 35.6728,
+     "median": 20.918
+    },
+    "betti_norm_l1": {
+     "n": 206,
+     "mean": 40.4515,
+     "median": 1.0014
+    },
+    "fscore_1_ty": {
+     "n": 208,
+     "mean": 0.2209,
+     "median": 0.1765
+    },
+    "fscore_2_ty": {
+     "n": 208,
+     "mean": 0.3769,
+     "median": 0.3481
+    },
+    "normal_consistency_ty": {
+     "n": 208,
+     "mean": 0.6117,
+     "median": 0.604
+    },
+    "non_manifold_frac": {
+     "n": 208,
+     "mean": 0.0625,
+     "median": 0.0002
+    },
+    "closed_parts_frac": {
+     "n": 208,
+     "mean": 0.6511,
+     "median": 0.9858
+    },
+    "self_intersect_face_frac": {
+     "n": 181,
+     "mean": 0.0231,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 205,
+     "mean": 0.8611,
+     "median": 0.8685
+    },
+    "dinov3_clay": {
+     "n": 205,
+     "mean": 0.5691,
+     "median": 0.5663
+    }
+   },
+   "organic": {
+    "n": 108,
+    "high_valence_frac": {
+     "n": 105,
+     "mean": 0.066,
+     "median": 0.0015
+    },
+    "loop_bad_term_per100": {
+     "n": 105,
+     "mean": 36.7986,
+     "median": 15.3846
+    },
+    "betti_norm_l1": {
+     "n": 104,
+     "mean": 73.6402,
+     "median": 1.0164
+    },
+    "fscore_1_ty": {
+     "n": 106,
+     "mean": 0.2133,
+     "median": 0.1765
+    },
+    "fscore_2_ty": {
+     "n": 106,
+     "mean": 0.3692,
+     "median": 0.3526
+    },
+    "normal_consistency_ty": {
+     "n": 106,
+     "mean": 0.5743,
+     "median": 0.5493
+    },
+    "non_manifold_frac": {
+     "n": 106,
+     "mean": 0.1033,
+     "median": 0.0133
+    },
+    "closed_parts_frac": {
+     "n": 106,
+     "mean": 0.5137,
+     "median": 0.5
+    },
+    "self_intersect_face_frac": {
+     "n": 90,
+     "mean": 0.0263,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 103,
+     "mean": 0.8523,
+     "median": 0.859
+    },
+    "dinov3_clay": {
+     "n": 103,
+     "mean": 0.5281,
+     "median": 0.5151
+    }
+   },
+   "manufactured": {
+    "n": 104,
+    "high_valence_frac": {
+     "n": 102,
+     "mean": 0.0092,
+     "median": 0.0003
+    },
+    "loop_bad_term_per100": {
+     "n": 102,
+     "mean": 34.5139,
+     "median": 27.3499
+    },
+    "betti_norm_l1": {
+     "n": 102,
+     "mean": 6.612,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 102,
+     "mean": 0.2287,
+     "median": 0.1747
+    },
+    "fscore_2_ty": {
+     "n": 102,
+     "mean": 0.3849,
+     "median": 0.3308
+    },
+    "normal_consistency_ty": {
+     "n": 102,
+     "mean": 0.6506,
+     "median": 0.6567
+    },
+    "non_manifold_frac": {
+     "n": 102,
+     "mean": 0.0202,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 102,
+     "mean": 0.7938,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 91,
+     "mean": 0.02,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 102,
+     "mean": 0.8699,
+     "median": 0.8801
+    },
+    "dinov3_clay": {
+     "n": 102,
+     "mean": 0.6105,
+     "median": 0.6211
+    }
+   }
+  },
+  "iter1": {
+   "all": {
+    "n": 212,
+    "high_valence_frac": {
+     "n": 207,
+     "mean": 0.037,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 206,
+     "mean": 34.5857,
+     "median": 20.5646
+    },
+    "betti_norm_l1": {
+     "n": 206,
+     "mean": 40.4772,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 208,
+     "mean": 0.2238,
+     "median": 0.177
+    },
+    "fscore_2_ty": {
+     "n": 208,
+     "mean": 0.3825,
+     "median": 0.3596
+    },
+    "normal_consistency_ty": {
+     "n": 208,
+     "mean": 0.6164,
+     "median": 0.6083
+    },
+    "non_manifold_frac": {
+     "n": 208,
+     "mean": 0.0626,
+     "median": 0.0002
+    },
+    "closed_parts_frac": {
+     "n": 208,
+     "mean": 0.6635,
+     "median": 0.9859
+    },
+    "self_intersect_face_frac": {
+     "n": 177,
+     "mean": 0.0216,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "organic": {
+    "n": 108,
+    "high_valence_frac": {
+     "n": 105,
+     "mean": 0.0635,
+     "median": 0.0014
+    },
+    "loop_bad_term_per100": {
+     "n": 104,
+     "mean": 35.8454,
+     "median": 15.4265
+    },
+    "betti_norm_l1": {
+     "n": 104,
+     "mean": 73.6841,
+     "median": 1.0013
+    },
+    "fscore_1_ty": {
+     "n": 106,
+     "mean": 0.2191,
+     "median": 0.1839
+    },
+    "fscore_2_ty": {
+     "n": 106,
+     "mean": 0.3743,
+     "median": 0.3664
+    },
+    "normal_consistency_ty": {
+     "n": 106,
+     "mean": 0.5817,
+     "median": 0.5532
+    },
+    "non_manifold_frac": {
+     "n": 106,
+     "mean": 0.103,
+     "median": 0.0036
+    },
+    "closed_parts_frac": {
+     "n": 106,
+     "mean": 0.5368,
+     "median": 0.5349
+    },
+    "self_intersect_face_frac": {
+     "n": 86,
+     "mean": 0.0236,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "manufactured": {
+    "n": 104,
+    "high_valence_frac": {
+     "n": 102,
+     "mean": 0.0098,
+     "median": 0.0005
+    },
+    "loop_bad_term_per100": {
+     "n": 102,
+     "mean": 33.3013,
+     "median": 25.9933
+    },
+    "betti_norm_l1": {
+     "n": 102,
+     "mean": 6.6192,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 102,
+     "mean": 0.2288,
+     "median": 0.1708
+    },
+    "fscore_2_ty": {
+     "n": 102,
+     "mean": 0.3911,
+     "median": 0.3503
+    },
+    "normal_consistency_ty": {
+     "n": 102,
+     "mean": 0.6525,
+     "median": 0.6631
+    },
+    "non_manifold_frac": {
+     "n": 102,
+     "mean": 0.0206,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 102,
+     "mean": 0.7951,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 91,
+     "mean": 0.0197,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   }
+  },
+  "iter2": {
+   "all": {
+    "n": 212,
+    "high_valence_frac": {
+     "n": 207,
+     "mean": 0.037,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 206,
+     "mean": 34.6772,
+     "median": 20.5646
+    },
+    "betti_norm_l1": {
+     "n": 206,
+     "mean": 40.465,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 208,
+     "mean": 0.2247,
+     "median": 0.177
+    },
+    "fscore_2_ty": {
+     "n": 208,
+     "mean": 0.3834,
+     "median": 0.3622
+    },
+    "normal_consistency_ty": {
+     "n": 208,
+     "mean": 0.6171,
+     "median": 0.6101
+    },
+    "non_manifold_frac": {
+     "n": 208,
+     "mean": 0.0608,
+     "median": 0.0002
+    },
+    "closed_parts_frac": {
+     "n": 208,
+     "mean": 0.6637,
+     "median": 0.9861
+    },
+    "self_intersect_face_frac": {
+     "n": 176,
+     "mean": 0.0235,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "organic": {
+    "n": 108,
+    "high_valence_frac": {
+     "n": 105,
+     "mean": 0.0635,
+     "median": 0.0014
+    },
+    "loop_bad_term_per100": {
+     "n": 104,
+     "mean": 36.0607,
+     "median": 15.4265
+    },
+    "betti_norm_l1": {
+     "n": 104,
+     "mean": 73.6498,
+     "median": 1.0003
+    },
+    "fscore_1_ty": {
+     "n": 106,
+     "mean": 0.2175,
+     "median": 0.1839
+    },
+    "fscore_2_ty": {
+     "n": 106,
+     "mean": 0.3727,
+     "median": 0.3685
+    },
+    "normal_consistency_ty": {
+     "n": 106,
+     "mean": 0.5821,
+     "median": 0.5581
+    },
+    "non_manifold_frac": {
+     "n": 106,
+     "mean": 0.0996,
+     "median": 0.0036
+    },
+    "closed_parts_frac": {
+     "n": 106,
+     "mean": 0.5371,
+     "median": 0.5349
+    },
+    "self_intersect_face_frac": {
+     "n": 85,
+     "mean": 0.0278,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   },
+   "manufactured": {
+    "n": 104,
+    "high_valence_frac": {
+     "n": 102,
+     "mean": 0.0097,
+     "median": 0.0003
+    },
+    "loop_bad_term_per100": {
+     "n": 102,
+     "mean": 33.2666,
+     "median": 25.9933
+    },
+    "betti_norm_l1": {
+     "n": 102,
+     "mean": 6.6295,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 102,
+     "mean": 0.2321,
+     "median": 0.1708
+    },
+    "fscore_2_ty": {
+     "n": 102,
+     "mean": 0.3946,
+     "median": 0.3503
+    },
+    "normal_consistency_ty": {
+     "n": 102,
+     "mean": 0.6534,
+     "median": 0.6655
+    },
+    "non_manifold_frac": {
+     "n": 102,
+     "mean": 0.0205,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 102,
+     "mean": 0.7952,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 91,
+     "mean": 0.0194,
+     "median": 0.0
+    },
+    "siglip2_clay": null,
+    "dinov3_clay": null
+   }
+  },
+  "iter3": {
+   "all": {
+    "n": 212,
+    "high_valence_frac": {
+     "n": 207,
+     "mean": 0.037,
+     "median": 0.0009
+    },
+    "loop_bad_term_per100": {
+     "n": 206,
+     "mean": 34.779,
+     "median": 20.5646
+    },
+    "betti_norm_l1": {
+     "n": 206,
+     "mean": 40.4686,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 208,
+     "mean": 0.2249,
+     "median": 0.177
+    },
+    "fscore_2_ty": {
+     "n": 208,
+     "mean": 0.3836,
+     "median": 0.3622
+    },
+    "normal_consistency_ty": {
+     "n": 208,
+     "mean": 0.6169,
+     "median": 0.6101
+    },
+    "non_manifold_frac": {
+     "n": 208,
+     "mean": 0.0608,
+     "median": 0.0002
+    },
+    "closed_parts_frac": {
+     "n": 208,
+     "mean": 0.6637,
+     "median": 0.9861
+    },
+    "self_intersect_face_frac": {
+     "n": 176,
+     "mean": 0.0235,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 205,
+     "mean": 0.8633,
+     "median": 0.8714
+    },
+    "dinov3_clay": {
+     "n": 205,
+     "mean": 0.5789,
+     "median": 0.5825
+    }
+   },
+   "organic": {
+    "n": 108,
+    "high_valence_frac": {
+     "n": 105,
+     "mean": 0.0635,
+     "median": 0.0014
+    },
+    "loop_bad_term_per100": {
+     "n": 104,
+     "mean": 36.0726,
+     "median": 15.4265
+    },
+    "betti_norm_l1": {
+     "n": 104,
+     "mean": 73.657,
+     "median": 1.0003
+    },
+    "fscore_1_ty": {
+     "n": 106,
+     "mean": 0.2177,
+     "median": 0.1839
+    },
+    "fscore_2_ty": {
+     "n": 106,
+     "mean": 0.3732,
+     "median": 0.3685
+    },
+    "normal_consistency_ty": {
+     "n": 106,
+     "mean": 0.5818,
+     "median": 0.5581
+    },
+    "non_manifold_frac": {
+     "n": 106,
+     "mean": 0.0996,
+     "median": 0.0039
+    },
+    "closed_parts_frac": {
+     "n": 106,
+     "mean": 0.5371,
+     "median": 0.5349
+    },
+    "self_intersect_face_frac": {
+     "n": 85,
+     "mean": 0.0278,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 103,
+     "mean": 0.8556,
+     "median": 0.859
+    },
+    "dinov3_clay": {
+     "n": 103,
+     "mean": 0.5451,
+     "median": 0.5332
+    }
+   },
+   "manufactured": {
+    "n": 104,
+    "high_valence_frac": {
+     "n": 102,
+     "mean": 0.0097,
+     "median": 0.0003
+    },
+    "loop_bad_term_per100": {
+     "n": 102,
+     "mean": 33.4599,
+     "median": 25.9933
+    },
+    "betti_norm_l1": {
+     "n": 102,
+     "mean": 6.6295,
+     "median": 1.0
+    },
+    "fscore_1_ty": {
+     "n": 102,
+     "mean": 0.2323,
+     "median": 0.1708
+    },
+    "fscore_2_ty": {
+     "n": 102,
+     "mean": 0.3945,
+     "median": 0.3503
+    },
+    "normal_consistency_ty": {
+     "n": 102,
+     "mean": 0.6535,
+     "median": 0.6655
+    },
+    "non_manifold_frac": {
+     "n": 102,
+     "mean": 0.0205,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 102,
+     "mean": 0.7952,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 91,
+     "mean": 0.0194,
+     "median": 0.0
+    },
+    "siglip2_clay": {
+     "n": 102,
+     "mean": 0.8711,
+     "median": 0.8799
+    },
+    "dinov3_clay": {
+     "n": 102,
+     "mean": 0.613,
+     "median": 0.6284
+    }
+   }
+  }
+ },
+ "clay_gt": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T180414Z_clay_gt"
+}

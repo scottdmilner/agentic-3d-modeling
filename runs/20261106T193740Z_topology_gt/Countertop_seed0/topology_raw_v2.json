@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "countertop_polygon", "verts": 146, "edges": 247, "faces": 99, "tris": 0, "quads": 71, "ngons": 28, "non_manifold_edges": 14, "boundary_edges": 4, "loose_parts": 1, "closed_parts": 0, "modifiers": [], "cage_faces": 99, "cage_tris": 0, "cage_quads": 71, "cage_ngons": 28, "subsurf_levels": 0}]}

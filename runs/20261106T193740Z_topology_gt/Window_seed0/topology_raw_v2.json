@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "WindowFactory", "verts": 1552, "edges": 2460, "faces": 1218, "tris": 0, "quads": 1212, "ngons": 6, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 155, "closed_parts": 155, "modifiers": [], "cage_faces": 1218, "cage_tris": 0, "cage_quads": 1212, "cage_ngons": 6, "subsurf_levels": 0}]}

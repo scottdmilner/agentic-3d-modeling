@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "PineconeFactory", "verts": 48712, "edges": 99056, "faces": 50206, "tris": 2728, "quads": 47476, "ngons": 2, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 96, "closed_parts": 96, "modifiers": [], "cage_faces": 50206, "cage_tris": 2728, "cage_quads": 47476, "cage_ngons": 2, "subsurf_levels": 0}]}

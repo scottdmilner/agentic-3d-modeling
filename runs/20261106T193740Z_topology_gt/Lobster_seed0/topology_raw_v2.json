@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "LobsterFactory", "verts": 2261066, "edges": 4549676, "faces": 2289082, "tris": 0, "quads": 2289082, "ngons": 0, "non_manifold_edges": 48612, "boundary_edges": 1152, "loose_parts": 6, "closed_parts": 5, "modifiers": [], "cage_faces": 2289082, "cage_tris": 0, "cage_quads": 2289082, "cage_ngons": 0, "subsurf_levels": 0}]}

@@ -1,0 +1,232 @@
+% FIRST DRAFT of Section 5 (Results), AI-written 2026-12-11 at the author's request, to be cut and rewritten.
+% Every number is taken from REPORT_OUTLINE.md / PAPER_NOTES.md §3, which give the run ID / analysis JSON.
+% Update the AI-use statement accordingly. Items marked [verify] were not confirmed against run data.
+% Condition names follow tables/main_results.tex (reader-friendly), not the internal codes.
+
+\section{Results}
+\label{sec:results}
+
+We organise the results by the three failure layers introduced in Section~1: whether the script runs at all
+(RQ1), whether the object has the right shape and holds together (RQ2), and whether the mesh is well built
+at the level of topology (RQ3). Table~\ref{tab:main} summarises every condition on all 212 categories;
+the paired tests that support each claim follow in Sections~\ref{sec:rq1}--\ref{sec:rq3}, and
+Section~\ref{sec:analyses} looks inside the loop at what goes wrong and how the agent fixes it.
+
+\subsection{Main results}
+\label{sec:main-table}
+
+Table~\ref{tab:main} reports executability over all 212 categories and every other metric over the instances
+each condition executed. Because conditions execute different subsets, we also report a common executed set:
+the 205 categories that every error-retry condition runs (full organic/manufactured and reliable/all splits
+are in Appendix~\ref{app:tables}). The table is descriptive. Means over different subsets are not paired
+comparisons, so we make no claim from a difference in the table alone; every claim below rests on a
+pre-registered paired test over the same instances.
+
+Two patterns are visible before any test. First, the single-attempt rows are the only ones far from full
+executability: every condition that retries on errors runs on 98--99.5\% of categories. Second, the
+conditions that differ most on part structure are the judge conditions, which cut the mean number of floating
+parts from 1.68 to 0.30--0.84, while shape metrics move very little across all rows.
+
+\subsection{RQ1: Tools fix first attempts}
+\label{sec:rq1}
+
+\paragraph{Error feedback saturates final executability.}
+Gemini 3.6 Flash's first script runs on 57.5\% of categories. Giving it the traceback and up to two retries
+raises this to 98.1\%: retries rescue 86 of the 90 first-attempt failures. This reproduces 3DCodeBench's
+finding for the previous model generation (0.479 to 0.946), and it means final executability is no longer
+where the headroom is. We therefore treat error retries as part of every condition and ask whether tools can
+move the \emph{first} attempt, which determines how many calls, tokens and seconds a working object costs.
+
+\paragraph{The API reference and the modelling helpers both raise first-attempt executability.}
+Adding the upstream Blender 5.0 API reference to the creator's prompt raises first-attempt executability from
+57.5\% to 69.3\% (+11.8 points, 95\% CI [+3.3, +20.3]; 58 categories gained, 33 lost, exact McNemar
+$p=0.012$). The modelling helpers raise it to 72.2\% (62 gained, 31 lost, Holm $p=0.010$). In both cases the
+gain is concentrated in manufactured objects (API reference: 51.9\% to 70.2\%, $p=0.007$; helpers: 51.9\% to
+74.0\%, Holm $p=0.008$), while organic objects improve less and not significantly.
+% [verify] why manufactured gains most (more API-heavy constructions: bevels, booleans, arrays?) before claiming a reason.
+
+The API reference works through the failure type it targets. Invented API calls, functions or arguments that
+do not exist in Blender 5.0, are the largest category of first-attempt failure (45 of 90); with the reference
+they halve to 23. API drift, calls that existed in an older Blender version, falls less (28 to 22). The
+reference also reduces the number of creator calls needed to reach a running script (1.56 to 1.36, Holm
+$p=0.010$), but the roughly 4.7k extra prompt tokens offset the savings, so the cost to reach a running script
+is unchanged. Once retries have run, both conditions execute almost everything, and shape and part structure
+at that stage do not differ from the plain error-retry condition.
+
+The helpers have a broader effect. Besides executability, objects built with the helper library in the
+prompt are closer to the ground truth on Chamfer distance in 124 categories and further in 82 (Holm
+$p=0.021$), with no loss in material-independent image similarity (clay DINOv3 102/101). The helpers' main
+target, cleaner topology, is not significant after correction (bad loop ends 110/88, Holm $p>0.1$; manufactured
+60/37, Holm $p=0.10$). A likely reason is adoption: only 25.9\% of scripts call any helper. In an exploratory
+split, scripts that do use helpers have far fewer bad loop ends (38/13, $p=0.0006$) but unchanged shape, while
+scripts that do not use them carry the shape gain (Chamfer 95/59, $p=0.005$). Since the helper documentation
+also contains generic modelling advice (``one connected mesh per part, no gaps or overlaps''), the shape gain
+may come from the advice rather than the functions; the bundle cannot separate the two, and the split is
+self-selected.
+
+\paragraph{Part of the executability gain is ``write less risky code''.}
+Both prompt changes also cut how often the creator writes material code, from 79\% of scripts to 43\% (API
+reference) and 38\% (helpers). Material code is stripped before scoring and is error-prone: among
+error-retry scripts, those with material code run less often on the first attempt (54.7\% vs 69.0\%). In a
+post hoc bound that counts every material-code failure as a success, the API reference's gain shrinks from
++11.8 to +8.0 points and is no longer significant ($p=0.082$), while the helpers' gain shrinks from +14.6 to
++10.4 points and remains significant ($p=0.026$). We therefore state the helpers' executability gain without
+qualification and the API reference's gain with this caveat. Writing less of the code that tends to break is
+still a real benefit to a user, but it is a different mechanism from writing correct API calls.
+
+\paragraph{Most API crashes are catchable before running Blender.}
+As a cheaper alternative to retries we built a static checker that validates every Blender API call in a
+script against an inventory dumped from the running Blender 5.0.0. Because we developed it on the first-attempt
+failures above, we report its performance on held-out scripts from the API-reference and helper runs, which
+use different prompts. With the checker frozen, it flags the failing line in 73 of 123 first-attempt crashes
+(59\%) and 78\% of crashes caused by API errors, with no false flags on 421 scripts that ran. Its accuracy on
+the development set (60\%) is almost the same, so we see no sign of overfitting. The checker cannot catch
+logic or mesh-state errors, which need execution, but it suggests that about three quarters of API crashes
+could be caught for free before a retry is spent.
+
+\subsection{RQ2: A separate judge fixes gaps; what it is shown does not matter}
+\label{sec:rq2}
+
+\paragraph{The judge reliably removes floating parts and slightly improves shape.}
+All judge conditions start from the identical error-retry script for each object and differ only in the
+review rounds that follow. Comparing each judge condition with its own starting script, the judge removes
+floating parts in every condition (judge with part facts: 19 objects improved, 4 worsened, Holm $p=0.005$;
+renders only: 14/2, Holm $p=0.008$). Shape also improves, but the effect is small. With renders only, Chamfer
+distance improves in 62 objects and worsens in 36 (Holm $p=0.011$) and DINOv3 similarity in 64 vs 34 (Holm
+$p=0.006$), but the mean Chamfer change is only about $-0.003$. The judge's main reliable contribution is
+therefore to assembly, not to the overall form of the object. A pilot on 20 categories had suggested a larger
+shape effect (6 of 7 revised objects improved), which did not replicate at 212, a reminder that $n=20$ is too
+small for these effects.
+
+\paragraph{A separate judge is no better than the benchmark's own self-critique.}
+3DCodeBench's own visual feedback stage has the creator critique renders of its own object and rewrite the
+script, with no separate judge. To test whether separating the roles matters, we ran this protocol verbatim
+from the same starting scripts, with the same model, objects and metrics, against a judge given renders only.
+The result is null. Self-critique beats the judge on Chamfer distance in 77 objects and loses in 88 (Holm
+$p=0.87$), and on DINOv3 similarity 84 vs 81 (Holm $p=0.88$). Floating parts (11/10) and islands (15/13) do not
+differ either, and the result is null in organic objects, manufactured objects, the reliable subset, and when
+both protocols are compared after the same number of rounds.
+
+The processes differ even though the outcomes do not. Self-critique revises 71\% of objects against the
+judge's 41\%, and 41 of its rewrites crashed and were reverted, because the upstream protocol does not retry
+failed fixes. It also removes floating parts by deleting them more often than the judge (9 objects vs 3).
+Self-critique is also more expensive: in a post hoc comparison it cost more for 145 objects and less for 62
+($p<10^{-8}$), \$0.045 vs \$0.034 per object for the review rounds. The judge acts as a cheap gatekeeper. It
+runs at low thinking effort, accepts most objects outright, and so triggers a full rewrite for only 86
+objects, while self-critique makes a full creator call with images for every check. This comparison is
+between protocols, not between one and two agents: the protocols also differ in the number of rounds, retries
+on failed fixes and prompts. We read it as showing that a separate judge is a reasonable design choice at
+lower cost, not that it is the cause of the judge's gains. One caveat is that this run's judge arm shows a
+weaker within-arm shape gain (Chamfer 46/40, $p=0.59$) than the earlier judge run with renders only (62/36);
+both are single samples.
+
+\paragraph{Measured part facts and diagnostic renders do not change shape.}
+We then varied what the judge sees, with two samples per condition. Adding measured facts about the object's
+own parts (floating parts, islands, penetrations, with the location of each floating part) leaves shape
+unchanged head to head: Chamfer 54/53 and DINOv3 55/52 (both Holm $p=1$). Replacing the shaded renders with
+clay, orthographic and part-coloured renders is also null (Chamfer 52/62, Holm $p=0.80$; DINOv3 53/61, Holm
+$p=0.80$). The quad-flow metrics are null in both comparisons.
+
+The facts do change \emph{how} gaps are fixed. Without facts, fewer parts penetrate another part (36 objects
+lower, 19 higher, Holm $p=0.060$), mostly in manufactured objects (21/6, $p=0.006$). With facts, the judge more
+often asks the creator to embed a floating part in its neighbour (Section~\ref{sec:analyses}), which removes
+the gap at the cost of overlap. Penetration has no preferred direction under our part-structure ordering, since
+sinking a floating part into its support is a legitimate fix, so we read this as a difference in behaviour, not
+a harm.
+
+These nulls are not equally informative. The render comparison is tight: its confidence interval on the mean
+Chamfer difference, [$-0.0009$, $+0.0011$], excludes an effect larger than roughly a third of the judge loop's
+own effect. The facts comparison is weaker and cannot rule out a moderate effect.
+% [verify] the exact power numbers from runs/_analysis/power.json before stating the excludable effect sizes.
+
+\subsection{RQ3: Topology is a signal problem}
+\label{sec:rq3}
+
+None of the judge conditions improves topology: across the judge loop, bad loop ends improve in 39 objects and
+worsen in 26, which is not significant, and the judge never raises topology in its feedback
+(Section~\ref{sec:analyses}). This could mean the model cannot build clean quad topology, or that nothing in
+the loop asks it to. To distinguish the two, we ran a capability ladder on a 60-object subset (30 organic, 30
+manufactured, all reliable), changing only the signal while keeping the model and objects fixed.
+% [verify] how the 60 were chosen (harness/topology_ladder_60.txt; PAPER_NOTES §3 ladder entry).
+
+\paragraph{Asking is enough to move topology.}
+Simply instructing the creator to model with clean quad topology reduces bad loop ends in 40 objects and
+increases them in 10 (Holm $p=5\times10^{-5}$), with shape unchanged. The capability was there; the default
+prompt did not ask for it.
+
+\paragraph{Measuring helps more.}
+Giving the creator measured topology facts about its own mesh, with up to two repair rounds and keeping a repair
+only if its own bad loop ends drop, improves 49 of 57 objects and reduces mean bad loop ends from 40.2 to 3.1
+per 100 edges. The keep rule guarantees part of this result, since a repair that does not lower the metric is
+discarded, so the stronger evidence is the size of the drop and the fact that held-out shape is unaffected
+(Chamfer 23/26). Figure~\ref{fig:hero} shows typical before/after wireframes.
+
+An obvious concern is that the agent improves topology by simplifying the mesh. A post hoc audit of the 49
+repaired objects finds that fine-detail metrics are flat (clay DINOv3 23/26, normal consistency 26/23). Ten of
+the 49 cross a fixed detail-loss threshold, roughly matched by objects that gain detail by the same amount, but
+the face count collapses for some objects (below half of the original in 7), and a few visibly lose detail
+(the pineapple's clay similarity drops by 0.23, the fish's by 0.12; Figure~\ref{fig:failure}). Most repairs do
+not trade detail for topology, but a detail guard would be needed before using this in practice.
+
+\paragraph{Topology facts also work inside the judge loop.}
+The repair rung has a keep rule that optimises the metric it reports, and it runs after the judge has finished.
+To test whether the signal still works without either advantage, we added the same topology facts to the
+judge's feedback in every round, with no keep rule, while the judge continued to push shape changes. Against a
+route-matched judge without topology facts on 58 objects, bad loop ends improve in 48 objects and worsen in 3
+(Holm $p=4\times10^{-11}$), and high-valence vertices in 33 vs 11 (Holm $p=0.0013$). Shape is unchanged
+(Chamfer 27/25, DINOv3 26/26, both Holm $p=1$). Within the arm, mean bad loop ends fall from 40.2 to 8.5 per 100
+edges (median 22.4 to 0.09), compared with 3.1 for the repair rung, so competing feedback costs some of the
+improvement but most of it survives. In manufactured objects, bad loop ends improve significantly but
+high-valence vertices do not (Holm $p=0.50$). These rewrites also merge parts: parts per object fall in 22
+objects and rise in 7, and penetration rises in 20 and falls in 6 (both Holm $p=0.016$), consistent with
+separate primitives being rebuilt as connected meshes. The arm chair in Figure~\ref{fig:gallery} is an example,
+going from scattered pieces to a coherent chair.
+
+Taken together, the ladder shows that the same cheap model that leaves topology untouched under visual feedback
+produces clean topology as soon as it is asked or given a measurement of its own output, without hurting shape.
+For this defect the bottleneck is the signal, not the model's ability.
+
+\subsection{Analyses: failure modes and how they are fixed}
+\label{sec:analyses}
+
+\paragraph{Why first attempts fail.}
+Of the 90 first-attempt failures at 212 categories, 50\% call an API that does not exist, 31\% use an API from
+an older Blender version, 16\% are ordinary Python logic errors and 3\% are invalid mesh-editing states. Overall
+81\% are Blender API errors (89\% in the replay of the previous model). Only 14\% of failures occur in material
+code, against 41\% for the previous model. Compared with the previous model's mix (47\% drift, 42\% invented),
+the newer model invents more and drifts less. This is the failure profile the API reference and the static checker
+target: the reference mainly removes invented calls, and the checker catches both kinds.
+
+\paragraph{What the judge asks for.}
+We classified the 1,239 issues raised by the judge across runs. Floating parts make up 30\%, shape complaints
+22\% and missing parts 17\%; no issue is about material or colour, so the judge follows its geometry-only
+instruction. The judge never raises topology, which is the direct motivation for RQ3. Issues about missing parts
+and shape are followed by held-out shape gains, whereas floating-part issues fix the count without improving
+shape. Repeated complaints are common: 23\% of issues in later rounds repeat a complaint from the previous round,
+and 35\% of floating-part complaints do, so the creator often needs more than one attempt to fix a gap.
+% [verify] which renders the judge sees when it ignores material (Cycles default vs clay).
+
+\paragraph{How gaps are fixed.}
+Removing a floating part can mean attaching it properly, sinking it into a neighbour, fusing it with another
+part, or deleting it. Across judge rounds that followed a floating-part complaint, the creator sank the part in
+42 cases, attached it in 38, fused it in 21 and deleted it in 8, and left it unchanged in 50. Sinking improves
+Chamfer (12/3, $p=0.035$) but increases penetration in 14 of 15 objects, which is the mechanism behind the higher
+penetration with facts: the facts-arm judge asks for embedding in 33\% of its floating-part issues against 17\%
+without facts.
+% [verify] the denominator of 33% vs 17% (share of floating-part issues? of instances?) in PAPER_NOTES §3 judge feedback analysis.
+Removing the defect is not always fixing the object: in the main judge run, of 21 objects with
+floating parts in the starting script, 10 lost them while their Chamfer distance got worse.
+
+\paragraph{Is the judge informative?}
+The judge sends back the objects that are actually worse: at the first round, objects it rejects have a higher
+median Chamfer distance than those it accepts (0.034 vs 0.022, Mann--Whitney $p=0.010$). Without facts, the change
+in its score between rounds tracks real changes in shape and image similarity; with facts, the score change is
+decoupled from shape, consistent with the facts steering it toward the named defect rather than the overall
+object. The judge is therefore a useful filter for which objects need work, even though the fixes it prompts are
+modest.
+
+\paragraph{Cost.}
+Our full loop costs \$0.106 per object at 2026 prices, including the shared first attempt and retries, compared
+with \$0.12--0.68 per object for the coding agents in prior work (Figure~\ref{fig:cost}). This is not a
+quality-per-dollar comparison, since the settings differ, but it shows the loop is cheap enough to run at
+benchmark scale. Gemini 3.6 Flash prices double on 1 January 2027.

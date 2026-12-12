@@ -1,0 +1,18 @@
+Loading encoder: dinov3  ->  facebook/dinov3-vitl16-pretrain-lvd1689m
+  loaded in 0.9s
+Encoding 516 images (rendered + reference)…
+  done in 16.0s, shape=(516, 1024)
+
+=== dinov3 image-image similarity — iter0 ===
+  Instances:                 65
+  With all 4 paired views:   64
+  view-paired       conditional=0.5070  penalized=0.4992
+  best-assignment   conditional=0.5236  penalized=0.5155
+  delta (best - paired)         conditional=0.0166  penalized=0.0163
+  Wrote /Users/scotthomework/CS329Z/project/runs/20261209T140746Z_B1apiref_g36flash_212/snapshots/iter0/_metrics/image_similarity_dinov3.json
+
+--- stderr ---
+W1209 07:57:37.016000 86559 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+
+Loading weights:   0%|          | 0/415 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 415/415 [00:00<00:00, 12085.32it/s]

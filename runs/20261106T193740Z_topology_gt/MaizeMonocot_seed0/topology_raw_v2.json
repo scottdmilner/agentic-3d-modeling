@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "MaizeMonocotFactory", "verts": 48032, "edges": 120930, "faces": 72922, "tris": 55213, "quads": 17707, "ngons": 2, "non_manifold_edges": 5332, "boundary_edges": 5287, "loose_parts": 22, "closed_parts": 2, "modifiers": [], "cage_faces": 72922, "cage_tris": 55213, "cage_quads": 17707, "cage_ngons": 2, "subsurf_levels": 0}]}

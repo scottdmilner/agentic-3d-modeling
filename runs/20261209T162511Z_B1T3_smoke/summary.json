@@ -1,0 +1,16 @@
+{
+  "total_cost_usd": 0.2167,
+  "creator_cost_usd": 0.2167,
+  "judge_cost_usd": 0,
+  "per_stage_cost_usd": {
+    "attempt0": 0.1846,
+    "iter0": 0.032
+  },
+  "stop_reasons": {
+    "SimpleDesk_seed0": "max_iters",
+    "Vase_seed0": "max_iters",
+    "Branch_seed0": "max_iters",
+    "Bathtub_seed0": "max_iters"
+  },
+  "price_warnings": []
+}

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CantileverStaircaseFactory", "verts": 2564, "edges": 4376, "faces": 2038, "tris": 0, "quads": 1842, "ngons": 196, "non_manifold_edges": 660, "boundary_edges": 298, "loose_parts": 113, "closed_parts": 111, "modifiers": [], "cage_faces": 2038, "cage_tris": 0, "cage_quads": 1842, "cage_ngons": 196, "subsurf_levels": 0}]}

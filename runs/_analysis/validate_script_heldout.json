@@ -1,0 +1,3940 @@
+{
+ "note": "Held-out evaluation of harness/validate_script.py (2026-12-11). Local, no API calls, no Blender. Held-out: not seen while building the checker.",
+ "frozen": {
+  "validate_script.py_sha256": "04fdab41ae26c1bb6a292cd63415d09a140248c3bdd6ed1e1b4b4b7ff779bd23",
+  "inventory_sha256": "8473ce2acccbc1f5c87f629af236e73e53631608659b490937313cdaf071e83b"
+ },
+ "recall": {
+  "apiref_attempt0": {
+   "strict": {
+    "overall": {
+     "flagged": {
+      "k": 41,
+      "n": 64,
+      "frac": 0.6406
+     },
+     "flagged_failing_line": {
+      "k": 36,
+      "n": 64,
+      "frac": 0.5625
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 22,
+       "n": 22,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 21,
+       "n": 22,
+       "frac": 0.9545
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 17,
+       "n": 23,
+       "frac": 0.7391
+      },
+      "flagged_failing_line": {
+       "k": 14,
+       "n": 23,
+       "frac": 0.6087
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 1,
+       "n": 8,
+       "frac": 0.125
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 8,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 1,
+       "n": 11,
+       "frac": 0.0909
+      },
+      "flagged_failing_line": {
+       "k": 1,
+       "n": 11,
+       "frac": 0.0909
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 19,
+       "n": 31,
+       "frac": 0.6129
+      },
+      "flagged_failing_line": {
+       "k": 17,
+       "n": 31,
+       "frac": 0.5484
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 22,
+       "n": 33,
+       "frac": 0.6667
+      },
+      "flagged_failing_line": {
+       "k": 19,
+       "n": 33,
+       "frac": 0.5758
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 29,
+       "n": 42,
+       "frac": 0.6905
+      },
+      "flagged_failing_line": {
+       "k": 25,
+       "n": 42,
+       "frac": 0.5952
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 4,
+       "n": 5,
+       "frac": 0.8
+      },
+      "flagged_failing_line": {
+       "k": 3,
+       "n": 5,
+       "frac": 0.6
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 8,
+       "n": 17,
+       "frac": 0.4706
+      },
+      "flagged_failing_line": {
+       "k": 8,
+       "n": 17,
+       "frac": 0.4706
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "op_kwarg": 4,
+     "bmesh_op": 22,
+     "module_attr": 1,
+     "modifier_attr": 4,
+     "op": 1,
+     "modifier_type": 1,
+     "node_type": 2,
+     "socket": 1
+    }
+   },
+   "attrs": {
+    "overall": {
+     "flagged": {
+      "k": 43,
+      "n": 64,
+      "frac": 0.6719
+     },
+     "flagged_failing_line": {
+      "k": 38,
+      "n": 64,
+      "frac": 0.5938
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 22,
+       "n": 22,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 22,
+       "n": 22,
+       "frac": 1.0
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 18,
+       "n": 23,
+       "frac": 0.7826
+      },
+      "flagged_failing_line": {
+       "k": 15,
+       "n": 23,
+       "frac": 0.6522
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 2,
+       "n": 8,
+       "frac": 0.25
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 8,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 1,
+       "n": 11,
+       "frac": 0.0909
+      },
+      "flagged_failing_line": {
+       "k": 1,
+       "n": 11,
+       "frac": 0.0909
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 21,
+       "n": 31,
+       "frac": 0.6774
+      },
+      "flagged_failing_line": {
+       "k": 18,
+       "n": 31,
+       "frac": 0.5806
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 22,
+       "n": 33,
+       "frac": 0.6667
+      },
+      "flagged_failing_line": {
+       "k": 20,
+       "n": 33,
+       "frac": 0.6061
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 30,
+       "n": 42,
+       "frac": 0.7143
+      },
+      "flagged_failing_line": {
+       "k": 26,
+       "n": 42,
+       "frac": 0.619
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 4,
+       "n": 5,
+       "frac": 0.8
+      },
+      "flagged_failing_line": {
+       "k": 3,
+       "n": 5,
+       "frac": 0.6
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 9,
+       "n": 17,
+       "frac": 0.5294
+      },
+      "flagged_failing_line": {
+       "k": 9,
+       "n": 17,
+       "frac": 0.5294
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "op_kwarg": 4,
+     "bmesh_op": 22,
+     "module_attr": 1,
+     "attr": 2,
+     "modifier_attr": 4,
+     "op": 1,
+     "modifier_type": 1,
+     "node_type": 2,
+     "socket": 1
+    }
+   },
+   "missed_fingerprints_top": [
+    [
+     "ValueError: faces.new(...): found the same (BMVert) used multiple times",
+     3
+    ],
+    [
+     "ValueError: faces.new(...): face already exists",
+     2
+    ],
+    [
+     "KeyError: (N, N, N)",
+     1
+    ],
+    [
+     "TypeError: bpy_struct: item.attr = val: enum \"MIDDLE\" not found in ('TOP', 'TOP_BASELINE', 'CENTER', 'BOTTOM_B",
+     1
+    ],
+    [
+     "TypeError: unsupported operand type(s) for -: 'float' and 'list'",
+     1
+    ],
+    [
+     "AttributeError: 'Mesh' object has no attribute 'calc_normals_split'",
+     1
+    ],
+    [
+     "NameError: name 'Matrix' is not defined",
+     1
+    ],
+    [
+     "TypeError: '>' not supported between instances of 'complex' and 'float'",
+     1
+    ],
+    [
+     "UnboundLocalError: cannot access local variable 'x' where it is not associated with a value",
+     1
+    ],
+    [
+     "AttributeError: 'BMVert' object has no attribute 'smooth'",
+     1
+    ],
+    [
+     "TypeError: to_mesh() takes exactly N argument (N given)",
+     1
+    ],
+    [
+     "AttributeError: 'ShaderNodeTexVoronoi' object has no attribute 'distance_metric'",
+     1
+    ],
+    [
+     "KeyError: 'faces'",
+     1
+    ],
+    [
+     "AttributeError: 'BMFace' object has no attribute 'calc_center'",
+     1
+    ],
+    [
+     "TypeError: verts.new(co): sequence index N expected a number, found 'complex' type,",
+     1
+    ]
+   ],
+   "missed_by_kind": {
+    "python_logic": 10,
+    "api_invented": 9,
+    "bmesh_state": 8,
+    "api_drift": 1
+   }
+  },
+  "t3_attempt0": {
+   "strict": {
+    "overall": {
+     "flagged": {
+      "k": 40,
+      "n": 59,
+      "frac": 0.678
+     },
+     "flagged_failing_line": {
+      "k": 37,
+      "n": 59,
+      "frac": 0.6271
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 8,
+       "n": 13,
+       "frac": 0.6154
+      },
+      "flagged_failing_line": {
+       "k": 8,
+       "n": 13,
+       "frac": 0.6154
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 31,
+       "n": 34,
+       "frac": 0.9118
+      },
+      "flagged_failing_line": {
+       "k": 29,
+       "n": 34,
+       "frac": 0.8529
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 0,
+       "n": 2,
+       "frac": 0.0
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 2,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 1,
+       "n": 10,
+       "frac": 0.1
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 10,
+       "frac": 0.0
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 18,
+       "n": 27,
+       "frac": 0.6667
+      },
+      "flagged_failing_line": {
+       "k": 16,
+       "n": 27,
+       "frac": 0.5926
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 22,
+       "n": 32,
+       "frac": 0.6875
+      },
+      "flagged_failing_line": {
+       "k": 21,
+       "n": 32,
+       "frac": 0.6562
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 28,
+       "n": 42,
+       "frac": 0.6667
+      },
+      "flagged_failing_line": {
+       "k": 27,
+       "n": 42,
+       "frac": 0.6429
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 4,
+       "n": 4,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 4,
+       "n": 4,
+       "frac": 1.0
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 8,
+       "n": 13,
+       "frac": 0.6154
+      },
+      "flagged_failing_line": {
+       "k": 6,
+       "n": 13,
+       "frac": 0.4615
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "bmesh_op": 25,
+     "op_kwarg": 2,
+     "module_attr": 3,
+     "socket": 4,
+     "modifier_attr": 3
+    }
+   },
+   "attrs": {
+    "overall": {
+     "flagged": {
+      "k": 59,
+      "n": 59,
+      "frac": 1.0
+     },
+     "flagged_failing_line": {
+      "k": 42,
+      "n": 59,
+      "frac": 0.7119
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 13,
+       "n": 13,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 12,
+       "n": 13,
+       "frac": 0.9231
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 34,
+       "n": 34,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 30,
+       "n": 34,
+       "frac": 0.8824
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 2,
+       "n": 2,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 2,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 10,
+       "n": 10,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 10,
+       "frac": 0.0
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 27,
+       "n": 27,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 19,
+       "n": 27,
+       "frac": 0.7037
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 32,
+       "n": 32,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 23,
+       "n": 32,
+       "frac": 0.7188
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 42,
+       "n": 42,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 31,
+       "n": 42,
+       "frac": 0.7381
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 4,
+       "n": 4,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 4,
+       "n": 4,
+       "frac": 1.0
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 13,
+       "n": 13,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 7,
+       "n": 13,
+       "frac": 0.5385
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "bmesh_op": 25,
+     "op_kwarg": 2,
+     "module_attr": 3,
+     "socket": 4,
+     "modifier_attr": 3,
+     "attr": 5
+    }
+   },
+   "missed_fingerprints_top": [
+    [
+     "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+     4
+    ],
+    [
+     "TypeError: expected 'Mesh' type found 'NoneType' instead",
+     2
+    ],
+    [
+     "TypeError: BlendDataObjects.new(): required parameter \"object_data\" not specified",
+     1
+    ],
+    [
+     "TypeError: create_tapered_leg() got an unexpected keyword argument 'top_loc'",
+     1
+    ],
+    [
+     "ReferenceError: StructRNA of type Object has been removed",
+     1
+    ],
+    [
+     "ValueError: faces.new(...): face already exists",
+     1
+    ],
+    [
+     "ValueError: mathutils.Euler(): invalid euler order 'ZXZ'",
+     1
+    ],
+    [
+     "TypeError: to_mesh() takes exactly N argument (N given)",
+     1
+    ],
+    [
+     "AttributeError: 'ParticleSettings' object has no attribute 'rendered_children_count'",
+     1
+    ],
+    [
+     "IndexError: list index out of range",
+     1
+    ],
+    [
+     "ValueError: math domain error",
+     1
+    ],
+    [
+     "NameError: name 'new_ringN' is not defined",
+     1
+    ],
+    [
+     "NameError: name 'create_block' is not defined",
+     1
+    ],
+    [
+     "AttributeError: 'BMFace' object has no attribute 'calc_center'",
+     1
+    ],
+    [
+     "ValueError: affect: 'VERTS' not found in (['VERTICES', 'EDGES'])",
+     1
+    ]
+   ],
+   "missed_by_kind": {
+    "python_logic": 10,
+    "api_invented": 5,
+    "bmesh_state": 2,
+    "api_drift": 5
+   }
+  },
+  "pooled_heldout": {
+   "strict": {
+    "overall": {
+     "flagged": {
+      "k": 81,
+      "n": 123,
+      "frac": 0.6585
+     },
+     "flagged_failing_line": {
+      "k": 73,
+      "n": 123,
+      "frac": 0.5935
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 30,
+       "n": 35,
+       "frac": 0.8571
+      },
+      "flagged_failing_line": {
+       "k": 29,
+       "n": 35,
+       "frac": 0.8286
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 48,
+       "n": 57,
+       "frac": 0.8421
+      },
+      "flagged_failing_line": {
+       "k": 43,
+       "n": 57,
+       "frac": 0.7544
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 1,
+       "n": 10,
+       "frac": 0.1
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 10,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 2,
+       "n": 21,
+       "frac": 0.0952
+      },
+      "flagged_failing_line": {
+       "k": 1,
+       "n": 21,
+       "frac": 0.0476
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 37,
+       "n": 58,
+       "frac": 0.6379
+      },
+      "flagged_failing_line": {
+       "k": 33,
+       "n": 58,
+       "frac": 0.569
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 44,
+       "n": 65,
+       "frac": 0.6769
+      },
+      "flagged_failing_line": {
+       "k": 40,
+       "n": 65,
+       "frac": 0.6154
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 57,
+       "n": 84,
+       "frac": 0.6786
+      },
+      "flagged_failing_line": {
+       "k": 52,
+       "n": 84,
+       "frac": 0.619
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 8,
+       "n": 9,
+       "frac": 0.8889
+      },
+      "flagged_failing_line": {
+       "k": 7,
+       "n": 9,
+       "frac": 0.7778
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 16,
+       "n": 30,
+       "frac": 0.5333
+      },
+      "flagged_failing_line": {
+       "k": 14,
+       "n": 30,
+       "frac": 0.4667
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "op_kwarg": 6,
+     "bmesh_op": 47,
+     "module_attr": 4,
+     "modifier_attr": 7,
+     "op": 1,
+     "modifier_type": 1,
+     "node_type": 2,
+     "socket": 5
+    }
+   },
+   "attrs": {
+    "overall": {
+     "flagged": {
+      "k": 102,
+      "n": 123,
+      "frac": 0.8293
+     },
+     "flagged_failing_line": {
+      "k": 80,
+      "n": 123,
+      "frac": 0.6504
+     }
+    },
+    "by_kind": {
+     "api_drift": {
+      "flagged": {
+       "k": 35,
+       "n": 35,
+       "frac": 1.0
+      },
+      "flagged_failing_line": {
+       "k": 34,
+       "n": 35,
+       "frac": 0.9714
+      }
+     },
+     "api_invented": {
+      "flagged": {
+       "k": 52,
+       "n": 57,
+       "frac": 0.9123
+      },
+      "flagged_failing_line": {
+       "k": 45,
+       "n": 57,
+       "frac": 0.7895
+      }
+     },
+     "bmesh_state": {
+      "flagged": {
+       "k": 4,
+       "n": 10,
+       "frac": 0.4
+      },
+      "flagged_failing_line": {
+       "k": 0,
+       "n": 10,
+       "frac": 0.0
+      }
+     },
+     "python_logic": {
+      "flagged": {
+       "k": 11,
+       "n": 21,
+       "frac": 0.5238
+      },
+      "flagged_failing_line": {
+       "k": 1,
+       "n": 21,
+       "frac": 0.0476
+      }
+     }
+    },
+    "by_group": {
+     "manufactured": {
+      "flagged": {
+       "k": 48,
+       "n": 58,
+       "frac": 0.8276
+      },
+      "flagged_failing_line": {
+       "k": 37,
+       "n": 58,
+       "frac": 0.6379
+      }
+     },
+     "organic": {
+      "flagged": {
+       "k": 54,
+       "n": 65,
+       "frac": 0.8308
+      },
+      "flagged_failing_line": {
+       "k": 43,
+       "n": 65,
+       "frac": 0.6615
+      }
+     }
+    },
+    "by_domain": {
+     "geometry": {
+      "flagged": {
+       "k": 72,
+       "n": 84,
+       "frac": 0.8571
+      },
+      "flagged_failing_line": {
+       "k": 57,
+       "n": 84,
+       "frac": 0.6786
+      }
+     },
+     "material": {
+      "flagged": {
+       "k": 8,
+       "n": 9,
+       "frac": 0.8889
+      },
+      "flagged_failing_line": {
+       "k": 7,
+       "n": 9,
+       "frac": 0.7778
+      }
+     },
+     "other": {
+      "flagged": {
+       "k": 22,
+       "n": 30,
+       "frac": 0.7333
+      },
+      "flagged_failing_line": {
+       "k": 16,
+       "n": 30,
+       "frac": 0.5333
+      }
+     }
+    },
+    "checks_that_hit_failing_line": {
+     "op_kwarg": 6,
+     "bmesh_op": 47,
+     "module_attr": 4,
+     "attr": 7,
+     "modifier_attr": 7,
+     "op": 1,
+     "modifier_type": 1,
+     "node_type": 2,
+     "socket": 5
+    }
+   },
+   "missed_fingerprints_top": [
+    [
+     "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+     4
+    ],
+    [
+     "ValueError: faces.new(...): face already exists",
+     3
+    ],
+    [
+     "ValueError: faces.new(...): found the same (BMVert) used multiple times",
+     3
+    ],
+    [
+     "TypeError: to_mesh() takes exactly N argument (N given)",
+     2
+    ],
+    [
+     "AttributeError: 'BMFace' object has no attribute 'calc_center'",
+     2
+    ],
+    [
+     "IndexError: list index out of range",
+     2
+    ],
+    [
+     "TypeError: expected 'Mesh' type found 'NoneType' instead",
+     2
+    ],
+    [
+     "KeyError: (N, N, N)",
+     1
+    ],
+    [
+     "TypeError: bpy_struct: item.attr = val: enum \"MIDDLE\" not found in ('TOP', 'TOP_BASELINE', 'CENTER', 'BOTTOM_B",
+     1
+    ],
+    [
+     "TypeError: unsupported operand type(s) for -: 'float' and 'list'",
+     1
+    ],
+    [
+     "AttributeError: 'Mesh' object has no attribute 'calc_normals_split'",
+     1
+    ],
+    [
+     "NameError: name 'Matrix' is not defined",
+     1
+    ],
+    [
+     "TypeError: '>' not supported between instances of 'complex' and 'float'",
+     1
+    ],
+    [
+     "UnboundLocalError: cannot access local variable 'x' where it is not associated with a value",
+     1
+    ],
+    [
+     "AttributeError: 'BMVert' object has no attribute 'smooth'",
+     1
+    ]
+   ],
+   "missed_by_kind": {
+    "python_logic": 20,
+    "api_invented": 14,
+    "bmesh_state": 10,
+    "api_drift": 6
+   }
+  }
+ },
+ "flag_rate_on_scripts_that_ran": {
+  "apiref_attempt0": {
+   "strict": {
+    "overall": {
+     "k": 0,
+     "n": 211,
+     "frac": 0.0
+    },
+    "by_group": {
+     "organic": {
+      "k": 0,
+      "n": 74,
+      "frac": 0.0
+     },
+     "manufactured": {
+      "k": 0,
+      "n": 73,
+      "frac": 0.0
+     }
+    },
+    "checks": {},
+    "examples": []
+   },
+   "attrs": {
+    "overall": {
+     "k": 0,
+     "n": 211,
+     "frac": 0.0
+    },
+    "by_group": {
+     "organic": {
+      "k": 0,
+      "n": 74,
+      "frac": 0.0
+     },
+     "manufactured": {
+      "k": 0,
+      "n": 73,
+      "frac": 0.0
+     }
+    },
+    "checks": {},
+    "examples": []
+   }
+  },
+  "t3_attempt0": {
+   "strict": {
+    "overall": {
+     "k": 0,
+     "n": 210,
+     "frac": 0.0
+    },
+    "by_group": {
+     "organic": {
+      "k": 0,
+      "n": 76,
+      "frac": 0.0
+     },
+     "manufactured": {
+      "k": 0,
+      "n": 77,
+      "frac": 0.0
+     }
+    },
+    "checks": {},
+    "examples": []
+   },
+   "attrs": {
+    "overall": {
+     "k": 210,
+     "n": 210,
+     "frac": 1.0
+    },
+    "by_group": {
+     "organic": {
+      "k": 76,
+      "n": 76,
+      "frac": 1.0
+     },
+     "manufactured": {
+      "k": 77,
+      "n": 77,
+      "frac": 1.0
+     }
+    },
+    "checks": {
+     "attr": 210
+    },
+    "examples": [
+     [
+      "AquariumTank_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Auger_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Bathtub_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BedFrame_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Bed_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Beetle_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BeverageFridge_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Bird_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Blanket_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BookColumn_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BookStack_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Book_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BoulderPile_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BoxComforter_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BrainCoral_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "BushCoral_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Bush_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CabinetDoorBase_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CabinetDoorIkea_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CabinetDrawerBase_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Cabinet_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "Can_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CantileverStaircase_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CeilingClassicLamp_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ],
+     [
+      "CeilingLight_seed0",
+      [
+       "no Blender/bmesh/mathutils/builtin attribute named 'b64decode'; did you mean 'decode'?"
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "dropped_as_duplicates_of_tuning": {
+  "apiref_attempt0": [],
+  "t3_attempt0": []
+ },
+ "per_failure": {
+  "apiref_attempt0": [
+   {
+    "instance": "ArmChair_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "KeyError: (1, 9, 0)",
+    "failing_line": 149,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Balloon_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: bpy_struct: item.attr = val: enum \"MIDDLE\" not found in ('TOP', 'TOP_BASELINE', 'CENTER', 'BOTTOM_BASELINE', 'BOTTOM')",
+    "failing_line": 54,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "BedFrame_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"load_factory_preferences\" unrecognized",
+    "failing_line": 8,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bpy.ops.wm.read_factory_settings has no keyword 'load_factory_preferences'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Bed_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 237,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Beetle_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_triangles\" is invalid for this operator",
+    "failing_line": 360,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_triangles'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Bird_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_triangles\" is invalid for this operator",
+    "failing_line": 561,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_triangles'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "BlenderRock_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "TypeError: unsupported operand type(s) for -: 'float' and 'list'",
+    "failing_line": 85,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "BookStack_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: faces.new(...): face already exists",
+    "failing_line": 359,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "BrainCoral_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: module 'mathutils.noise' has no attribute 'types'",
+    "failing_line": 38,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "module_attr"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "mathutils.noise has no attribute 'types'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "module_attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "BushCoral_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'Mesh' object has no attribute 'calc_normals_split'",
+    "failing_line": 263,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 3,
+    "strict_first": "NodeGroupInput has no output socket 'Geometry'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "Bush_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "NameError: name 'Matrix' is not defined",
+    "failing_line": 165,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "CabinetDoorBase_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BevelModifier' object has no attribute 'limit_mode'",
+    "failing_line": 313,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "a BEVEL modifier has no attribute 'limit_mode'; did you mean 'limit_method'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "CantileverStaircase_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 319,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Carnivore_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: Calling operator \"bpy.ops.mesh.primitive_icosphere_add\" error, could not be found",
+    "failing_line": 14,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bpy.ops.mesh.primitive_icosphere_add does not exist; did you mean 'mesh.primitive_ico_sphere_add'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "CauliflowerCoral_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_icosphere: keyword \"diameter\" is invalid for this operator",
+    "failing_line": 17,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_icosphere has no keyword 'diameter'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "CeilingClassicLamp_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: faces.new(...): found the same (BMVert) used multiple times",
+    "failing_line": 46,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "CeilingLight_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_trig\" is invalid for this operator",
+    "failing_line": 72,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_trig'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Chameleon_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "TypeError: '>' not supported between instances of 'complex' and 'float'",
+    "failing_line": 74,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "ColumnarCactus_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_uvsphere: keyword \"diameter\" is invalid for this operator",
+    "failing_line": 102,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.create_uvsphere has no keyword 'diameter'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Comforter_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "UnboundLocalError: cannot access local variable 'x' where it is not associated with a value",
+    "failing_line": 95,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "DiffGrowthBaseCoral_seed0",
+    "kind": "api_drift",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'SolidifyModifier' object has no attribute 'use_rim_even'",
+    "failing_line": 234,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "a SOLIDIFY modifier has no attribute 'use_rim_even'; did you mean 'use_rim_only'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Dishwasher_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 155,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "DoorCasing_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: faces.new(...): face already exists",
+    "failing_line": 170,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "ElkhornCoral_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"edgeloop_fill_with_face\" doesn't exist",
+    "failing_line": 102,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 4,
+    "strict_first": "bmesh.ops.edgeloop_fill_with_face does not exist; did you mean 'edgeloop_fill'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "FanCoral_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: ObjectModifiers.new(): error with keyword argument \"type\" -  enum \"NODETREE\" not found in ('GREASE_PENCIL_VERTEX_WEIGHT_PROXIMITY', 'DATA_TRANSFER', ",
+    "failing_line": 249,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_type"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "NodeGroupInput has no output socket 'Geometry'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_type"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Fish_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'BMVert' object has no attribute 'smooth'",
+    "failing_line": 164,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "FlowerPlant_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: to_mesh() takes exactly 1 argument (0 given)",
+    "failing_line": 302,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "FoodBox_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"do_unlink\" unrecognized",
+    "failing_line": 14,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bpy.ops.object.delete has no keyword 'do_unlink'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "FruitApple_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 21,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "FruitContainer_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_uvsphere: keyword \"diameter\" is invalid for this operator",
+    "failing_line": 98,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.create_uvsphere has no keyword 'diameter'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "GlowingRocks_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 38,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "HoneycombCoral_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'ShaderNodeTexVoronoi' object has no attribute 'distance_metric'",
+    "failing_line": 74,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 3,
+    "strict_first": "NodeGroupInput has no output socket 'Geometry'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "HookBase_seed0",
+    "kind": "bmesh_state",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "KeyError: 'faces'",
+    "failing_line": 155,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "KitchenIsland_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_subdiv\" is invalid for this operator",
+    "failing_line": 37,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_subdiv'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "KitchenSpace_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"insert_mesh\" doesn't exist",
+    "failing_line": 187,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.insert_mesh does not exist; did you mean 'inset_region'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "LeafPalmPlant_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "TypeError: bpy_struct: item.attr = val: enum \"CONSTRAIN\" not found in ('FIXED', 'EVEN', 'CONSTRAINTS')",
+    "failing_line": 206,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "'CONSTRAIN' is not a valid nonmanifold_thickness_mode for a SOLIDIFY modifier; did you mean 'CONSTRAINTS'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Lid_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BMFace' object has no attribute 'calc_center'",
+    "failing_line": 192,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Lobster_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: verts.new(co): sequence index 2 expected a number, found 'complex' type,",
+    "failing_line": 93,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Microwave_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_subdiv\" is invalid for this operator",
+    "failing_line": 60,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_subdiv'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Moss_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "RuntimeError: Error: Node type ShaderNodeColorAttribute undefined",
+    "failing_line": 330,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "node_type"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "node type 'ShaderNodeColorAttribute' does not exist; did you mean 'ShaderNodeAttribute'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "node_type"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "MushroomStem_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "IndexError: list index out of range",
+    "failing_line": 140,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Mussel_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "RuntimeError: Error: Node type ShaderNodeTextureCoordinate undefined",
+    "failing_line": 26,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "node_type"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "node type 'ShaderNodeTextureCoordinate' does not exist; did you mean 'ShaderNodeTexCoord'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "node_type"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Pallet_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BMEdge' object has no attribute 'vector'",
+    "failing_line": 36,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_triangles'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Pan_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: spin: keyword \"dduplicate\" is invalid for this operator",
+    "failing_line": 109,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.spin has no keyword 'dduplicate'; did you mean 'use_duplicate'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Pants_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "KeyError: 'geom'",
+    "failing_line": 121,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "PrickyPearBaseCactus_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_uvsphere: keyword \"u_subsegments\" is invalid for this operator",
+    "failing_line": 22,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.create_uvsphere has no keyword 'u_subsegments'; did you mean 'u_segments'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "RangeHood_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"do_unlink\" unrecognized",
+    "failing_line": 8,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bpy.ops.object.delete has no keyword 'do_unlink'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "ReedBranchMonocot_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "UnboundLocalError: cannot access local variable 'out_vec' where it is not associated with a value",
+    "failing_line": 99,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Rug_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"create_cylinder\" doesn't exist",
+    "failing_line": 117,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cylinder does not exist; did you mean 'create_cone'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Scallop_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_triangles\" is invalid for this operator",
+    "failing_line": 236,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_triangles'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Shirt_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: faces.new(...): found the same (BMVert) used multiple times",
+    "failing_line": 112,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "SideTable_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: faces.new(...): found the same (BMVert) used multiple times",
+    "failing_line": 215,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 1,
+    "strict_first": "a BEVEL modifier has no attribute 'limit_mode'; did you mean 'limit_method'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "SimpleDesk_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'MeshPolygon' object has no attribute 'smooth'",
+    "failing_line": 51,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "SpatulaOnHookBase_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_cone: keyword \"diameter1\" is invalid for this operator",
+    "failing_line": 23,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 4,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'diameter1'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "Spoon_seed0",
+    "kind": "api_drift",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'MirrorModifier' object has no attribute 'use_bisect_on_mirror'",
+    "failing_line": 147,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "a MIRROR modifier has no attribute 'use_bisect_on_mirror'; did you mean 'use_bisect_axis'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "TV_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"do_unlink\" unrecognized",
+    "failing_line": 8,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bpy.ops.object.delete has no keyword 'do_unlink'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "TableCoral_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'VoronoiTexture' object has no attribute 'voronoi_scale'",
+    "failing_line": 295,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Tap_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: verts: found the same (BMVert) used multiple times",
+    "failing_line": 207,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "TaroMonocot_seed0",
+    "kind": "api_drift",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "KeyError: 'bpy_prop_collection[key]: key \"Subsurface Color\" not found'",
+    "failing_line": 413,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "socket"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "ShaderNodeBsdfPrincipled has no input socket 'Subsurface Color'; did you mean 'Subsurface Scale'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "socket"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "TreeFlower_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "IndexError: BMElemSeq[index]: outdated internal index table, run ensure_lookup_table() first",
+    "failing_line": 179,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "Tree_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'GeometryNodeDistributePointsOnFaces' object has no attribute 'dist_mode'",
+    "failing_line": 284,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 4,
+    "strict_first": "NodeGroupInput has no output socket 'Geometry'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "TwigCoral_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'BMFace' object has no attribute 'co'",
+    "failing_line": 171,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": false,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 0
+   },
+   {
+    "instance": "VeratrumEarMonocot_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: solidify: keyword \"faces\" is invalid for this operator",
+    "failing_line": 134,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.solidify has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "VeratrumMonocot_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: solidify: keyword \"faces\" is invalid for this operator",
+    "failing_line": 148,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.solidify has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   }
+  ],
+  "t3_attempt0": [
+   {
+    "instance": "AgaveMonocot_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "TypeError: BlendDataObjects.new(): required parameter \"object_data\" not specified",
+    "failing_line": 300,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "ArmChair_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_tapered_leg() got an unexpected keyword argument 'top_loc'",
+    "failing_line": 328,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Balloon_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"inset_faces\" doesn't exist",
+    "failing_line": 181,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.inset_faces does not exist; did you mean 'dissolve_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "BananaMonocot_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"type\" unrecognized",
+    "failing_line": 364,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bpy.ops.object.convert has no keyword 'type'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "BasketBase_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: module 'bmesh' has no attribute 'from_mesh'",
+    "failing_line": 57,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "module_attr"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh has no attribute 'from_mesh'; did you mean 'from_edit_mesh'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "module_attr"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "BathroomSink_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "manufactured",
+    "fingerprint": "KeyError: 'bpy_prop_collection[key]: key \"Shader\" not found'",
+    "failing_line": 114,
+    "strict_n_guarded": 1,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "socket"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "ShaderNodeBsdfPrincipled has no output socket 'Shader'",
+    "attrs_n_guarded": 1,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "socket"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "BlenderRock_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 30,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Bottle_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: spin: keyword \"weld_duplicates\" is invalid for this operator",
+    "failing_line": 22,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 4,
+    "strict_first": "bmesh.ops.spin has no keyword 'weld_duplicates'; did you mean 'use_duplicate'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 5
+   },
+   {
+    "instance": "Boulder_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 22,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Bowl_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"normal_update_coords\" doesn't exist",
+    "failing_line": 56,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.normal_update_coords does not exist; did you mean 'rotate_colors'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Branch_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: weld_verts: keyword \"verts\" is invalid for this operator",
+    "failing_line": 55,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 4,
+    "strict_first": "bmesh.ops.weld_verts has no keyword 'verts'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 5
+   },
+   {
+    "instance": "Carnivore_seed0",
+    "kind": "api_drift",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'MirrorModifier' object has no attribute 'use_merge'",
+    "failing_line": 100,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "a MIRROR modifier has no attribute 'use_merge'; did you mean 'use_mirror_merge'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "CauliflowerCoral_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "ReferenceError: StructRNA of type Object has been removed",
+    "failing_line": 110,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Crab_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "KeyError: 'bpy_prop_collection[key]: key \"Shader\" not found'",
+    "failing_line": 58,
+    "strict_n_guarded": 1,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "socket"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "ShaderNodeBsdfPrincipled has no output socket 'Shader'",
+    "attrs_n_guarded": 1,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "socket"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "ElkhornCoral_seed0",
+    "kind": "bmesh_state",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "ValueError: faces.new(...): face already exists",
+    "failing_line": 184,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "FanCoral_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'WireframeModifier' object has no attribute 'thickness_factor'",
+    "failing_line": 273,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "a WIREFRAME modifier has no attribute 'thickness_factor'; did you mean 'thickness'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Fish_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"create_torus\" doesn't exist",
+    "failing_line": 160,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.create_torus does not exist; did you mean 'create_vert'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "FlowerPlant_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "ValueError: mathutils.Euler(): invalid euler order 'ZXZ'",
+    "failing_line": 272,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Flower_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: to_mesh() takes exactly 1 argument (0 given)",
+    "failing_line": 185,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "FlyingBird_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: expected 'Mesh' type found 'NoneType' instead",
+    "failing_line": 159,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "FoodBag_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+    "failing_line": 296,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "FruitStarfruit_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 98,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "FruitStrawberry_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 95,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "GrassesMonocot_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+    "failing_line": 256,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Herbivore_seed0",
+    "kind": "api_drift",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'ParticleSettings' object has no attribute 'rendered_children_count'",
+    "failing_line": 273,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "HoneycombCoral_seed0",
+    "kind": "api_drift",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "ImportError: cannot import name 'Noise' from 'mathutils' (unknown location)",
+    "failing_line": 4,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "module_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "mathutils has no attribute 'Noise'; did you mean 'noise'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "module_attr"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "LeafPine_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+    "failing_line": 296,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Leaf_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 179,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "LeatherCoral_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 212,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Lichen_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: create_cone: keyword \"diameter1\" is invalid for this operator",
+    "failing_line": 160,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'diameter1'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Lobster_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"subdivide\" doesn't exist",
+    "failing_line": 219,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.subdivide does not exist; did you mean 'unsubdivide'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Mirror_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 115,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 7,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 8
+   },
+   {
+    "instance": "Monitor_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "IndexError: list index out of range",
+    "failing_line": 50,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "MushroomCap_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "ValueError: math domain error",
+    "failing_line": 77,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.recalculate_face_normals does not exist; did you mean 'recalc_face_normals'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Mussel_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "KeyError: 'bpy_prop_collection[key]: key \"Color\" not found'",
+    "failing_line": 83,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "socket"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "ShaderNodeMix has no output socket 'Color'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "socket"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "NatureShelfTrinkets_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "NameError: name 'new_ring2' is not defined",
+    "failing_line": 181,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "Oven_seed0",
+    "kind": "python_logic",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "NameError: name 'create_block' is not defined",
+    "failing_line": 3,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 16
+   },
+   {
+    "instance": "Pallet_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 117,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Pan_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BMFace' object has no attribute 'calc_center'",
+    "failing_line": 117,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 8,
+    "strict_first": "bmesh.ops.normal_update_coords does not exist; did you mean 'rotate_colors'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 10
+   },
+   {
+    "instance": "Pillar_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'Mesh' object has no attribute 'calc_normals'",
+    "failing_line": 396,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "PlateBase_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"normal_update\" doesn't exist",
+    "failing_line": 60,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 2,
+    "strict_first": "bmesh.ops.normal_update does not exist",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 3
+   },
+   {
+    "instance": "Pot_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 79,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Rack_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_edge_only: keyword \"translate\" is invalid for this operator",
+    "failing_line": 56,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.extrude_edge_only has no keyword 'translate'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "ReactionDiffusionBaseCoral_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "AttributeError: module 'mathutils.noise' has no attribute 'types'",
+    "failing_line": 145,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "module_attr"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "mathutils.noise has no attribute 'types'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "module_attr"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "SideTable_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "ValueError: affect: 'VERTS' not found in (['VERTICES', 'EDGES'])",
+    "failing_line": 37,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "SimpleBookcase_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BooleanModifier' object has no attribute 'target'",
+    "failing_line": 149,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "modifier_attr"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "a BOOLEAN modifier has no attribute 'target'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "modifier_attr"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "SingleCabinet_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 109,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "SpinyLobster_seed0",
+    "kind": "api_invented",
+    "domain": "other",
+    "group": "organic",
+    "fingerprint": "TypeError: Converting py args to operator properties:: keyword \"all\" unrecognized",
+    "failing_line": 10,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "op_kwarg"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bpy.ops.object.delete has no keyword 'all'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "op_kwarg"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "SpiralStaircase_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: verts.new() takes at most 2 arguments (3 given)",
+    "failing_line": 353,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "StandingSink_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 64,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 5,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 6
+   },
+   {
+    "instance": "StraightStaircase_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'BMVertSeq' object has no attribute 'extend'",
+    "failing_line": 154,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Succulent_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"normal_update_normals\" doesn't exist",
+    "failing_line": 112,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.normal_update_normals does not exist; did you mean 'recalc_face_normals'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "TaroMonocot_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 192,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Towel_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: 'int' object has no attribute 'index'",
+    "failing_line": 246,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "TreeFlower_seed0",
+    "kind": "python_logic",
+    "domain": "geometry",
+    "group": "organic",
+    "fingerprint": "TypeError: expected 'Mesh' type found 'NoneType' instead",
+    "failing_line": 138,
+    "strict_n_guarded": 0,
+    "strict_flagged": false,
+    "strict_flagged_line": false,
+    "strict_checks_on_line": [],
+    "strict_n_findings": 0,
+    "strict_first": null,
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": false,
+    "attrs_checks_on_line": [],
+    "attrs_n_findings": 1
+   },
+   {
+    "instance": "TriangleShelf_seed0",
+    "kind": "api_drift",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: create_cone: keyword \"cap_trig\" is invalid for this operator",
+    "failing_line": 42,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.create_cone has no keyword 'cap_trig'; did you mean 'cap_tris'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   },
+   {
+    "instance": "TwigCoral_seed0",
+    "kind": "api_invented",
+    "domain": "material",
+    "group": "organic",
+    "fingerprint": "KeyError: 'bpy_prop_collection[key]: key \"Value\" not found'",
+    "failing_line": 203,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "socket"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "ShaderNodeMapRange has no output socket 'Value'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "socket"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "WallArt_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "TypeError: extrude_face_region: keyword \"faces\" is invalid for this operator",
+    "failing_line": 213,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 1,
+    "strict_first": "bmesh.ops.extrude_face_region has no keyword 'faces'",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 2
+   },
+   {
+    "instance": "Window_seed0",
+    "kind": "api_invented",
+    "domain": "geometry",
+    "group": "manufactured",
+    "fingerprint": "AttributeError: BMeshOpsModule: operator \"reorient_faces\" doesn't exist",
+    "failing_line": 158,
+    "strict_n_guarded": 0,
+    "strict_flagged": true,
+    "strict_flagged_line": true,
+    "strict_checks_on_line": [
+     "bmesh_op"
+    ],
+    "strict_n_findings": 3,
+    "strict_first": "bmesh.ops.reorient_faces does not exist; did you mean 'reverse_faces'?",
+    "attrs_n_guarded": 0,
+    "attrs_flagged": true,
+    "attrs_flagged_line": true,
+    "attrs_checks_on_line": [
+     "bmesh_op"
+    ],
+    "attrs_n_findings": 4
+   }
+  ]
+ }
+}

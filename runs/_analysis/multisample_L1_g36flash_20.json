@@ -1,0 +1,264 @@
+{
+ "runs": [
+  "runs/20261107T035136Z_L1_g36flash_20",
+  "runs/20261209T033256Z_L1_g36flash_20_s2",
+  "runs/20261209T033310Z_L1_g36flash_20_s3"
+ ],
+ "per_sample": {
+  "20261107T035136Z_L1_g36flash_20": {
+   "B0": {
+    "exec": 0.4,
+    "note": "loop oracle; no shape metrics"
+   },
+   "B1": {
+    "exec": 0.9,
+    "cd_trueyaw": 0.0586,
+    "cd_trueyaw_median": 0.0362,
+    "cd_yawmin": 0.0373,
+    "cd_yawmin_median": 0.0307,
+    "siglip2": 0.805,
+    "siglip2_median": 0.8145,
+    "dinov3": 0.4877,
+    "dinov3_median": 0.4928,
+    "siglip2_centered": 0.8142,
+    "siglip2_centered_median": 0.811,
+    "dinov3_centered": 0.4989,
+    "dinov3_centered_median": 0.4928,
+    "floating_parts": 7.3333,
+    "floating_parts_median": 0.0,
+    "n_islands": 8.3333,
+    "n_islands_median": 1.0
+   },
+   "L1": {
+    "exec": 0.9,
+    "cd_trueyaw": 0.0523,
+    "cd_trueyaw_median": 0.0263,
+    "cd_yawmin": 0.0361,
+    "cd_yawmin_median": 0.0256,
+    "siglip2": 0.8085,
+    "siglip2_median": 0.8139,
+    "dinov3": 0.4876,
+    "dinov3_median": 0.4928,
+    "siglip2_centered": 0.8186,
+    "siglip2_centered_median": 0.8094,
+    "dinov3_centered": 0.5172,
+    "dinov3_centered_median": 0.5016,
+    "floating_parts": 0.0,
+    "floating_parts_median": 0.0,
+    "n_islands": 1.0,
+    "n_islands_median": 1.0
+   },
+   "n_revised": 7
+  },
+  "20261209T033256Z_L1_g36flash_20_s2": {
+   "B0": {
+    "exec": 0.35,
+    "cd_trueyaw": 0.1062,
+    "cd_trueyaw_median": 0.0428,
+    "cd_yawmin": 0.0282,
+    "cd_yawmin_median": 0.0242,
+    "siglip2": 0.7632,
+    "siglip2_median": 0.7819,
+    "dinov3": 0.4609,
+    "dinov3_median": 0.54,
+    "siglip2_centered": 0.7633,
+    "siglip2_centered_median": 0.7825,
+    "dinov3_centered": 0.461,
+    "dinov3_centered_median": 0.54,
+    "floating_parts": 0.0,
+    "floating_parts_median": 0.0,
+    "n_islands": 1.0,
+    "n_islands_median": 1.0
+   },
+   "B1": {
+    "exec": 1.0,
+    "cd_trueyaw": 0.0542,
+    "cd_trueyaw_median": 0.031,
+    "cd_yawmin": 0.0322,
+    "cd_yawmin_median": 0.0304,
+    "siglip2": 0.804,
+    "siglip2_median": 0.8245,
+    "dinov3": 0.516,
+    "dinov3_median": 0.5235,
+    "siglip2_centered": 0.8026,
+    "siglip2_centered_median": 0.8245,
+    "dinov3_centered": 0.5176,
+    "dinov3_centered_median": 0.545,
+    "floating_parts": 0.0,
+    "floating_parts_median": 0.0,
+    "n_islands": 1.8947,
+    "n_islands_median": 1.0
+   },
+   "L1": {
+    "exec": 1.0,
+    "cd_trueyaw": 0.0505,
+    "cd_trueyaw_median": 0.0276,
+    "cd_yawmin": 0.029,
+    "cd_yawmin_median": 0.0244,
+    "siglip2": 0.8201,
+    "siglip2_median": 0.8281,
+    "dinov3": 0.5627,
+    "dinov3_median": 0.5482,
+    "siglip2_centered": 0.8185,
+    "siglip2_centered_median": 0.8282,
+    "dinov3_centered": 0.5643,
+    "dinov3_centered_median": 0.5532,
+    "floating_parts": 0.0,
+    "floating_parts_median": 0.0,
+    "n_islands": 1.85,
+    "n_islands_median": 1.0
+   },
+   "n_revised": 6
+  },
+  "20261209T033310Z_L1_g36flash_20_s3": {
+   "B0": {
+    "exec": 0.6,
+    "cd_trueyaw": 0.0295,
+    "cd_trueyaw_median": 0.0275,
+    "cd_yawmin": 0.0364,
+    "cd_yawmin_median": 0.0292,
+    "siglip2": 0.8249,
+    "siglip2_median": 0.8259,
+    "dinov3": 0.5748,
+    "dinov3_median": 0.5822,
+    "siglip2_centered": 0.8249,
+    "siglip2_centered_median": 0.8259,
+    "dinov3_centered": 0.5747,
+    "dinov3_centered_median": 0.582,
+    "floating_parts": 5.5833,
+    "floating_parts_median": 0.0,
+    "n_islands": 6.5833,
+    "n_islands_median": 1.0
+   },
+   "B1": {
+    "exec": 0.95,
+    "cd_trueyaw": 0.0569,
+    "cd_trueyaw_median": 0.0247,
+    "cd_yawmin": 0.0363,
+    "cd_yawmin_median": 0.0298,
+    "siglip2": 0.8253,
+    "siglip2_median": 0.8253,
+    "dinov3": 0.5499,
+    "dinov3_median": 0.5733,
+    "siglip2_centered": 0.826,
+    "siglip2_centered_median": 0.8253,
+    "dinov3_centered": 0.5498,
+    "dinov3_centered_median": 0.5733,
+    "floating_parts": 3.5263,
+    "floating_parts_median": 0.0,
+    "n_islands": 4.5263,
+    "n_islands_median": 1.0
+   },
+   "L1": {
+    "exec": 0.95,
+    "cd_trueyaw": 0.0543,
+    "cd_trueyaw_median": 0.0247,
+    "cd_yawmin": 0.0338,
+    "cd_yawmin_median": 0.0298,
+    "siglip2": 0.83,
+    "siglip2_median": 0.8253,
+    "dinov3": 0.5708,
+    "dinov3_median": 0.5733,
+    "siglip2_centered": 0.83,
+    "siglip2_centered_median": 0.8253,
+    "dinov3_centered": 0.5715,
+    "dinov3_centered_median": 0.5733,
+    "floating_parts": 0.1053,
+    "floating_parts_median": 0.0,
+    "n_islands": 1.1053,
+    "n_islands_median": 1.0
+   },
+   "n_revised": 7
+  }
+ },
+ "paired_L1_minus_B1_per_instance_mean": {
+  "cd_trueyaw": {
+   "n_instances": 20,
+   "mean_delta": -0.0034,
+   "ci95": [
+    -0.0058,
+    -0.0014
+   ],
+   "n_better": 11,
+   "n_worse": 1,
+   "sign_p": 0.0063
+  },
+  "cd_yawmin": {
+   "n_instances": 20,
+   "mean_delta": -0.002,
+   "ci95": [
+    -0.004,
+    -0.0002
+   ],
+   "n_better": 11,
+   "n_worse": 7,
+   "sign_p": 0.4807
+  },
+  "siglip2": {
+   "n_instances": 20,
+   "mean_delta": 0.0079,
+   "ci95": [
+    0.0009,
+    0.019
+   ],
+   "n_better": 11,
+   "n_worse": 1,
+   "sign_p": 0.0063
+  },
+  "dinov3": {
+   "n_instances": 20,
+   "mean_delta": 0.0222,
+   "ci95": [
+    0.0006,
+    0.0526
+   ],
+   "n_better": 7,
+   "n_worse": 5,
+   "sign_p": 0.7744
+  },
+  "siglip2_centered": {
+   "n_instances": 20,
+   "mean_delta": 0.0079,
+   "ci95": [
+    0.0006,
+    0.0198
+   ],
+   "n_better": 12,
+   "n_worse": 2,
+   "sign_p": 0.0129
+  },
+  "dinov3_centered": {
+   "n_instances": 20,
+   "mean_delta": 0.0279,
+   "ci95": [
+    0.0012,
+    0.0683
+   ],
+   "n_better": 9,
+   "n_worse": 5,
+   "sign_p": 0.424
+  },
+  "floating_parts": {
+   "n_instances": 20,
+   "mean_delta": -4.7333,
+   "ci95": [
+    -13.7167,
+    -0.0167
+   ],
+   "n_better": 4,
+   "n_worse": 0,
+   "sign_p": 0.125
+  },
+  "n_islands": {
+   "n_instances": 20,
+   "mean_delta": -4.7333,
+   "ci95": [
+    -13.6667,
+    -0.0167
+   ],
+   "n_better": 4,
+   "n_worse": 0,
+   "sign_p": 0.125
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "PalletFactory", "verts": 392, "edges": 588, "faces": 294, "tris": 0, "quads": 294, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 49, "closed_parts": 49, "modifiers": [], "cage_faces": 294, "cage_tris": 0, "cage_quads": 294, "cage_ngons": 0, "subsurf_levels": 0}]}

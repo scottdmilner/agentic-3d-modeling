@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "NatureShelfTrinketsFactory_Clam", "verts": 1028, "edges": 2112, "faces": 1088, "tris": 128, "quads": 960, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 2, "closed_parts": 2, "modifiers": [], "cage_faces": 1088, "cage_tris": 128, "cage_quads": 960, "cage_ngons": 0, "subsurf_levels": 0}]}

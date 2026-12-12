@@ -1,0 +1,14 @@
+provider: anthropic
+api_key: <redacted>
+model: claude-sonnet-5-5
+temperature: 1.0
+thinking: medium
+max_output_tokens: <redacted>
+prompt_type: description
+instances: null
+max_workers: 16
+rpm: 800
+tpm: 400000
+overwrite: false
+output_dir: null
+task: text_to_3d

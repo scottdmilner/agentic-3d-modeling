@@ -1,0 +1,19 @@
+Your Blender 5.0 Python script for the task below runs, and a reviewer has inspected the result. Revise the script to fix the issues the reviewer raised, and output the complete revised script.
+
+# Original task
+
+{task}
+
+# Your current script (it runs; keep everything that already works)
+
+```python
+{code}
+```
+
+# Reviewer feedback (round {round} of {max_rounds})
+
+{feedback}
+
+# Your task
+
+Address the issues above, most severe first, by editing the geometry code. Keep the parts the reviewer did not criticize. Do not add materials or textures (they are ignored). Output the COMPLETE revised Python script. Do NOT output a diff, patch or explanation. The same hard format constraints from the system prompt still apply: pure Python source only, no markdown fences, no prose before or after the code. The first character of your response must be the first character of valid Python.

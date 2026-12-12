@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BananaMonocotFactory", "verts": 119570, "edges": 318186, "faces": 198578, "tris": 163766, "quads": 34812, "ngons": 0, "non_manifold_edges": 5741, "boundary_edges": 5656, "loose_parts": 9, "closed_parts": 1, "modifiers": [], "cage_faces": 198578, "cage_tris": 163766, "cage_quads": 34812, "cage_ngons": 0, "subsurf_levels": 0}]}

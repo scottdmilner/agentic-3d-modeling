@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Hardware", "verts": 192, "edges": 288, "faces": 102, "tris": 0, "quads": 96, "ngons": 6, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 3, "closed_parts": 3, "modifiers": [], "cage_faces": 102, "cage_tris": 0, "cage_quads": 96, "cage_ngons": 6, "subsurf_levels": 0}]}

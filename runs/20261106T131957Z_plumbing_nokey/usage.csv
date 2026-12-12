@@ -1,0 +1,1 @@
+stage,instance,status,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,latency_s,parse_attempts,render_attempts,critique_iters,cost_usd_runner,cost_usd,price_warning

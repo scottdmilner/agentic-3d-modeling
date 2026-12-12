@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "ConchFactory", "verts": 81920, "edges": 163800, "faces": 81880, "tris": 0, "quads": 81880, "ngons": 0, "non_manifold_edges": 80, "boundary_edges": 80, "loose_parts": 1, "closed_parts": 0, "modifiers": [], "cage_faces": 81880, "cage_tris": 0, "cage_quads": 81880, "cage_ngons": 0, "subsurf_levels": 0}]}

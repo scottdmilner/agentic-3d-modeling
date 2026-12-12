@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "DiffGrowthBaseCoralFactory", "verts": 29634, "edges": 59264, "faces": 29632, "tris": 0, "quads": 29632, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 29632, "cage_tris": 0, "cage_quads": 29632, "cage_ngons": 0, "subsurf_levels": 0}]}

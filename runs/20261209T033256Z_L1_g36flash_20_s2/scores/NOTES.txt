@@ -1,0 +1,2 @@
+topology_report re-run after ok() fix (FruitBlackberry n_parts=0 crash), 2026-12-09T05:22:58Z
+Scored on worker (ssh worker) 2026-12-09; generation ran on this machine.

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CeilingLightFactory", "verts": 4009, "edges": 8168, "faces": 4163, "tris": 2560, "quads": 1600, "ngons": 3, "non_manifold_edges": 1616, "boundary_edges": 1616, "loose_parts": 4, "closed_parts": 1, "modifiers": [], "cage_faces": 4163, "cage_tris": 2560, "cage_quads": 1600, "cage_ngons": 3, "subsurf_levels": 0}]}

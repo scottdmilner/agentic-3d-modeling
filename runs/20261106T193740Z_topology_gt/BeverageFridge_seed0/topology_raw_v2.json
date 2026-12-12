@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BeverageFridge", "verts": 6456, "edges": 11366, "faces": 5030, "tris": 1708, "quads": 3216, "ngons": 106, "non_manifold_edges": 3440, "boundary_edges": 3440, "loose_parts": 90, "closed_parts": 57, "modifiers": [], "cage_faces": 5030, "cage_tris": 1708, "cage_quads": 3216, "cage_ngons": 106, "subsurf_levels": 0}]}

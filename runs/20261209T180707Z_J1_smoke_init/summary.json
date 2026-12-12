@@ -1,0 +1,21 @@
+{
+  "total_cost_usd": 0.2499,
+  "creator_cost_usd": 0.2216,
+  "judge_cost_usd": 0.0283,
+  "per_stage_cost_usd": {
+    "attempt0": 0,
+    "iter0": 0,
+    "iter1": 0.1271,
+    "iter2": 0.0673,
+    "iter3": 0.0555
+  },
+  "stop_reasons": {
+    "Sofa_seed0": "max_iters",
+    "TableDining_seed0": "judge_done@1",
+    "Cup_seed0": "judge_done@1",
+    "Bird_seed0": "judge_done@2"
+  },
+  "price_warnings": [],
+  "inherited_cost_usd": 0.3362,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+}

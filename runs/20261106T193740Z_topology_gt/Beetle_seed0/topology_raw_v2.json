@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BeetleFactory", "verts": 4810, "edges": 9320, "faces": 4660, "tris": 0, "quads": 4660, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 75, "closed_parts": 75, "modifiers": [], "cage_faces": 4660, "cage_tris": 0, "cage_quads": 4660, "cage_ngons": 0, "subsurf_levels": 0}]}

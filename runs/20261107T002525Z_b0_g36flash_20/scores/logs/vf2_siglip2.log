@@ -1,0 +1,20 @@
+Loading encoder: siglip2  ->  google/siglip2-so400m-patch16-naflex
+  loaded in 6.3s
+Encoding 120 images (rendered + reference)…
+  done in 6.8s, shape=(120, 1152)
+
+=== siglip2 image-image similarity — vf2 ===
+  Instances:                 20
+  With all 4 paired views:   10
+  view-paired       conditional=0.8190  penalized=0.4095
+  best-assignment   conditional=0.8233  penalized=0.4117
+  delta (best - paired)         conditional=0.0043  penalized=0.0022
+  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261107T002525Z_b0_g36flash_20/snapshots/vf2/_metrics/image_similarity_siglip2.json
+
+--- stderr ---
+W1106 17:34:04.612000 11884 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 888/888 [00:00<00:00, 9929.86it/s]

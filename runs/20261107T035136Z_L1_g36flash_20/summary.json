@@ -1,0 +1,34 @@
+{
+  "total_cost_usd": 2.4456,
+  "creator_cost_usd": 2.3761,
+  "judge_cost_usd": 0.0695,
+  "per_stage_cost_usd": {
+    "iter0": 1.6575,
+    "iter1": 0.5063,
+    "iter2": 0.2268,
+    "iter3": 0.0551
+  },
+  "stop_reasons": {
+    "BushCoral_seed0": "judge_done@3",
+    "FlyingBird_seed0": "judge_done@2",
+    "FruitBlackberry_seed0": "judge_done@2",
+    "GlobularBaseCactus_seed0": "judge_done@1",
+    "GrassesMonocot_seed0": "judge_done@3",
+    "HoneycombCoral_seed0": "judge_done@1",
+    "LeafPalmPlant_seed0": "judge_done@1",
+    "MushroomCap_seed0": "judge_done@1",
+    "MushroomGrowth_seed0": "judge_done@1",
+    "PalmTree_seed0": "judge_done@1",
+    "Auger_seed0": "max_iters",
+    "Bed_seed0": "judge_done@1",
+    "Bowl_seed0": "judge_done@1",
+    "Comforter_seed0": "judge_done@1",
+    "NatureShelfTrinkets_seed0": "judge_done@1",
+    "Pillow_seed0": "harness_error: SessionCrashed: render_views timed out or connection lost (timed out); Blender restarted",
+    "PlateBase_seed0": "judge_done@1",
+    "Rack_seed0": "judge_done@2",
+    "Shirt_seed0": "judge_done@3",
+    "SpiralStaircase_seed0": "never_executed"
+  },
+  "price_warnings": []
+}

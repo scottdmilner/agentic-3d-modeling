@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "MushroomFactory", "verts": 1613496, "edges": 3502458, "faces": 1800066, "tris": 1248, "quads": 1798818, "ngons": 0, "non_manifold_edges": 114444, "boundary_edges": 0, "loose_parts": 9, "closed_parts": 6, "modifiers": [], "cage_faces": 1800066, "cage_tris": 1248, "cage_quads": 1798818, "cage_ngons": 0, "subsurf_levels": 0}]}

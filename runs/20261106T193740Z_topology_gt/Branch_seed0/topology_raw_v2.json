@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BranchFactory", "verts": 41302, "edges": 83083, "faces": 42032, "tris": 2960, "quads": 39040, "ngons": 32, "non_manifold_edges": 580, "boundary_edges": 580, "loose_parts": 198, "closed_parts": 53, "modifiers": [], "cage_faces": 42032, "cage_tris": 2960, "cage_quads": 39040, "cage_ngons": 32, "subsurf_levels": 0}]}

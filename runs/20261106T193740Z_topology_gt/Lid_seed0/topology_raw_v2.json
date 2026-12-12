@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "B\u00e9zierCurve", "verts": 3386, "edges": 6770, "faces": 3388, "tris": 12, "quads": 3376, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 3, "closed_parts": 3, "modifiers": [], "cage_faces": 3388, "cage_tris": 12, "cage_quads": 3376, "cage_ngons": 0, "subsurf_levels": 0}]}

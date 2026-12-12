@@ -1,0 +1,55 @@
+{
+  "per_stage": {
+    "single": {
+      "input_tokens": 4008,
+      "output_tokens": 16915,
+      "thoughts_tokens": 35009,
+      "total_tokens": 55932,
+      "cache_read_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cost_usd": 0.157776,
+      "n_unpriced": 0,
+      "latency_s": 344.2,
+      "n_instances": 4,
+      "status_counts": {
+        "OK": 4
+      }
+    },
+    "vf2": {
+      "input_tokens": 31787,
+      "output_tokens": 10331,
+      "thoughts_tokens": 9066,
+      "total_tokens": 51184,
+      "cache_read_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cost_usd": 0.074085,
+      "n_unpriced": 0,
+      "latency_s": 228.4,
+      "n_instances": 2,
+      "status_counts": {
+        "OK": 2
+      }
+    }
+  },
+  "total": {
+    "input_tokens": 35795,
+    "output_tokens": 27246,
+    "thoughts_tokens": 44075,
+    "total_tokens": 107116,
+    "cache_read_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cost_usd": 0.23186,
+    "n_unpriced": 0,
+    "latency_s": 572.6,
+    "n_instances": 6,
+    "status_counts": {
+      "OK": 6
+    }
+  },
+  "warnings": [],
+  "resummarized_utc": "2026-11-06T13:40:35+00:00",
+  "dropped_stale_snapshots": [
+    "vf2/BrainCoral_seed0.json",
+    "vf2/SpiralStaircase_seed0.json"
+  ]
+}

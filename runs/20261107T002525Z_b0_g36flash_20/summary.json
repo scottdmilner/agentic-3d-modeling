@@ -1,0 +1,50 @@
+{
+  "per_stage": {
+    "single": {
+      "input_tokens": 19842,
+      "output_tokens": 80862,
+      "thoughts_tokens": 196789,
+      "total_tokens": 297493,
+      "cache_read_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cost_usd": 1.056073,
+      "n_unpriced": 0,
+      "latency_s": 1427.9,
+      "n_instances": 20,
+      "status_counts": {
+        "OK": 20
+      }
+    },
+    "vf2": {
+      "input_tokens": 132932,
+      "output_tokens": 36245,
+      "thoughts_tokens": 28264,
+      "total_tokens": 197441,
+      "cache_read_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cost_usd": 0.341608,
+      "n_unpriced": 0,
+      "latency_s": 385.8,
+      "n_instances": 10,
+      "status_counts": {
+        "OK": 10
+      }
+    }
+  },
+  "total": {
+    "input_tokens": 152774,
+    "output_tokens": 117107,
+    "thoughts_tokens": 225053,
+    "total_tokens": 494934,
+    "cache_read_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cost_usd": 1.397681,
+    "n_unpriced": 0,
+    "latency_s": 1813.7,
+    "n_instances": 30,
+    "status_counts": {
+      "OK": 30
+    }
+  },
+  "warnings": []
+}

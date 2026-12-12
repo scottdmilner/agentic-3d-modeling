@@ -1,0 +1,3141 @@
+{
+  "gt": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261106T193740Z_topology_gt",
+  "runs": {
+    "attempt0": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T015857Z_L1_smoke_attempt0/snapshots/attempt0",
+    "iter0": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T015857Z_L1_smoke_attempt0/snapshots/iter0",
+    "iter1": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T015857Z_L1_smoke_attempt0/snapshots/iter1",
+    "iter2": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T015857Z_L1_smoke_attempt0/snapshots/iter2",
+    "iter3": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T015857Z_L1_smoke_attempt0/snapshots/iter3"
+  },
+  "vs_gt": {
+    "attempt0": {
+      "all": {
+        "n_paired": 4,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.2222
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.5834,
+            "mean": 0.5155
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0013,
+            "mean": 0.01
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0364,
+            "mean": 0.061
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 5
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.0071
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "n_islands": {
+          "gt": {
+            "n": 4,
+            "median": 2.0,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 9.25
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "n_parts": {
+          "gt": {
+            "n": 4,
+            "median": 5.5,
+            "mean": 35.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 46.5,
+            "mean": 56.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 4,
+            "median": 2.1175,
+            "mean": 5.0447
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.393,
+            "mean": 9.674
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 4,
+            "median": 0.5306,
+            "mean": 0.5491
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.8525,
+            "mean": 0.7024
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 4,
+            "median": 3.5,
+            "mean": 9
+          },
+          "gen": {
+            "n": 4,
+            "median": 11.5,
+            "mean": 12.25
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.3837,
+            "mean": 0.4418
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9962,
+            "mean": 0.8615
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0006,
+            "mean": 0.005
+          },
+          "gen": {
+            "n": 3,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.9989,
+            "mean": 0.8779
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9721,
+            "mean": 0.9561
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.0011,
+            "mean": 0.122
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0061,
+            "mean": 0.033
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        }
+      },
+      "organic": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.4476,
+            "mean": 0.4476
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0013,
+            "mean": 0.0013
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0857,
+            "mean": 0.0857
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 10.0,
+            "mean": 10
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0143,
+            "mean": 0.0143
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.5,
+            "mean": 17.5
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 65.5,
+            "mean": 65.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 44.0,
+            "mean": 44
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 7.972,
+            "mean": 7.972
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.393,
+            "mean": 1.393
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5676,
+            "mean": 0.5676
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.8525,
+            "mean": 0.8525
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 10.0,
+            "mean": 10
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.3837,
+            "mean": 0.3837
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.7268,
+            "mean": 0.7268
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0095,
+            "mean": 0.0095
+          },
+          "gen": {
+            "n": 1,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.9989,
+            "mean": 0.9989
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9935,
+            "mean": 0.9935
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.0011,
+            "mean": 0.0011
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0061,
+            "mean": 0.0061
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        }
+      },
+      "manufactured": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.4445,
+            "mean": 0.4445
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5834,
+            "mean": 0.5834
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0188,
+            "mean": 0.0188
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0364,
+            "mean": 0.0364
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 1.5,
+            "mean": 1.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 69.0,
+            "mean": 69
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 2.1175,
+            "mean": 2.1175
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.955,
+            "mean": 17.955
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5306,
+            "mean": 0.5306
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5522,
+            "mean": 0.5522
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9962,
+            "mean": 0.9962
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0006,
+            "mean": 0.0006
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.7568,
+            "mean": 0.7568
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9187,
+            "mean": 0.9187
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.2428,
+            "mean": 0.2428
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0599,
+            "mean": 0.0599
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        }
+      },
+      "most_overstacked": [
+        {
+          "instance": "Bird_seed0",
+          "gen_pen": 0.8953,
+          "gt_pen": 0.0,
+          "gen_parts": 86,
+          "gt_parts": 129
+        },
+        {
+          "instance": "Pants_seed0",
+          "gen_pen": 0.5714,
+          "gt_pen": 0.0,
+          "gen_parts": 7,
+          "gt_parts": 2
+        },
+        {
+          "instance": "LeafBroadleaf_seed0",
+          "gen_pen": 0.0,
+          "gt_pen": 0.0,
+          "gen_parts": 2,
+          "gt_parts": 2
+        },
+        {
+          "instance": "BedFrame_seed0",
+          "gen_pen": 0.5954,
+          "gt_pen": 0.8889,
+          "gen_parts": 131,
+          "gt_parts": 9
+        }
+      ]
+    },
+    "iter0": {
+      "all": {
+        "n_paired": 4,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.2222
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.5834,
+            "mean": 0.5155
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0013,
+            "mean": 0.01
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0364,
+            "mean": 0.0611
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 5
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.0071
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "n_islands": {
+          "gt": {
+            "n": 4,
+            "median": 2.0,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 9.25
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "n_parts": {
+          "gt": {
+            "n": 4,
+            "median": 5.5,
+            "mean": 35.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 46.5,
+            "mean": 56.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 4,
+            "median": 2.1175,
+            "mean": 5.0447
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.393,
+            "mean": 9.674
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 4,
+            "median": 0.5306,
+            "mean": 0.5491
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.8525,
+            "mean": 0.7024
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 4,
+            "median": 3.5,
+            "mean": 9
+          },
+          "gen": {
+            "n": 4,
+            "median": 11.5,
+            "mean": 12.25
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.3837,
+            "mean": 0.4418
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9962,
+            "mean": 0.8615
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0006,
+            "mean": 0.005
+          },
+          "gen": {
+            "n": 3,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.9989,
+            "mean": 0.8779
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9721,
+            "mean": 0.9561
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.0011,
+            "mean": 0.122
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0061,
+            "mean": 0.033
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        }
+      },
+      "organic": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.4476,
+            "mean": 0.4476
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0013,
+            "mean": 0.0013
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0857,
+            "mean": 0.0857
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 10.0,
+            "mean": 10
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0143,
+            "mean": 0.0143
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.5,
+            "mean": 17.5
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 65.5,
+            "mean": 65.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 44.0,
+            "mean": 44
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 7.972,
+            "mean": 7.972
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.393,
+            "mean": 1.393
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5676,
+            "mean": 0.5676
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.8525,
+            "mean": 0.8525
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 10.0,
+            "mean": 10
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.3837,
+            "mean": 0.3837
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.7268,
+            "mean": 0.7268
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0095,
+            "mean": 0.0095
+          },
+          "gen": {
+            "n": 1,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.9989,
+            "mean": 0.9989
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9935,
+            "mean": 0.9935
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.0011,
+            "mean": 0.0011
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0061,
+            "mean": 0.0061
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        }
+      },
+      "manufactured": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.4445,
+            "mean": 0.4445
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5834,
+            "mean": 0.5834
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0188,
+            "mean": 0.0188
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0364,
+            "mean": 0.0364
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 1.5,
+            "mean": 1.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 69.0,
+            "mean": 69
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 2.1175,
+            "mean": 2.1175
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.955,
+            "mean": 17.955
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5306,
+            "mean": 0.5306
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5522,
+            "mean": 0.5522
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9962,
+            "mean": 0.9962
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0006,
+            "mean": 0.0006
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.7568,
+            "mean": 0.7568
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9187,
+            "mean": 0.9187
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.2428,
+            "mean": 0.2428
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0599,
+            "mean": 0.0599
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        }
+      },
+      "most_overstacked": [
+        {
+          "instance": "Bird_seed0",
+          "gen_pen": 0.8953,
+          "gt_pen": 0.0,
+          "gen_parts": 86,
+          "gt_parts": 129
+        },
+        {
+          "instance": "Pants_seed0",
+          "gen_pen": 0.5714,
+          "gt_pen": 0.0,
+          "gen_parts": 7,
+          "gt_parts": 2
+        },
+        {
+          "instance": "LeafBroadleaf_seed0",
+          "gen_pen": 0.0,
+          "gt_pen": 0.0,
+          "gen_parts": 2,
+          "gt_parts": 2
+        },
+        {
+          "instance": "BedFrame_seed0",
+          "gen_pen": 0.5954,
+          "gt_pen": 0.8889,
+          "gen_parts": 131,
+          "gt_parts": 9
+        }
+      ]
+    },
+    "iter1": {
+      "all": {
+        "n_paired": 4,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.2222
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.5834,
+            "mean": 0.5105
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0013,
+            "mean": 0.01
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0364,
+            "mean": 0.0718
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 1
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.0012
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_islands": {
+          "gt": {
+            "n": 4,
+            "median": 2.0,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 2.25
+          },
+          "gen_higher": 0,
+          "gen_lower": 3
+        },
+        "n_parts": {
+          "gt": {
+            "n": 4,
+            "median": 5.5,
+            "mean": 35.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 47.5,
+            "mean": 57
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 4,
+            "median": 2.1175,
+            "mean": 5.0447
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.477,
+            "mean": 9.716
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 4,
+            "median": 0.5306,
+            "mean": 0.5491
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.8333,
+            "mean": 0.6927
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 4,
+            "median": 3.5,
+            "mean": 9
+          },
+          "gen": {
+            "n": 4,
+            "median": 11.0,
+            "mean": 12
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.3837,
+            "mean": 0.4418
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9962,
+            "mean": 0.876
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0006,
+            "mean": 0.005
+          },
+          "gen": {
+            "n": 3,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.9989,
+            "mean": 0.8779
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9731,
+            "mean": 0.9566
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.0011,
+            "mean": 0.122
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0051,
+            "mean": 0.0325
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        }
+      },
+      "organic": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.4375,
+            "mean": 0.4375
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0013,
+            "mean": 0.0013
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.1072,
+            "mean": 0.1072
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 2.0,
+            "mean": 2
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0024,
+            "mean": 0.0024
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 65.5,
+            "mean": 65.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 45.0,
+            "mean": 45
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 7.972,
+            "mean": 7.972
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.477,
+            "mean": 1.477
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5676,
+            "mean": 0.5676
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.8333,
+            "mean": 0.8333
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 9.5,
+            "mean": 9.5
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.3837,
+            "mean": 0.3837
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.7557,
+            "mean": 0.7557
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0095,
+            "mean": 0.0095
+          },
+          "gen": {
+            "n": 1,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.9989,
+            "mean": 0.9989
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9945,
+            "mean": 0.9945
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.0011,
+            "mean": 0.0011
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0051,
+            "mean": 0.0051
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        }
+      },
+      "manufactured": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.4445,
+            "mean": 0.4445
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5834,
+            "mean": 0.5834
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0188,
+            "mean": 0.0188
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0364,
+            "mean": 0.0364
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 1.5,
+            "mean": 1.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 69.0,
+            "mean": 69
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 2.1175,
+            "mean": 2.1175
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.955,
+            "mean": 17.955
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5306,
+            "mean": 0.5306
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5522,
+            "mean": 0.5522
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9962,
+            "mean": 0.9962
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0006,
+            "mean": 0.0006
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.7568,
+            "mean": 0.7568
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9187,
+            "mean": 0.9187
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.2428,
+            "mean": 0.2428
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0599,
+            "mean": 0.0599
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        }
+      },
+      "most_overstacked": [
+        {
+          "instance": "Bird_seed0",
+          "gen_pen": 0.875,
+          "gt_pen": 0.0,
+          "gen_parts": 88,
+          "gt_parts": 129
+        },
+        {
+          "instance": "Pants_seed0",
+          "gen_pen": 0.5714,
+          "gt_pen": 0.0,
+          "gen_parts": 7,
+          "gt_parts": 2
+        },
+        {
+          "instance": "LeafBroadleaf_seed0",
+          "gen_pen": 0.0,
+          "gt_pen": 0.0,
+          "gen_parts": 2,
+          "gt_parts": 2
+        },
+        {
+          "instance": "BedFrame_seed0",
+          "gen_pen": 0.5954,
+          "gt_pen": 0.8889,
+          "gen_parts": 131,
+          "gt_parts": 9
+        }
+      ]
+    },
+    "iter2": {
+      "all": {
+        "n_paired": 4,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.2222
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.4107,
+            "mean": 0.3542
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0013,
+            "mean": 0.01
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0364,
+            "mean": 0.0456
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_islands": {
+          "gt": {
+            "n": 4,
+            "median": 2.0,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 3
+        },
+        "n_parts": {
+          "gt": {
+            "n": 4,
+            "median": 5.5,
+            "mean": 35.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 25.5,
+            "mean": 46
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 4,
+            "median": 2.1175,
+            "mean": 5.0447
+          },
+          "gen": {
+            "n": 4,
+            "median": 2.2355,
+            "mean": 10.0953
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 4,
+            "median": 0.5306,
+            "mean": 0.5491
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.7267,
+            "mean": 0.6394
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 4,
+            "median": 3.5,
+            "mean": 9
+          },
+          "gen": {
+            "n": 4,
+            "median": 9.0,
+            "mean": 11
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.3837,
+            "mean": 0.4418
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9962,
+            "mean": 0.9754
+          },
+          "gen_higher": 3,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0006,
+            "mean": 0.005
+          },
+          "gen": {
+            "n": 3,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.9989,
+            "mean": 0.8779
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9694,
+            "mean": 0.9547
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.0011,
+            "mean": 0.122
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0083,
+            "mean": 0.0341
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        }
+      },
+      "organic": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.125,
+            "mean": 0.125
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0013,
+            "mean": 0.0013
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0548,
+            "mean": 0.0548
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 65.5,
+            "mean": 65.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 23.0,
+            "mean": 23
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 7.972,
+            "mean": 7.972
+          },
+          "gen": {
+            "n": 2,
+            "median": 2.2355,
+            "mean": 2.2355
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5676,
+            "mean": 0.5676
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.7267,
+            "mean": 0.7267
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 7.5,
+            "mean": 7.5
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.3837,
+            "mean": 0.3837
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9546,
+            "mean": 0.9546
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0095,
+            "mean": 0.0095
+          },
+          "gen": {
+            "n": 1,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.9989,
+            "mean": 0.9989
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9908,
+            "mean": 0.9908
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.0011,
+            "mean": 0.0011
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0083,
+            "mean": 0.0083
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        }
+      },
+      "manufactured": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.4445,
+            "mean": 0.4445
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5834,
+            "mean": 0.5834
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0188,
+            "mean": 0.0188
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0364,
+            "mean": 0.0364
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 1.5,
+            "mean": 1.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 69.0,
+            "mean": 69
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 2.1175,
+            "mean": 2.1175
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.955,
+            "mean": 17.955
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5306,
+            "mean": 0.5306
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5522,
+            "mean": 0.5522
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9962,
+            "mean": 0.9962
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0006,
+            "mean": 0.0006
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.7568,
+            "mean": 0.7568
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9187,
+            "mean": 0.9187
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.2428,
+            "mean": 0.2428
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0599,
+            "mean": 0.0599
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        }
+      },
+      "most_overstacked": [
+        {
+          "instance": "Pants_seed0",
+          "gen_pen": 0.5714,
+          "gt_pen": 0.0,
+          "gen_parts": 7,
+          "gt_parts": 2
+        },
+        {
+          "instance": "Bird_seed0",
+          "gen_pen": 0.25,
+          "gt_pen": 0.0,
+          "gen_parts": 44,
+          "gt_parts": 129
+        },
+        {
+          "instance": "LeafBroadleaf_seed0",
+          "gen_pen": 0.0,
+          "gt_pen": 0.0,
+          "gen_parts": 2,
+          "gt_parts": 2
+        },
+        {
+          "instance": "BedFrame_seed0",
+          "gen_pen": 0.5954,
+          "gt_pen": 0.8889,
+          "gen_parts": 131,
+          "gt_parts": 9
+        }
+      ]
+    },
+    "iter3": {
+      "all": {
+        "n_paired": 4,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.2222
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.4107,
+            "mean": 0.3542
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0013,
+            "mean": 0.01
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0364,
+            "mean": 0.0538
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_islands": {
+          "gt": {
+            "n": 4,
+            "median": 2.0,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 3
+        },
+        "n_parts": {
+          "gt": {
+            "n": 4,
+            "median": 5.5,
+            "mean": 35.5
+          },
+          "gen": {
+            "n": 4,
+            "median": 25.5,
+            "mean": 46
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 4,
+            "median": 2.1175,
+            "mean": 5.0447
+          },
+          "gen": {
+            "n": 4,
+            "median": 2.154,
+            "mean": 10.0545
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 4,
+            "median": 0.5306,
+            "mean": 0.5491
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.7321,
+            "mean": 0.6421
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 4,
+            "median": 3.5,
+            "mean": 9
+          },
+          "gen": {
+            "n": 4,
+            "median": 9.0,
+            "mean": 11
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.3837,
+            "mean": 0.4418
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9962,
+            "mean": 0.9072
+          },
+          "gen_higher": 2,
+          "gen_lower": 2
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 4,
+            "median": 0.0006,
+            "mean": 0.005
+          },
+          "gen": {
+            "n": 3,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.9989,
+            "mean": 0.8779
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.9695,
+            "mean": 0.9548
+          },
+          "gen_higher": 1,
+          "gen_lower": 2
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 4,
+            "median": 0.0011,
+            "mean": 0.122
+          },
+          "gen": {
+            "n": 4,
+            "median": 0.0083,
+            "mean": 0.0341
+          },
+          "gen_higher": 2,
+          "gen_lower": 1
+        }
+      },
+      "organic": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.125,
+            "mean": 0.125
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0013,
+            "mean": 0.0013
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0712,
+            "mean": 0.0712
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 2
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 65.5,
+            "mean": 65.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 23.0,
+            "mean": 23
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 7.972,
+            "mean": 7.972
+          },
+          "gen": {
+            "n": 2,
+            "median": 2.154,
+            "mean": 2.154
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5676,
+            "mean": 0.5676
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.7321,
+            "mean": 0.7321
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 7.5,
+            "mean": 7.5
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.3837,
+            "mean": 0.3837
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.8182,
+            "mean": 0.8182
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0095,
+            "mean": 0.0095
+          },
+          "gen": {
+            "n": 1,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.9989,
+            "mean": 0.9989
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9909,
+            "mean": 0.9909
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.0011,
+            "mean": 0.0011
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0083,
+            "mean": 0.0083
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        }
+      },
+      "manufactured": {
+        "n_paired": 2,
+        "penetrating_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.4445,
+            "mean": 0.4445
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5834,
+            "mean": 0.5834
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "buried_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0188,
+            "mean": 0.0188
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0364,
+            "mean": 0.0364
+          },
+          "gen_higher": 1,
+          "gen_lower": 0
+        },
+        "floating_parts": {
+          "gt": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "floating_area_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_islands": {
+          "gt": {
+            "n": 2,
+            "median": 1.5,
+            "mean": 1.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 1.0,
+            "mean": 1
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "n_parts": {
+          "gt": {
+            "n": 2,
+            "median": 5.5,
+            "mean": 5.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 69.0,
+            "mean": 69
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "eff_parts": {
+          "gt": {
+            "n": 2,
+            "median": 2.1175,
+            "mean": 2.1175
+          },
+          "gen": {
+            "n": 2,
+            "median": 17.955,
+            "mean": 17.955
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "largest_part_share": {
+          "gt": {
+            "n": 2,
+            "median": 0.5306,
+            "mean": 0.5306
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.5522,
+            "mean": 0.5522
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "n_part_types": {
+          "gt": {
+            "n": 2,
+            "median": 3.5,
+            "mean": 3.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 14.5,
+            "mean": 14.5
+          },
+          "gen_higher": 2,
+          "gen_lower": 0
+        },
+        "intersecting_part_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.5,
+            "mean": 0.5
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9962,
+            "mean": 0.9962
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "self_intersect_face_frac": {
+          "gt": {
+            "n": 2,
+            "median": 0.0006,
+            "mean": 0.0006
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0,
+            "mean": 0.0
+          },
+          "gen_higher": 0,
+          "gen_lower": 1
+        },
+        "cage_quad_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.7568,
+            "mean": 0.7568
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.9187,
+            "mean": 0.9187
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        },
+        "cage_tri_ratio": {
+          "gt": {
+            "n": 2,
+            "median": 0.2428,
+            "mean": 0.2428
+          },
+          "gen": {
+            "n": 2,
+            "median": 0.0599,
+            "mean": 0.0599
+          },
+          "gen_higher": 1,
+          "gen_lower": 1
+        }
+      },
+      "most_overstacked": [
+        {
+          "instance": "Pants_seed0",
+          "gen_pen": 0.5714,
+          "gt_pen": 0.0,
+          "gen_parts": 7,
+          "gt_parts": 2
+        },
+        {
+          "instance": "Bird_seed0",
+          "gen_pen": 0.25,
+          "gt_pen": 0.0,
+          "gen_parts": 44,
+          "gt_parts": 129
+        },
+        {
+          "instance": "LeafBroadleaf_seed0",
+          "gen_pen": 0.0,
+          "gt_pen": 0.0,
+          "gen_parts": 2,
+          "gt_parts": 2
+        },
+        {
+          "instance": "BedFrame_seed0",
+          "gen_pen": 0.5954,
+          "gt_pen": 0.8889,
+          "gen_parts": 131,
+          "gt_parts": 9
+        }
+      ]
+    }
+  },
+  "vs_first": {
+    "iter0": {
+      "n_paired": 4,
+      "penetrating_part_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0.0
+        },
+        "better": 0,
+        "worse": 0
+      },
+      "buried_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0.0
+        },
+        "better": 0,
+        "worse": 0
+      },
+      "floating_parts": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0
+        },
+        "better": 0,
+        "worse": 0
+      },
+      "floating_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0.0
+        },
+        "better": 0,
+        "worse": 0
+      },
+      "n_islands": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0
+        },
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "iter1": {
+      "n_paired": 4,
+      "penetrating_part_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0051
+        },
+        "better": 0,
+        "worse": 0
+      },
+      "buried_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": 0.0108
+        },
+        "better": 0,
+        "worse": 1
+      },
+      "floating_parts": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -4
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "floating_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0059
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "n_islands": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -7
+        },
+        "better": 1,
+        "worse": 0
+      }
+    },
+    "iter2": {
+      "n_paired": 4,
+      "penetrating_part_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.1613
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "buried_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0155
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "floating_parts": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -5
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "floating_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0071
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "n_islands": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -8.25
+        },
+        "better": 1,
+        "worse": 0
+      }
+    },
+    "iter3": {
+      "n_paired": 4,
+      "penetrating_part_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.1613
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "buried_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0072
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "floating_parts": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -5
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "floating_area_frac": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -0.0071
+        },
+        "better": 1,
+        "worse": 0
+      },
+      "n_islands": {
+        "delta": {
+          "n": 4,
+          "median": 0.0,
+          "mean": -8.25
+        },
+        "better": 1,
+        "worse": 0
+      }
+    }
+  }
+}

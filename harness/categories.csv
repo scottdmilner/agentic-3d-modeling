@@ -1,0 +1,213 @@
+instance,category,group,type,oracle_status,oracle_cd_yawmin,reliable,unreliable_reason,oracle_run
+AgaveMonocot_seed0,AgaveMonocot,organic,plant_fungus,OK,0.0027749996337140316,True,,20261106T131835Z_oracle_check
+AquariumTank_seed0,AquariumTank,manufactured,object,OK,0.0008124270770608312,True,,20261106T131835Z_oracle_check
+ArmChair_seed0,ArmChair,manufactured,object,OK,0.0008746372808995349,True,,20261106T131835Z_oracle_check
+Auger_seed0,Auger,manufactured,object,OK,0.001100659058593162,True,,20261106T131835Z_oracle_check
+Balloon_seed0,Balloon,manufactured,object,OK,0.020676438376597342,False,oracle CD 0.0207 > 0.02,20261106T131835Z_oracle_check
+BananaMonocot_seed0,BananaMonocot,organic,plant_fungus,OK,0.009761382697262544,True,,20261106T131835Z_oracle_check
+BasketBase_seed0,BasketBase,manufactured,object,OK,0.0020987723304992153,True,,20261106T131835Z_oracle_check
+BathroomSink_seed0,BathroomSink,manufactured,object,OK,0.0006605577738799143,True,,20261106T131835Z_oracle_check
+Bathtub_seed0,Bathtub,manufactured,object,OK,0.0006392253794987289,True,,20261106T131835Z_oracle_check
+BedFrame_seed0,BedFrame,manufactured,object,OK,0.00021784861590877922,True,,20261106T131835Z_oracle_check
+Bed_seed0,Bed,manufactured,object,OK,0.0006951624714753904,True,,20261106T131835Z_oracle_check
+Beetle_seed0,Beetle,organic,fauna,OK,0.0037825422599504933,True,,20261106T131835Z_oracle_check
+BeverageFridge_seed0,BeverageFridge,manufactured,object,OK,0.0015767012598413848,True,,20261106T131835Z_oracle_check
+Bird_seed0,Bird,organic,fauna,OK,0.0057823238583821455,True,,20261106T131835Z_oracle_check
+Blanket_seed0,Blanket,manufactured,soft_goods,OK,0.00018093377314052538,True,,20261106T131835Z_oracle_check
+BlenderRock_seed0,BlenderRock,organic,rock_natural,OK,0.0006229683045901121,True,,20261106T131835Z_oracle_check
+BookColumn_seed0,BookColumn,manufactured,object,OK,0.028557412506119123,False,oracle CD 0.0286 > 0.02,20261106T131835Z_oracle_check
+BookStack_seed0,BookStack,manufactured,object,OK,0.06378460263835734,False,oracle CD 0.0638 > 0.02,20261106T131835Z_oracle_check
+Book_seed0,Book,manufactured,object,OK,0.0005064523125086273,True,,20261106T131835Z_oracle_check
+Bottle_seed0,Bottle,manufactured,object,OK,0.0005008048808018673,True,,20261106T131835Z_oracle_check
+BoulderPile_seed0,BoulderPile,organic,rock_natural,OK,0.037229079668770024,False,oracle CD 0.0372 > 0.02,20261106T131835Z_oracle_check
+Boulder_seed0,Boulder,organic,rock_natural,OK,0.00367534290255658,True,,20261106T131835Z_oracle_check
+Bowl_seed0,Bowl,manufactured,object,OK,0.0008557526339048777,True,,20261106T131835Z_oracle_check
+BoxComforter_seed0,BoxComforter,manufactured,soft_goods,OK,0.0002508306074308006,True,,20261106T131835Z_oracle_check
+BrainCoral_seed0,BrainCoral,organic,coral,OK,0.0014257675555178965,True,,20261106T131835Z_oracle_check
+Branch_seed0,Branch,organic,plant_fungus,OK,0.00014962271517629918,True,,20261106T131835Z_oracle_check
+BushCoral_seed0,BushCoral,organic,coral,OK,0.00036543204961873876,True,,20261106T131835Z_oracle_check
+Bush_seed0,Bush,organic,plant_fungus,OK,0.0005152989416026939,True,,20261106T131835Z_oracle_check
+CabinetDoorBase_seed0,CabinetDoorBase,manufactured,object,OK,9.708065394908751e-05,True,,20261106T131835Z_oracle_check
+CabinetDoorIkea_seed0,CabinetDoorIkea,manufactured,object,OK,0.0003305224212126268,True,,20261106T131835Z_oracle_check
+CabinetDrawerBase_seed0,CabinetDrawerBase,manufactured,object,OK,0.0004995489337715558,True,,20261106T131835Z_oracle_check
+Cabinet_seed0,Cabinet,manufactured,object,OK,0.000941698913168001,True,,20261106T131835Z_oracle_check
+Can_seed0,Can,manufactured,object,OK,0.0190329330416088,True,,20261106T131835Z_oracle_check
+CantileverStaircase_seed0,CantileverStaircase,manufactured,architectural,OK,0.00021145722497755795,True,,20261106T131835Z_oracle_check
+Carnivore_seed0,Carnivore,organic,fauna,OK,0.000269435557786646,True,,20261106T131835Z_oracle_check
+CauliflowerCoral_seed0,CauliflowerCoral,organic,coral,OK,0.0015298630736984718,True,,20261106T134711Z_oracle_check
+CeilingClassicLamp_seed0,CeilingClassicLamp,manufactured,object,OK,0.0002910781441066233,True,,20261106T131835Z_oracle_check
+CeilingLight_seed0,CeilingLight,manufactured,object,OK,0.0008799243013994892,True,,20261106T131835Z_oracle_check
+CellShelf_seed0,CellShelf,manufactured,object,OK,0.0005048089124097589,True,,20261106T131835Z_oracle_check
+Chameleon_seed0,Chameleon,organic,fauna,OK,0.00015851107389953928,True,,20261106T131835Z_oracle_check
+Chopsticks_seed0,Chopsticks,manufactured,object,OK,0.39402578128345245,False,oracle CD 0.3940 > 0.02,20261106T131835Z_oracle_check
+Clam_seed0,Clam,organic,fauna,OK,0.001015409714864119,True,,20261106T131835Z_oracle_check
+CoconutTree_seed0,CoconutTree,organic,plant_fungus,OK,0.031366279577695555,False,oracle CD 0.0314 > 0.02,20261106T131835Z_oracle_check
+CoffeeTable_seed0,CoffeeTable,manufactured,object,OK,0.0003975960045426219,True,,20261106T131835Z_oracle_check
+ColumnarBaseCactus_seed0,ColumnarBaseCactus,organic,plant_fungus,OK,0.00011421499988802335,True,,20261106T131835Z_oracle_check
+ColumnarCactus_seed0,ColumnarCactus,organic,plant_fungus,OK,0.0001445680162527216,True,,20261106T131835Z_oracle_check
+Comforter_seed0,Comforter,manufactured,soft_goods,OK,0.00026456418991865904,True,,20261106T131835Z_oracle_check
+Conch_seed0,Conch,organic,fauna,OK,0.00504140192534784,True,,20261106T131835Z_oracle_check
+Countertop_seed0,Countertop,manufactured,object,OK,0.0002934533235099966,True,,20261106T134711Z_oracle_check
+Crab_seed0,Crab,organic,fauna,OK,0.00021895692406456087,True,,20261106T131835Z_oracle_check
+Cup_seed0,Cup,manufactured,object,OK,0.0009821646666904134,True,,20261106T131835Z_oracle_check
+CurvedStaircase_seed0,CurvedStaircase,manufactured,architectural,OK,0.00029421004410430445,True,,20261106T131835Z_oracle_check
+DandelionSeed_seed0,DandelionSeed,organic,plant_fungus,OK,0.03896028777761016,False,oracle CD 0.0390 > 0.02,20261106T131835Z_oracle_check
+Dandelion_seed0,Dandelion,organic,plant_fungus,OK,0.0029183404753785704,True,,20261106T131835Z_oracle_check
+DeskLamp_seed0,DeskLamp,manufactured,object,OK,0.0003727740927367779,True,,20261106T131835Z_oracle_check
+DiffGrowthBaseCoral_seed0,DiffGrowthBaseCoral,organic,coral,OK,0.011395294947477565,True,,20261106T131835Z_oracle_check
+Dishwasher_seed0,Dishwasher,manufactured,object,OK,0.0013589960059175554,True,,20261106T131835Z_oracle_check
+DoorCasing_seed0,DoorCasing,manufactured,architectural,OK,0.0004424051158565277,True,,20261106T131835Z_oracle_check
+Dragonfly_seed0,Dragonfly,organic,fauna,OK,0.0005193853673437168,True,,20261106T131835Z_oracle_check
+ElkhornCoral_seed0,ElkhornCoral,organic,coral,BAD_GEN_MESH,,False,oracle BAD_GEN_MESH,20261106T134711Z_oracle_check
+FallenTree_seed0,FallenTree,organic,plant_fungus,OK,0.019644986834868934,True,,20261106T131835Z_oracle_check
+FanCoral_seed0,FanCoral,organic,coral,NO_GEN_GLB,,False,oracle NO_GEN_GLB: ValueError: all index and data arrays must have the same length,20261106T134711Z_oracle_check
+Fern_seed0,Fern,organic,plant_fungus,OK,0.0003964012756092623,True,,20261106T131835Z_oracle_check
+Fish_seed0,Fish,organic,fauna,OK,0.00024136077080748672,True,,20261106T131835Z_oracle_check
+FloorLamp_seed0,FloorLamp,manufactured,object,OK,6.96109627942132e-05,True,,20261106T131835Z_oracle_check
+FlowerPlant_seed0,FlowerPlant,organic,plant_fungus,OK,0.00028224155963186003,True,,20261106T131835Z_oracle_check
+Flower_seed0,Flower,organic,plant_fungus,OK,0.0006441282418571165,True,,20261106T131835Z_oracle_check
+FlyingBird_seed0,FlyingBird,organic,fauna,OK,0.00018222144321851797,True,,20261106T131835Z_oracle_check
+FoodBag_seed0,FoodBag,manufactured,object,OK,0.0003830648369823445,True,,20261106T131835Z_oracle_check
+FoodBox_seed0,FoodBox,manufactured,object,OK,0.0005059354284165733,True,,20261106T131835Z_oracle_check
+Fork_seed0,Fork,manufactured,object,OK,2.2239056249302872e-05,True,,20261106T131835Z_oracle_check
+FruitApple_seed0,FruitApple,organic,plant_fungus,OK,0.0005118441788221459,True,,20261106T131835Z_oracle_check
+FruitBlackberry_seed0,FruitBlackberry,organic,plant_fungus,OK,0.0011811653824269292,True,,20261106T131835Z_oracle_check
+FruitCoconutgreen_seed0,FruitCoconutgreen,organic,plant_fungus,OK,0.001373960311350999,True,,20261106T131835Z_oracle_check
+FruitCoconuthairy_seed0,FruitCoconuthairy,organic,plant_fungus,OK,0.0018056311473835722,True,,20261106T131835Z_oracle_check
+FruitContainer_seed0,FruitContainer,manufactured,object,OK,0.0029186822612666417,True,,20261106T131835Z_oracle_check
+FruitDurian_seed0,FruitDurian,organic,plant_fungus,OK,0.0016596395043882222,True,,20261106T131835Z_oracle_check
+FruitPineapple_seed0,FruitPineapple,organic,plant_fungus,OK,0.0005603083327614621,True,,20261106T131835Z_oracle_check
+FruitStarfruit_seed0,FruitStarfruit,organic,plant_fungus,OK,0.0005357765793786253,True,,20261106T131835Z_oracle_check
+FruitStrawberry_seed0,FruitStrawberry,organic,plant_fungus,OK,0.0045501981039926375,True,,20261106T131835Z_oracle_check
+GlobularBaseCactus_seed0,GlobularBaseCactus,organic,plant_fungus,OK,0.0007440906655700832,True,,20261106T131835Z_oracle_check
+GlobularCactus_seed0,GlobularCactus,organic,plant_fungus,OK,0.0008066577824787438,True,,20261106T131835Z_oracle_check
+GlowingRocks_seed0,GlowingRocks,organic,rock_natural,OK,0.0005423148380413537,True,,20261106T131835Z_oracle_check
+GrassTuft_seed0,GrassTuft,organic,plant_fungus,OK,0.00013945265197742602,True,,20261106T131835Z_oracle_check
+GrassesMonocot_seed0,GrassesMonocot,organic,plant_fungus,OK,5.451842017627452e-05,True,,20261106T131835Z_oracle_check
+Hardware_seed0,Hardware,manufactured,object,OK,0.00010532655956421697,True,,20261106T131835Z_oracle_check
+Herbivore_seed0,Herbivore,organic,fauna,OK,0.005065169888007115,True,,20261106T131835Z_oracle_check
+HollowTree_seed0,HollowTree,organic,plant_fungus,OK,0.012930496737647252,True,,20261106T131835Z_oracle_check
+HoneycombCoral_seed0,HoneycombCoral,organic,coral,OK,0.0012597209496456312,True,,20261106T131835Z_oracle_check
+HookBase_seed0,HookBase,manufactured,object,OK,0.00014564825495269382,True,,20261106T131835Z_oracle_check
+Jar_seed0,Jar,manufactured,object,OK,0.0005086551958126313,True,,20261106T131835Z_oracle_check
+Jellyfish_seed0,Jellyfish,organic,fauna,OK,0.0005611588078993852,True,,20261106T131835Z_oracle_check
+KelpMonocot_seed0,KelpMonocot,organic,plant_fungus,OK,0.0003200200895822122,True,,20261106T131835Z_oracle_check
+KitchenCabinet_seed0,KitchenCabinet,manufactured,object,OK,0.00039204275259687864,True,,20261106T131835Z_oracle_check
+KitchenIsland_seed0,KitchenIsland,manufactured,object,OK,0.0005935342082519128,True,,20261106T131835Z_oracle_check
+KitchenSpace_seed0,KitchenSpace,manufactured,architectural,OK,0.00033098831402736655,True,,20261106T131835Z_oracle_check
+Knife_seed0,Knife,manufactured,object,OK,0.02292184707059522,False,oracle CD 0.0229 > 0.02,20261106T131835Z_oracle_check
+LShapedStaircase_seed0,LShapedStaircase,manufactured,architectural,OK,0.00021247212287526813,True,,20261106T131835Z_oracle_check
+LargePlantContainer_seed0,LargePlantContainer,manufactured,object,OK,0.012913044008026685,True,,20261106T131835Z_oracle_check
+LargeShelf_seed0,LargeShelf,manufactured,object,OK,0.0005340353312041752,True,,20261106T131835Z_oracle_check
+LeafBananaTree_seed0,LeafBananaTree,organic,plant_fungus,OK,7.323293858589754e-05,True,,20261106T131835Z_oracle_check
+LeafBroadleaf_seed0,LeafBroadleaf,organic,plant_fungus,OK,6.150733757137181e-05,True,,20261106T131835Z_oracle_check
+LeafGinko_seed0,LeafGinko,organic,plant_fungus,OK,6.0568123346656375e-05,True,,20261106T131835Z_oracle_check
+LeafHeart_seed0,LeafHeart,organic,plant_fungus,OK,0.0001816103011200727,True,,20261106T131835Z_oracle_check
+LeafMaple_seed0,LeafMaple,organic,plant_fungus,OK,0.00010897435778188958,True,,20261106T131835Z_oracle_check
+LeafPalmPlant_seed0,LeafPalmPlant,organic,plant_fungus,OK,7.312984165109933e-05,True,,20261106T131835Z_oracle_check
+LeafPalmTree_seed0,LeafPalmTree,organic,plant_fungus,OK,0.00014860984791455363,True,,20261106T131835Z_oracle_check
+LeafPine_seed0,LeafPine,organic,plant_fungus,OK,8.685748042113706e-05,True,,20261106T131835Z_oracle_check
+LeafV2_seed0,LeafV2,organic,plant_fungus,OK,6.561292315121832e-05,True,,20261106T131835Z_oracle_check
+Leaf_seed0,Leaf,organic,plant_fungus,OK,2.918134325695419e-05,True,,20261106T131835Z_oracle_check
+LeatherCoral_seed0,LeatherCoral,organic,coral,OK,0.017143811870991243,True,,20261106T131835Z_oracle_check
+Lichen_seed0,Lichen,organic,plant_fungus,OK,0.0034127117873707547,True,,20261106T131835Z_oracle_check
+Lid_seed0,Lid,manufactured,object,OK,0.06302126721863799,False,oracle CD 0.0630 > 0.02,20261106T131835Z_oracle_check
+LiteDoor_seed0,LiteDoor,manufactured,architectural,OK,0.00020931180391873662,True,,20261106T131835Z_oracle_check
+Lobster_seed0,Lobster,organic,fauna,OK,0.000576975952044408,True,,20261106T131835Z_oracle_check
+LouverDoor_seed0,LouverDoor,manufactured,architectural,OK,0.0002242982833854856,True,,20261106T131835Z_oracle_check
+MaizeMonocot_seed0,MaizeMonocot,organic,plant_fungus,OK,6.828535399968738e-05,True,,20261106T131835Z_oracle_check
+Mattress_seed0,Mattress,manufactured,soft_goods,OK,0.0004182755721269236,True,,20261106T131835Z_oracle_check
+Microwave_seed0,Microwave,manufactured,object,OK,0.000823651203232725,True,,20261106T131835Z_oracle_check
+Mirror_seed0,Mirror,manufactured,object,OK,0.00017979631071667567,True,,20261106T131835Z_oracle_check
+Monitor_seed0,Monitor,manufactured,object,OK,0.0004122422278644546,True,,20261106T131835Z_oracle_check
+Moss_seed0,Moss,organic,plant_fungus,OK,0.0002944143773640219,True,,20261106T131835Z_oracle_check
+MushroomCap_seed0,MushroomCap,organic,plant_fungus,OK,0.0026272438110991007,True,,20261106T131835Z_oracle_check
+MushroomGrowth_seed0,MushroomGrowth,organic,plant_fungus,OK,0.000745736126828958,True,,20261106T131835Z_oracle_check
+MushroomStem_seed0,MushroomStem,organic,plant_fungus,OK,8.595690982684361e-05,True,,20261106T131835Z_oracle_check
+Mushroom_seed0,Mushroom,organic,plant_fungus,OK,0.021745996345064238,False,oracle CD 0.0217 > 0.02,20261106T134711Z_oracle_check
+Mussel_seed0,Mussel,organic,fauna,OK,0.0008419751018066428,True,,20261106T131835Z_oracle_check
+NatureShelfTrinkets_seed0,NatureShelfTrinkets,manufactured,object,OK,0.0010166206627652769,True,,20261106T131835Z_oracle_check
+Nautilus_seed0,Nautilus,organic,fauna,OK,0.11094516367423797,False,oracle CD 0.1109 > 0.02,20261106T131835Z_oracle_check
+NumLeafGrass_seed0,NumLeafGrass,organic,plant_fungus,OK,0.00014046175140024837,True,,20261106T131835Z_oracle_check
+Oven_seed0,Oven,manufactured,object,OK,0.0011223765482568362,True,,20261106T131835Z_oracle_check
+Pallet_seed0,Pallet,manufactured,object,OK,0.0004754082631195331,True,,20261106T131835Z_oracle_check
+PalmTree_seed0,PalmTree,organic,plant_fungus,OK,0.0004245387238760233,True,,20261106T131835Z_oracle_check
+Pan_seed0,Pan,manufactured,object,OK,0.04689532158497098,False,oracle CD 0.0469 > 0.02,20261106T131835Z_oracle_check
+PanelDoor_seed0,PanelDoor,manufactured,architectural,OK,0.0002664537008703576,True,,20261106T131835Z_oracle_check
+Pants_seed0,Pants,manufactured,soft_goods,OK,0.0006257474416723841,True,,20261106T131835Z_oracle_check
+Pillar_seed0,Pillar,manufactured,architectural,OK,8.772713889699976e-05,True,,20261106T131835Z_oracle_check
+Pillow_seed0,Pillow,manufactured,soft_goods,OK,0.0013544726605623186,True,,20261106T131835Z_oracle_check
+PineNeedle_seed0,PineNeedle,organic,plant_fungus,OK,4.149965587143525e-05,True,,20261106T131835Z_oracle_check
+Pinecone_seed0,Pinecone,organic,plant_fungus,OK,0.0012035645051382592,True,,20261106T131835Z_oracle_check
+PlantBananaTree_seed0,PlantBananaTree,organic,plant_fungus,OK,1.1778146505540313e-05,True,,20261106T131835Z_oracle_check
+PlantContainer_seed0,PlantContainer,manufactured,object,OK,0.008574033976938731,True,,20261106T131835Z_oracle_check
+PlantPot_seed0,PlantPot,manufactured,object,OK,0.0009477541815727205,True,,20261106T131835Z_oracle_check
+PlateBase_seed0,PlateBase,manufactured,object,OK,0.0005170654335148157,True,,20261106T131835Z_oracle_check
+PlateOnRackBase_seed0,PlateOnRackBase,manufactured,object,OK,0.00040108615543712805,True,,20261106T131835Z_oracle_check
+PlateRackBase_seed0,PlateRackBase,manufactured,object,OK,0.00034551081466710243,True,,20261106T131835Z_oracle_check
+Plate_seed0,Plate,manufactured,object,OK,0.0006833118779093519,True,,20261106T131835Z_oracle_check
+Pot_seed0,Pot,manufactured,object,OK,0.07917223667914333,False,oracle CD 0.0792 > 0.02,20261106T131835Z_oracle_check
+PrickyPearBaseCactus_seed0,PrickyPearBaseCactus,organic,plant_fungus,OK,0.00020426847225341266,True,,20261106T131835Z_oracle_check
+PrickyPearCactus_seed0,PrickyPearCactus,organic,plant_fungus,OK,0.00023513519129069886,True,,20261106T131835Z_oracle_check
+Rack_seed0,Rack,manufactured,object,OK,0.00021877872812074158,True,,20261106T131835Z_oracle_check
+Raindrop_seed0,Raindrop,organic,rock_natural,OK,0.0009727772383589174,True,,20261106T131835Z_oracle_check
+RangeHood_seed0,RangeHood,manufactured,object,OK,0.00041869682377836034,True,,20261106T131835Z_oracle_check
+ReactionDiffusionBaseCoral_seed0,ReactionDiffusionBaseCoral,organic,coral,OK,0.0015978432885656764,True,,20261106T131835Z_oracle_check
+ReedBranchMonocot_seed0,ReedBranchMonocot,organic,plant_fungus,OK,0.00010580857173762874,True,,20261106T131835Z_oracle_check
+ReedEarMonocot_seed0,ReedEarMonocot,organic,plant_fungus,OK,0.00012193817114231344,True,,20261106T131835Z_oracle_check
+ReedMonocot_seed0,ReedMonocot,organic,plant_fungus,OK,2.401471909407887e-05,True,,20261106T131835Z_oracle_check
+RottenTree_seed0,RottenTree,organic,plant_fungus,OK,0.020219590590461016,False,oracle CD 0.0202 > 0.02,20261106T131835Z_oracle_check
+Rug_seed0,Rug,manufactured,soft_goods,OK,0.00035055890590965984,True,,20261106T131835Z_oracle_check
+Scallop_seed0,Scallop,organic,fauna,OK,0.0023168735403490573,True,,20261106T131835Z_oracle_check
+Seaweed_seed0,Seaweed,organic,plant_fungus,OK,0.02146478641332377,False,oracle CD 0.0215 > 0.02,20261106T131835Z_oracle_check
+Shirt_seed0,Shirt,manufactured,soft_goods,OK,0.0005177486844766853,True,,20261106T131835Z_oracle_check
+SideTable_seed0,SideTable,manufactured,object,OK,0.0002562276727269742,True,,20261106T131835Z_oracle_check
+SidetableDesk_seed0,SidetableDesk,manufactured,object,OK,0.00022695668758467924,True,,20261106T131835Z_oracle_check
+SimpleBookcase_seed0,SimpleBookcase,manufactured,object,OK,0.0006394623593664494,True,,20261106T131835Z_oracle_check
+SimpleDesk_seed0,SimpleDesk,manufactured,object,OK,0.00019717035117917608,True,,20261106T131835Z_oracle_check
+SingleCabinet_seed0,SingleCabinet,manufactured,object,OK,0.0006941248136424509,True,,20261106T131835Z_oracle_check
+Sink_seed0,Sink,manufactured,object,OK,0.0005883778541983891,True,,20261106T131835Z_oracle_check
+SnakePlant_seed0,SnakePlant,organic,plant_fungus,OK,3.4319637996335674e-05,True,,20261106T131835Z_oracle_check
+Snake_seed0,Snake,organic,fauna,OK,3.425932955330238e-05,True,,20261106T131835Z_oracle_check
+Sofa_seed0,Sofa,manufactured,object,OK,0.0006887450891035727,True,,20261106T131835Z_oracle_check
+SpatulaBase_seed0,SpatulaBase,manufactured,object,OK,6.0370052435323275e-05,True,,20261106T131835Z_oracle_check
+SpatulaOnHookBase_seed0,SpatulaOnHookBase,manufactured,object,OK,9.129754675517593e-05,True,,20261106T131835Z_oracle_check
+Spatula_seed0,Spatula,manufactured,object,OK,1.71930261466475e-05,True,,20261106T131835Z_oracle_check
+SpiderPlant_seed0,SpiderPlant,organic,plant_fungus,OK,0.0005534526986155356,True,,20261106T131835Z_oracle_check
+SpinyLobster_seed0,SpinyLobster,organic,fauna,OK,8.801307447373742e-05,True,,20261106T131835Z_oracle_check
+SpiralStaircase_seed0,SpiralStaircase,manufactured,architectural,OK,0.00016503080505971766,True,,20261106T131835Z_oracle_check
+Spoon_seed0,Spoon,manufactured,object,OK,2.0246412293639973e-05,True,,20261106T131835Z_oracle_check
+StandingSink_seed0,StandingSink,manufactured,object,OK,0.0004163761469271227,True,,20261106T131835Z_oracle_check
+StarCoral_seed0,StarCoral,organic,coral,OK,0.0013258728986967716,True,,20261106T131835Z_oracle_check
+StraightStaircase_seed0,StraightStaircase,manufactured,architectural,OK,0.00032344835738784615,True,,20261106T131835Z_oracle_check
+Succulent_seed0,Succulent,organic,plant_fungus,OK,0.001987197125602597,True,,20261106T131835Z_oracle_check
+TVStand_seed0,TVStand,manufactured,object,OK,0.0004053177615537531,True,,20261106T131835Z_oracle_check
+TV_seed0,TV,manufactured,object,OK,0.00029131676571981244,True,,20261106T131835Z_oracle_check
+TableCocktail_seed0,TableCocktail,manufactured,object,OK,0.0004862190771362461,True,,20261106T131835Z_oracle_check
+TableCoral_seed0,TableCoral,organic,coral,OK,0.025998672383794164,False,oracle CD 0.0260 > 0.02,20261106T131835Z_oracle_check
+TableDining_seed0,TableDining,manufactured,object,OK,0.00034653924187819324,True,,20261106T131835Z_oracle_check
+Tap_seed0,Tap,manufactured,object,OK,0.00032004957693410844,True,,20261106T131835Z_oracle_check
+TaroMonocot_seed0,TaroMonocot,organic,plant_fungus,OK,0.00015588295036181264,True,,20261106T131835Z_oracle_check
+Toilet_seed0,Toilet,manufactured,object,OK,0.0006009841755669194,True,,20261106T131835Z_oracle_check
+Towel_seed0,Towel,manufactured,soft_goods,OK,0.0014197231370886346,True,,20261106T131835Z_oracle_check
+TreeBaseCoral_seed0,TreeBaseCoral,organic,coral,OK,0.03980353239306547,False,oracle CD 0.0398 > 0.02,20261106T131835Z_oracle_check
+TreeFlower_seed0,TreeFlower,organic,plant_fungus,OK,0.0006724474818246811,True,,20261106T131835Z_oracle_check
+Tree_seed0,Tree,organic,plant_fungus,OK,0.0018563055162967496,True,,20261106T131835Z_oracle_check
+TriangleShelf_seed0,TriangleShelf,manufactured,object,OK,0.0005528292991198573,True,,20261106T131835Z_oracle_check
+TruncatedTree_seed0,TruncatedTree,organic,plant_fungus,OK,0.0002503460087029516,True,,20261106T131835Z_oracle_check
+TubeCoral_seed0,TubeCoral,organic,coral,OK,0.0008547549213777386,True,,20261106T131835Z_oracle_check
+TussockMonocot_seed0,TussockMonocot,organic,plant_fungus,OK,0.0012225767669927098,True,,20261106T131835Z_oracle_check
+TwigCoral_seed0,TwigCoral,organic,coral,OK,0.04550934658212494,False,oracle CD 0.0455 > 0.02,20261106T131835Z_oracle_check
+UShapedStaircase_seed0,UShapedStaircase,manufactured,architectural,OK,0.0005712110297491129,True,,20261106T131835Z_oracle_check
+Urchin_seed0,Urchin,organic,fauna,OK,0.0012432067375301803,True,,20261106T131835Z_oracle_check
+Vase_seed0,Vase,manufactured,object,OK,0.0005902681721714352,True,,20261106T131835Z_oracle_check
+VeratrumBranchMonocot_seed0,VeratrumBranchMonocot,organic,plant_fungus,OK,0.0003450746291498813,True,,20261106T131835Z_oracle_check
+VeratrumEarMonocot_seed0,VeratrumEarMonocot,organic,plant_fungus,OK,0.0005191361512578857,True,,20261106T131835Z_oracle_check
+VeratrumMonocot_seed0,VeratrumMonocot,organic,plant_fungus,OK,0.00010128676669239908,True,,20261106T131835Z_oracle_check
+Volute_seed0,Volute,organic,fauna,OK,0.09228085053942928,False,oracle CD 0.0923 > 0.02,20261106T131835Z_oracle_check
+WallArt_seed0,WallArt,manufactured,object,OK,0.00017583972957732134,True,,20261106T131835Z_oracle_check
+WallShelf_seed0,WallShelf,manufactured,object,OK,0.0002563916362825043,True,,20261106T131835Z_oracle_check
+WheatEarMonocot_seed0,WheatEarMonocot,organic,plant_fungus,OK,0.000237056957585063,True,,20261106T131835Z_oracle_check
+WheatMonocot_seed0,WheatMonocot,organic,plant_fungus,OK,3.683032282593245e-05,True,,20261106T131835Z_oracle_check
+Window_seed0,Window,manufactured,architectural,OK,0.0004617302652800516,True,,20261106T131835Z_oracle_check
+Wineglass_seed0,Wineglass,manufactured,object,OK,0.00018250432433784814,True,,20261106T131835Z_oracle_check

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "RottenTree", "verts": 209379, "edges": 429406, "faces": 219912, "tris": 20766, "quads": 198747, "ngons": 399, "non_manifold_edges": 943, "boundary_edges": 89, "loose_parts": 3, "closed_parts": 2, "modifiers": [], "cage_faces": 219912, "cage_tris": 20766, "cage_quads": 198747, "cage_ngons": 399, "subsurf_levels": 0}]}

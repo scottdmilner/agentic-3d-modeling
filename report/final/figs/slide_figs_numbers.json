@@ -1,0 +1,415 @@
+{
+ "exec_ladder": {
+  "first_attempt_by_group": {
+   "No tools|organic": 63.0,
+   "+ API cheat sheet|organic": 68.5,
+   "+ Modeling helpers|organic": 70.4,
+   "No tools|manufactured": 51.9,
+   "+ API cheat sheet|manufactured": 70.2,
+   "+ Modeling helpers|manufactured": 74.0
+  },
+  "first_attempt_all": [
+   57.6,
+   69.3,
+   72.2
+  ],
+  "after_retries_all": [
+   98.1,
+   99.5,
+   99.1
+  ]
+ },
+ "forest_cd_trueyaw_x1e3": [
+  {
+   "row": "With measured facts, default renders",
+   "mean": -2.58,
+   "ci95": [
+    -4.61,
+    -0.87
+   ],
+   "n": 208,
+   "better_worse": [
+    42,
+    31
+   ]
+  },
+  {
+   "row": "No facts, default renders",
+   "mean": -3.2,
+   "ci95": [
+    -6.5,
+    -0.84
+   ],
+   "n": 208,
+   "better_worse": [
+    62,
+    36
+   ]
+  },
+  {
+   "row": "No facts, clay + part-color renders",
+   "mean": -3.1,
+   "ci95": [
+    -6.34,
+    -0.68
+   ],
+   "n": 208,
+   "better_worse": [
+    52,
+    33
+   ]
+  },
+  {
+   "row": "Removing the measured facts",
+   "mean": -0.63,
+   "ci95": [
+    -2.72,
+    0.97
+   ],
+   "n": 208,
+   "better_worse": [
+    54,
+    53
+   ]
+  },
+  {
+   "row": "Clay + part-color renders instead of default renders",
+   "mean": 0.1,
+   "ci95": [
+    -0.87,
+    1.09
+   ],
+   "n": 208,
+   "better_worse": [
+    52,
+    62
+   ]
+  }
+ ],
+ "t3_split": {
+  "loop_bad_term_per100|Uses helpers": {
+   "n_subset": 55,
+   "n": 52,
+   "B_better": 38,
+   "B_worse": 13,
+   "ties": 1,
+   "p_sign": 0.0006210434562277101
+  },
+  "loop_bad_term_per100|No helpers": {
+   "n_subset": 157,
+   "n": 153,
+   "B_better": 72,
+   "B_worse": 75,
+   "ties": 6,
+   "p_sign": 0.869049970834203
+  },
+  "cd_trueyaw|Uses helpers": {
+   "n_subset": 55,
+   "n": 52,
+   "B_better": 29,
+   "B_worse": 23,
+   "ties": 0,
+   "p_sign": 0.48845566937989204
+  },
+  "cd_trueyaw|No helpers": {
+   "n_subset": 157,
+   "n": 154,
+   "B_better": 95,
+   "B_worse": 59,
+   "ties": 0,
+   "p_sign": 0.004637497006711551
+  }
+ },
+ "topology_ladder": {
+  "Judge loop before vs after critique, 206 objects": {
+   "loop": {
+    "n": 206,
+    "B_better": 39,
+    "B_worse": 26,
+    "p_sign": 0.13603239487789212,
+    "p_holm": 0.27206478975578424
+   },
+   "cd": {
+    "n": 208,
+    "B_better": 42,
+    "B_worse": 31,
+    "p_sign": 0.24164472314075197,
+    "p_holm": 0.24164472314075197
+   }
+  },
+  "Modeling helpers vs no helpers, 212 objects": {
+   "loop": {
+    "n": 205,
+    "B_better": 110,
+    "B_worse": 88,
+    "p_sign": 0.13539129748732076,
+    "p_holm": 0.4061738924619623
+   },
+   "cd": {
+    "n": 206,
+    "B_better": 124,
+    "B_worse": 82,
+    "p_sign": 0.004170132083931569,
+    "p_holm": 0.020850660419657847
+   }
+  },
+  "Ask for clean topology vs plain prompt, 60 objects": {
+   "loop": {
+    "n": 53,
+    "B_better": 40,
+    "B_worse": 10,
+    "p_sign": 2.3861331676755526e-05,
+    "p_holm": 4.772266335351105e-05
+   },
+   "cd": {
+    "n": 53,
+    "B_better": 29,
+    "B_worse": 24,
+    "p_sign": 0.5831321542611763,
+    "p_holm": 1.0
+   }
+  },
+  "Give topology statistics and ask for clean topology, 60 objects": {
+   "loop": {
+    "n": 57,
+    "B_better": 49,
+    "B_worse": 0,
+    "p_sign": 3.552713678800501e-15,
+    "p_holm": 7.105427357601002e-15
+   },
+   "cd": {
+    "n": 58,
+    "B_better": 23,
+    "B_worse": 26,
+    "p_sign": 0.7754496546815659,
+    "p_holm": 1.0
+   }
+  }
+ },
+ "judge_winloss_cd_trueyaw": [
+  {
+   "row": "With measured facts, default renders",
+   "n": 208,
+   "better": 42,
+   "worse": 31,
+   "ties": 135,
+   "p_sign": 0.24164472314075197
+  },
+  {
+   "row": "No facts, default renders",
+   "n": 208,
+   "better": 62,
+   "worse": 36,
+   "ties": 110,
+   "p_sign": 0.011174544214771171
+  },
+  {
+   "row": "No facts, clay + part-color renders",
+   "n": 208,
+   "better": 52,
+   "worse": 33,
+   "ties": 123,
+   "p_sign": 0.05025089533529144
+  },
+  {
+   "row": "Removing the measured facts",
+   "n": 208,
+   "better": 54,
+   "worse": 53,
+   "ties": 101,
+   "p_sign": 1.0
+  },
+  {
+   "row": "Clay + part-color renders instead of default renders",
+   "n": 208,
+   "better": 52,
+   "worse": 62,
+   "ties": 94,
+   "p_sign": 0.3993731868805384
+  }
+ ],
+ "cost_compare": [
+  {
+   "label": "Gemini 3.1 Flash-Lite",
+   "mean_usd": 0.0107,
+   "group": "single",
+   "estimate": true,
+   "exec": 0.608
+  },
+  {
+   "label": "Gemini 3 Flash",
+   "mean_usd": 0.0173,
+   "group": "single",
+   "estimate": true,
+   "exec": 0.608
+  },
+  {
+   "label": "Claude Haiku 4.5",
+   "mean_usd": 0.0242,
+   "group": "single",
+   "estimate": false,
+   "exec": null
+  },
+  {
+   "label": "Gemini CLI + Gemini 3.1 Flash-Lite",
+   "mean_usd": 0.0417,
+   "group": "agent",
+   "estimate": true,
+   "exec": 1.0
+  },
+  {
+   "label": "Gemini 3.5 Flash",
+   "mean_usd": 0.0531,
+   "group": "single",
+   "estimate": true,
+   "exec": 0.448
+  },
+  {
+   "label": "Ours: first try",
+   "mean_usd": 0.0593,
+   "group": "ours",
+   "estimate": false,
+   "exec": 0.575
+  },
+  {
+   "label": "Codex + GPT-5.4 mini",
+   "mean_usd": 0.0594,
+   "group": "agent",
+   "estimate": true,
+   "exec": 1.0
+  },
+  {
+   "label": "Claude Opus 4.7",
+   "mean_usd": 0.0726,
+   "group": "single",
+   "estimate": false,
+   "exec": 0.887
+  },
+  {
+   "label": "Ours: + modeling helpers",
+   "mean_usd": 0.0767,
+   "group": "ours",
+   "estimate": false,
+   "exec": 0.991
+  },
+  {
+   "label": "Ours: + API cheat sheet",
+   "mean_usd": 0.0779,
+   "group": "ours",
+   "estimate": false,
+   "exec": 0.995
+  },
+  {
+   "label": "Ours: + error retries",
+   "mean_usd": 0.0815,
+   "group": "ours",
+   "estimate": false,
+   "exec": 0.981
+  },
+  {
+   "label": "Ours: full judge loop",
+   "mean_usd": 0.1062,
+   "group": "ours",
+   "estimate": false,
+   "exec": 0.981
+  },
+  {
+   "label": "Claude Code + Sonnet 4.6",
+   "mean_usd": 0.1217,
+   "group": "agent",
+   "estimate": false,
+   "exec": 0.986
+  },
+  {
+   "label": "GPT-5.4 mini",
+   "mean_usd": 0.1303,
+   "group": "single",
+   "estimate": false,
+   "exec": 0.67
+  },
+  {
+   "label": "Gemini CLI + Gemini 3 Flash",
+   "mean_usd": 0.1351,
+   "group": "agent",
+   "estimate": true,
+   "exec": 0.995
+  },
+  {
+   "label": "Gemini 3.1 Pro",
+   "mean_usd": 0.158,
+   "group": "single",
+   "estimate": true,
+   "exec": 0.703
+  },
+  {
+   "label": "Claude Code + Opus 4.7",
+   "mean_usd": 0.1685,
+   "group": "agent",
+   "estimate": false,
+   "exec": 1.0
+  },
+  {
+   "label": "GPT-5.4",
+   "mean_usd": 0.1711,
+   "group": "single",
+   "estimate": false,
+   "exec": 0.863
+  },
+  {
+   "label": "Claude Opus 4.8",
+   "mean_usd": 0.2044,
+   "group": "single",
+   "estimate": false,
+   "exec": null
+  },
+  {
+   "label": "GPT-5.5",
+   "mean_usd": 0.2524,
+   "group": "single",
+   "estimate": false,
+   "exec": 0.877
+  },
+  {
+   "label": "Codex + GPT-5.5",
+   "mean_usd": 0.2995,
+   "group": "agent",
+   "estimate": true,
+   "exec": 0.995
+  },
+  {
+   "label": "Claude Sonnet 4.6",
+   "mean_usd": 0.3121,
+   "group": "single",
+   "estimate": false,
+   "exec": 0.778
+  },
+  {
+   "label": "Codex + GPT-5.4",
+   "mean_usd": 0.3145,
+   "group": "agent",
+   "estimate": true,
+   "exec": 1.0
+  },
+  {
+   "label": "Gemini CLI + Gemini 3.1 Pro",
+   "mean_usd": 0.5041,
+   "group": "agent",
+   "estimate": true,
+   "exec": 0.991
+  },
+  {
+   "label": "Claude Fable 5",
+   "mean_usd": 0.5623,
+   "group": "single",
+   "estimate": false,
+   "exec": null
+  },
+  {
+   "label": "Claude Code + Fable 5",
+   "mean_usd": 0.6771,
+   "group": "agent",
+   "estimate": false,
+   "exec": null
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "run": "20261209T192057Z_B1topofacts_or_ladder60_init",
+ "stage": "iter2",
+ "n_candidates": 49,
+ "picks": [
+  "ArmChair_seed0",
+  "Bed_seed0",
+  "Book_seed0",
+  "CabinetDoorBase_seed0",
+  "CantileverStaircase_seed0",
+  "CellShelf_seed0",
+  "Dragonfly_seed0",
+  "FlowerPlant_seed0",
+  "FruitPineapple_seed0",
+  "GlobularBaseCactus_seed0",
+  "Hardware_seed0",
+  "KitchenCabinet_seed0",
+  "LeafPalmPlant_seed0",
+  "LeatherCoral_seed0",
+  "Microwave_seed0",
+  "PrickyPearBaseCactus_seed0",
+  "ReactionDiffusionBaseCoral_seed0",
+  "SidetableDesk_seed0",
+  "Sink_seed0",
+  "SpatulaBase_seed0",
+  "StandingSink_seed0",
+  "Succulent_seed0",
+  "TussockMonocot_seed0",
+  "Urchin_seed0"
+ ]
+}

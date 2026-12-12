@@ -1,0 +1,12 @@
+Model: single  (20 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [20/20]  ok=10  elapsed=2.7s
+
+=== shape Chamfer — single ===
+  Instances:                20
+  Generated GLBs loaded:    10
+  CD             cond=   0.0875  pen=   0.4032
+  CD (yaw-min)   cond=   0.0350  pen=   0.0819
+  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261107T002525Z_b0_g36flash_20/snapshots/single/_metrics/shape_chamfer.json
+
+--- stderr ---

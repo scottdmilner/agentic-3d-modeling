@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "DandelionFactory", "verts": 454717, "edges": 908445, "faces": 468096, "tris": 55494, "quads": 412602, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 7184, "closed_parts": 7184, "modifiers": [], "cage_faces": 468096, "cage_tris": 55494, "cage_quads": 412602, "cage_ngons": 0, "subsurf_levels": 0}]}

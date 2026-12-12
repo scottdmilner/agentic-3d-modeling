@@ -1,0 +1,20 @@
+# B1+T3: the B1 protocol (one attempt + up to 2 error-feedback retries, no judge) with the T3 modeling helpers
+# (harness/loop/helpers/t3_helpers.py, prepended to every script as one line) documented in the creator system
+# prompt (harness/loop/prompts/t3_helpers_doc.txt). Compared against L1_212's attempt0/iter0 (same prompt minus
+# the helper docs). Pre-registered analysis: harness/analyze_apiref.py --plan t3. Judge settings unused.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml   # provider, thinking=medium, prompt_type...
+  model: gemini-3.6-flash                                       # what "3.5" is served as anyway
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 0                 # no judge rounds: stages are attempt0 (B0+T3) and iter0 (B1+T3)
+error_retries: 2             # per creator turn, upstream multi-turn template (B1 protocol)
+budget_usd_per_instance: 0.50
+api_reference: null          # off, so the helpers' effect is measured alone (B1+apiref is its own condition)
+creator_sees_renders: false
+render_condition:            # only used for the judge, which never runs here
+  - {shading: cycles_default, views: turntable4, framing: centered}
+helpers: harness/loop/helpers/t3_helpers.py
+helpers_doc: harness/loop/prompts/t3_helpers_doc.txt

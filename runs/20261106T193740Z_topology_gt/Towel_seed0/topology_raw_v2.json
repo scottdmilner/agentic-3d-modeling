@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Towel", "verts": 48690, "edges": 97376, "faces": 48688, "tris": 0, "quads": 48688, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 48688, "cage_tris": 0, "cage_quads": 48688, "cage_ngons": 0, "subsurf_levels": 0}]}

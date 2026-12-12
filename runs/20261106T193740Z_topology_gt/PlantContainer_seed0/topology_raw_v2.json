@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "PlantContainerFactory", "verts": 224365, "edges": 447806, "faces": 223444, "tris": 0, "quads": 223444, "ngons": 0, "non_manifold_edges": 1836, "boundary_edges": 1836, "loose_parts": 2, "closed_parts": 1, "modifiers": [], "cage_faces": 223444, "cage_tris": 0, "cage_quads": 223444, "cage_ngons": 0, "subsurf_levels": 0}]}

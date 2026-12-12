@@ -1,0 +1,25 @@
+# #7 topology facts inside the judge loop (2026-12-11), OpenRouter route. Identical to L1nofacts_or.yaml except
+# feedback_mode: judge_plus_topology. Each round the current script's own topology is measured (harness/mesh_flow.py,
+# as in rung 4 B1_topofacts_or.yaml; no GT). The creator's revise prompt gets the judge's issues plus the topology
+# facts whenever bad loop terminations > topology_target. The loop stops only when the judge accepts AND topology is
+# clean (<= 3 rounds); if the judge accepts but topology is not clean, the creator gets the topology facts alone.
+# No keep-if-improved rule: as in every judge arm, the latest running script is kept.
+# Run on harness/topology_ladder_60.txt with --init-from L1_212. Plan: analyze_ablation.py --plan judge_topo.
+creator:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+judge:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+  thinking: low
+max_iters: 3
+error_retries: 2
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+measured_facts: false
+render_condition:
+  - {shading: cycles_default, views: turntable4, framing: centered}
+feedback_mode: judge_plus_topology
+topology_target: 1.0
+topology_max_objects: 12

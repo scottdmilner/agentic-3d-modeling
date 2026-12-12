@@ -1,0 +1,22 @@
+{
+ "organic": [
+  "AgaveMonocot_seed0",
+  "Crab_seed0",
+  "Flower_seed0",
+  "Tree_seed0",
+  "Jellyfish_seed0",
+  "CauliflowerCoral_seed0",
+  "FruitPineapple_seed0",
+  "Fish_seed0"
+ ],
+ "manufactured": [
+  "ArmChair_seed0",
+  "Bed_seed0",
+  "DeskLamp_seed0",
+  "Wineglass_seed0",
+  "Sink_seed0",
+  "Pallet_seed0",
+  "Shirt_seed0",
+  "Toilet_seed0"
+ ]
+}

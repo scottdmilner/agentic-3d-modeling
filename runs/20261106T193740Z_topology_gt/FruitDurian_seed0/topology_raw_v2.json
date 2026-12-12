@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FruitFactoryDurian", "verts": 263185, "edges": 525856, "faces": 262674, "tris": 16, "quads": 262656, "ngons": 2, "non_manifold_edges": 16, "boundary_edges": 16, "loose_parts": 2, "closed_parts": 1, "modifiers": [], "cage_faces": 262674, "cage_tris": 16, "cage_quads": 262656, "cage_ngons": 2, "subsurf_levels": 0}]}

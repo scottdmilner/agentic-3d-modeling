@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FishFactory", "verts": 76461, "edges": 151542, "faces": 75090, "tris": 207, "quads": 74793, "ngons": 90, "non_manifold_edges": 2772, "boundary_edges": 2772, "loose_parts": 8, "closed_parts": 1, "modifiers": [], "cage_faces": 75090, "cage_tris": 207, "cage_quads": 74793, "cage_ngons": 90, "subsurf_levels": 0}]}

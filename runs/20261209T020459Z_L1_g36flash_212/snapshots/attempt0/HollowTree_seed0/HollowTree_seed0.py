@@ -1,0 +1,335 @@
+import math
+import random
+import bpy
+import bmesh
+import mathutils
+
+# Set fixed seed for consistent organic structure
+random.seed(101)
+
+def clear_scene():
+    """Remove default objects from scene."""
+    if bpy.context.active_object and bpy.context.active_object.mode != 'OBJECT':
+        bpy.ops.object.mode_set(mode='OBJECT')
+    bpy.ops.object.select_all(action='SELECT')
+    bpy.ops.object.delete(use_global=False)
+
+clear_scene()
+
+# Data structures for tree skeleton graph
+verts = []
+edges = []
+radii = []
+
+def add_node(pos, radius):
+    idx = len(verts)
+    verts.append(mathutils.Vector(pos))
+    # Slight anisotropy in cross section for organic gnarled trunk/branches
+    rx = radius * random.uniform(0.9, 1.15)
+    ry = radius * random.uniform(0.85, 1.1)
+    radii.append((rx, ry))
+    return idx
+
+def add_edge(idx1, idx2):
+    edges.append((idx1, idx2))
+
+# -------------------------------------------------------------------------
+# 1. GENERATE TREE SKELETON
+# -------------------------------------------------------------------------
+
+# Base center at Z=0.15
+base_center_idx = add_node((0, 0, 0.15), 0.48)
+
+# Root System (Flared base widening at the ground)
+num_roots = 7
+for i in range(num_roots):
+    angle = (i / num_roots) * 2 * math.pi + random.uniform(-0.15, 0.15)
+    dir_x = math.cos(angle)
+    dir_y = math.sin(angle)
+    
+    prev_idx = base_center_idx
+    length = random.uniform(0.7, 1.2)
+    steps = 4
+    for s in range(1, steps + 1):
+        t = s / steps
+        r = 0.45 * (1.0 - t * 0.65)
+        px = dir_x * (t * length) + random.uniform(-0.04, 0.04)
+        py = dir_y * (t * length) + random.uniform(-0.04, 0.04)
+        pz = max(0.0, 0.15 * (1.0 - t) - 0.02)
+        curr_idx = add_node((px, py, pz), r)
+        add_edge(prev_idx, curr_idx)
+        prev_idx = curr_idx
+
+# Gnarled Trunk
+trunk_steps = 11
+trunk_height = 3.4
+prev_idx = base_center_idx
+curr_pos = mathutils.Vector((0, 0, 0.15))
+
+trunk_nodes = [base_center_idx]
+
+for s in range(1, trunk_steps + 1):
+    t = s / trunk_steps
+    r = 0.45 * (1.0 - t * 0.52)  # Taper from base to top of main trunk
+    
+    # Irregular gnarled bend along trunk
+    dx = math.sin(t * math.pi * 2.2) * 0.14 + random.uniform(-0.05, 0.05)
+    dy = math.cos(t * math.pi * 1.7) * 0.11 + random.uniform(-0.05, 0.05)
+    dz = trunk_height / trunk_steps
+    
+    curr_pos = curr_pos + mathutils.Vector((dx, dy, dz))
+    curr_idx = add_node(curr_pos, r)
+    add_edge(prev_idx, curr_idx)
+    prev_idx = curr_idx
+    trunk_nodes.append(curr_idx)
+    
+    # Dead trunk stubs (broken off low branches)
+    if s in (4, 7):
+        stub_dir = mathutils.Vector((
+            random.uniform(-1.0, 1.0),
+            random.uniform(-1.0, 1.0),
+            random.uniform(-0.1, 0.3)
+        )).normalized()
+        stub_len = random.uniform(0.45, 0.75)
+        s_idx1 = add_node(curr_pos + stub_dir * (stub_len * 0.5), r * 0.5)
+        s_idx2 = add_node(curr_pos + stub_dir * stub_len, r * 0.32)
+        add_edge(curr_idx, s_idx1)
+        add_edge(s_idx1, s_idx2)
+
+# Recursive Branching Network
+def grow_branches(start_idx, start_pos, start_dir, length, radius, depth, max_depth):
+    if depth >= max_depth or radius < 0.007:
+        return
+        
+    num_sub_segments = random.randint(2, 3)
+    seg_length = length / num_sub_segments
+    
+    curr_idx = start_idx
+    curr_pos = mathutils.Vector(start_pos)
+    curr_dir = mathutils.Vector(start_dir).normalized()
+    
+    for seg in range(num_sub_segments):
+        # Crooked angular shifts characteristic of dead wood
+        wobble = mathutils.Vector((
+            random.uniform(-0.35, 0.35),
+            random.uniform(-0.35, 0.35),
+            random.uniform(-0.25, 0.25)
+        ))
+        curr_dir = (curr_dir + wobble * 0.42).normalized()
+        
+        curr_pos = curr_pos + curr_dir * seg_length
+        seg_r = radius * (1.0 - (seg + 1) / (num_sub_segments + 1) * 0.22)
+        
+        next_idx = add_node(curr_pos, seg_r)
+        add_edge(curr_idx, next_idx)
+        curr_idx = next_idx
+        
+    # KNOBBY JOINT: Swell the radius significantly at branching points/nodes
+    radii[curr_idx] = (radii[curr_idx][0] * 1.45, radii[curr_idx][1] * 1.45)
+    
+    # Early termination for snapped/broken branches
+    if depth >= 2 and random.random() < 0.22:
+        return
+        
+    num_children = random.choice([2, 3]) if depth < 3 else random.choice([1, 2, 2])
+    
+    for c in range(num_children):
+        angle_offset = (c / num_children) * 2 * math.pi + random.uniform(-0.45, 0.45)
+        split_angle = random.uniform(0.45, 0.95)
+        
+        up_ref = mathutils.Vector((0, 0, 1)) if abs(curr_dir.z) < 0.88 else mathutils.Vector((1, 0, 0))
+        perp1 = curr_dir.cross(up_ref).normalized()
+        perp2 = curr_dir.cross(perp1).normalized()
+        
+        child_dir = (
+            curr_dir * math.cos(split_angle) + 
+            (perp1 * math.cos(angle_offset) + perp2 * math.sin(angle_offset)) * math.sin(split_angle)
+        ).normalized()
+        
+        # Dead tree outward spreading angle adjustment
+        if child_dir.z < -0.2:
+            child_dir.z += 0.25
+            child_dir = child_dir.normalized()
+            
+        child_len = length * random.uniform(0.68, 0.83)
+        child_r = radius * random.uniform(0.58, 0.72)
+        
+        grow_branches(curr_idx, curr_pos, child_dir, child_len, child_r, depth + 1, max_depth)
+
+# Main scaffold limbs from upper trunk
+top_pos = verts[trunk_nodes[-1]]
+scaffold_dirs = [
+    mathutils.Vector((0.75, 0.25, 0.60)).normalized(),
+    mathutils.Vector((-0.65, 0.55, 0.50)).normalized(),
+    mathutils.Vector((-0.45, -0.75, 0.55)).normalized(),
+    mathutils.Vector((0.55, -0.65, 0.45)).normalized(),
+]
+
+for d in scaffold_dirs:
+    grow_branches(trunk_nodes[-1], top_pos, d, length=1.75, radius=0.18, depth=0, max_depth=4)
+
+# Mid-trunk secondary limbs
+grow_branches(
+    trunk_nodes[-3], verts[trunk_nodes[-3]], 
+    mathutils.Vector((0.80, -0.35, 0.35)).normalized(), 
+    length=1.35, radius=0.14, depth=1, max_depth=4
+)
+
+grow_branches(
+    trunk_nodes[-5], verts[trunk_nodes[-5]], 
+    mathutils.Vector((-0.75, -0.45, 0.30)).normalized(), 
+    length=1.25, radius=0.13, depth=1, max_depth=4
+)
+
+# -------------------------------------------------------------------------
+# 2. CREATE MESH AND APPLY SKIN & SUBSURF MODIFIERS
+# -------------------------------------------------------------------------
+
+mesh = bpy.data.meshes.new("DeadTreeMesh")
+obj = bpy.data.objects.new("DeadTree", mesh)
+bpy.context.scene.collection.objects.link(obj)
+
+mesh.from_pydata(verts, edges, [])
+mesh.update()
+
+bpy.context.view_layer.objects.active = obj
+obj.select_set(True)
+
+# Add Skin modifier
+skin_mod = obj.modifiers.new(name="Skin", type='SKIN')
+
+# Apply radii to skin layer
+skin_layer = mesh.skin_vertices[0]
+for i, r in enumerate(radii):
+    skin_layer.data[i].radius = r
+
+skin_layer.data[0].root = True
+
+# Add Subdivision Surface modifier for smooth joint geometry
+subsurf_mod = obj.modifiers.new(name="Subsurf", type='SUBSURF')
+subsurf_mod.levels = 2
+subsurf_mod.render_levels = 2
+
+# Apply modifiers to convert skin structure to editable mesh
+bpy.ops.object.modifier_apply(modifier=skin_mod.name)
+bpy.ops.object.modifier_apply(modifier=subsurf_mod.name)
+
+# -------------------------------------------------------------------------
+# 3. PROCEDURAL BARK DISPLACEMENT & DETAIL (BMESH)
+# -------------------------------------------------------------------------
+
+bm = bmesh.new()
+bm.from_mesh(obj.data)
+bm.verts.ensure_lookup_table()
+bm.normal_update()
+
+for v in bm.verts:
+    pos = v.co
+    norm = v.normal
+    
+    # Flatten absolute ground level base vertices
+    if pos.z < 0.015:
+        v.co.z = max(0.0, pos.z)
+        continue
+    
+    # Procedural 3D noise for bark ridges and wood texture
+    n1 = mathutils.noise.noise(pos * 2.8)
+    n2 = mathutils.noise.noise(pos * 8.5)
+    
+    # Longitudinal bark furrows stretched along Z axis
+    stretch_pos = mathutils.Vector((pos.x * 4.5, pos.y * 4.5, pos.z * 1.1))
+    furrow = mathutils.noise.noise(stretch_pos)
+    
+    disp = 0.016 * n1 + 0.007 * n2 + 0.012 * furrow
+    
+    # Extra gnarled displacement for main trunk
+    if pos.z < 3.4:
+        gnarl = mathutils.noise.noise(pos * 1.6)
+        disp += gnarl * 0.022
+        
+    v.co += norm * disp
+
+# Set face smooth shading
+for f in bm.faces:
+    f.smooth = True
+
+bm.to_mesh(obj.data)
+bm.free()
+obj.data.update()
+
+# -------------------------------------------------------------------------
+# 4. MATERIAL CREATION (BROWN-AND-RUSSET WOOD)
+# -------------------------------------------------------------------------
+
+mat = bpy.data.materials.new(name="DeadWoodMaterial")
+mat.use_nodes = True
+nodes = mat.node_tree.nodes
+links = mat.node_tree.links
+
+nodes.clear()
+
+node_output = nodes.new(type='ShaderNodeOutputMaterial')
+node_output.location = (400, 0)
+
+node_bsdf = nodes.new(type='ShaderNodeBsdfPrincipled')
+node_bsdf.location = (100, 0)
+links.new(node_bsdf.outputs['BSDF'], node_output.inputs['Surface'])
+
+if 'Roughness' in node_bsdf.inputs:
+    node_bsdf.inputs['Roughness'].default_value = 0.92
+
+# Coordinates & Mapping
+node_tex_coord = nodes.new(type='ShaderNodeTexCoord')
+node_tex_coord.location = (-800, 0)
+
+node_mapping = nodes.new(type='ShaderNodeMapping')
+node_mapping.location = (-600, 0)
+node_mapping.inputs['Scale'].default_value = (1.0, 1.0, 0.35)
+links.new(node_tex_coord.outputs['Object'], node_mapping.inputs['Vector'])
+
+# Noise Texture for Wood Color Variation
+node_noise = nodes.new(type='ShaderNodeTexNoise')
+node_noise.location = (-400, 100)
+node_noise.inputs['Scale'].default_value = 3.5
+node_noise.inputs['Detail'].default_value = 6.0
+links.new(node_mapping.outputs['Vector'], node_noise.inputs['Vector'])
+
+# Color Ramp: Deep Brown -> Russet -> Weathered Grey-Brown
+node_ramp = nodes.new(type='ShaderNodeValToRGB')
+node_ramp.location = (-150, 100)
+elements = node_ramp.color_ramp.elements
+
+elements[0].position = 0.12
+elements[0].color = (0.16, 0.10, 0.06, 1.0)  # Dark umber brown
+
+elements[1].position = 0.48
+elements[1].color = (0.43, 0.19, 0.09, 1.0)  # Russet / reddish brown
+
+el3 = node_ramp.color_ramp.elements.new(0.82)
+el3.color = (0.36, 0.31, 0.26, 1.0)  # Weathered dry grey-brown
+
+links.new(node_noise.outputs['Factor'], node_ramp.inputs['Factor'])
+links.new(node_ramp.outputs['Color'], node_bsdf.inputs['Base Color'])
+
+# Fine Bark Bump Normal
+node_bump_noise = nodes.new(type='ShaderNodeTexNoise')
+node_bump_noise.location = (-400, -200)
+node_bump_noise.inputs['Scale'].default_value = 22.0
+node_bump_noise.inputs['Detail'].default_value = 4.0
+links.new(node_tex_coord.outputs['Object'], node_bump_noise.inputs['Vector'])
+
+node_bump = nodes.new(type='ShaderNodeBump')
+node_bump.location = (-150, -200)
+node_bump.inputs['Strength'].default_value = 0.35
+node_bump.inputs['Distance'].default_value = 0.04
+links.new(node_bump_noise.outputs['Factor'], node_bump.inputs['Height'])
+links.new(node_bump.outputs['Normal'], node_bsdf.inputs['Normal'])
+
+# Assign Material to Tree Object
+if obj.data.materials:
+    obj.data.materials[0] = mat
+else:
+    obj.data.materials.append(mat)
+
+# Center origin to base
+obj.location = (0, 0, 0)

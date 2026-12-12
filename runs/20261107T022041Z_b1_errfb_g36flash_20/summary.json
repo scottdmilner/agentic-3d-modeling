@@ -1,0 +1,35 @@
+{
+  "per_stage": {
+    "mt2": {
+      "input_tokens": 69694,
+      "output_tokens": 115942,
+      "thoughts_tokens": 255046,
+      "total_tokens": 440682,
+      "cache_read_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cost_usd": 1.443475,
+      "n_unpriced": 0,
+      "latency_s": 1949.9,
+      "n_instances": 20,
+      "status_counts": {
+        "OK": 20
+      }
+    }
+  },
+  "total": {
+    "input_tokens": 69694,
+    "output_tokens": 115942,
+    "thoughts_tokens": 255046,
+    "total_tokens": 440682,
+    "cache_read_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cost_usd": 1.443475,
+    "n_unpriced": 0,
+    "latency_s": 1949.9,
+    "n_instances": 20,
+    "status_counts": {
+      "OK": 20
+    }
+  },
+  "warnings": []
+}

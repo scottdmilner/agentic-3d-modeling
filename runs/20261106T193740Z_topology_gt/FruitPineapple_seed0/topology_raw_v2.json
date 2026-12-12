@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FruitFactoryPineapple", "verts": 148760, "edges": 291288, "faces": 143112, "tris": 0, "quads": 142528, "ngons": 584, "non_manifold_edges": 7296, "boundary_edges": 7296, "loose_parts": 520, "closed_parts": 292, "modifiers": [], "cage_faces": 143112, "cage_tris": 0, "cage_quads": 142528, "cage_ngons": 584, "subsurf_levels": 0}]}

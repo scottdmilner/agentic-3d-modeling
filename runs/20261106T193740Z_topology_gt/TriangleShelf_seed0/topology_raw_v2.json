@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TriangleShelfFactory", "verts": 48, "edges": 72, "faces": 38, "tris": 8, "quads": 30, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 7, "closed_parts": 7, "modifiers": [], "cage_faces": 38, "cage_tris": 8, "cage_quads": 30, "cage_ngons": 0, "subsurf_levels": 0}]}

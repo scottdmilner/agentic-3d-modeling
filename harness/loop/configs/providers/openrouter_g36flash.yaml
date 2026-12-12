@@ -1,0 +1,31 @@
+# OpenRouter route to Gemini 3.6 Flash (added 2026-12-09, direct Gemini prepay depleted). Same fields as
+# external/3dcodebench/configs/gemini_3_5_flash.yaml except provider/api_key/model.
+# Inference config for Gemini 3.5 Flash on the 3DCodeBench eval set.
+# Pass to run_inference.py:  python run_inference.py --config config/gemini_3_5_flash.yaml
+
+# --- Auth ---
+# Either paste the key here, or leave it null and export GEMINI_API_KEY in your shell.
+provider: openrouter            # harness/loop/openrouter_provider.py
+api_key: ${OPENROUTER_API_KEY}  # env only, never written to disk
+
+# --- Model & generation ---
+model: google/gemini-3.6-flash
+temperature: 0.7
+thinking: medium                # off | low | medium | high | dynamic | <int token budget>
+max_output_tokens: 65536
+
+# --- Eval scope ---
+prompt_type: description        # description | instruction
+# instances: null = all 212. Set a list to limit, e.g. [BeverageFridge_seed0, ArmChair_seed0]
+instances: null
+
+# --- Runtime ---
+max_workers: 50
+overwrite: false                # true = re-run instances whose output exists
+output_dir: null                # null = results/<model>/
+
+# --- Rate limits & robustness ---
+rpm: 1000                       # provider RPM cap
+tpm: 2000000                    # provider TPM cap
+max_sweeps: 3                   # extra full passes after main run for any missing .py
+parse_retries: 3                # in-call resamples if response fails ast.parse

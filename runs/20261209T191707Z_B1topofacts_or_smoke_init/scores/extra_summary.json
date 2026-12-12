@@ -1,0 +1,482 @@
+{
+ "gt_flow": "/Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T152427Z_flow_gt",
+ "stages": {
+  "attempt0": {
+   "all": {
+    "n": 2,
+    "high_valence_frac": null,
+    "loop_bad_term_per100": null,
+    "betti_norm_l1": null,
+    "fscore_1_ty": null,
+    "fscore_2_ty": null,
+    "normal_consistency_ty": null,
+    "non_manifold_frac": null,
+    "closed_parts_frac": null,
+    "self_intersect_face_frac": null
+   },
+   "organic": {
+    "n": 1,
+    "high_valence_frac": null,
+    "loop_bad_term_per100": null,
+    "betti_norm_l1": null,
+    "fscore_1_ty": null,
+    "fscore_2_ty": null,
+    "normal_consistency_ty": null,
+    "non_manifold_frac": null,
+    "closed_parts_frac": null,
+    "self_intersect_face_frac": null
+   },
+   "manufactured": {
+    "n": 1,
+    "high_valence_frac": null,
+    "loop_bad_term_per100": null,
+    "betti_norm_l1": null,
+    "fscore_1_ty": null,
+    "fscore_2_ty": null,
+    "normal_consistency_ty": null,
+    "non_manifold_frac": null,
+    "closed_parts_frac": null,
+    "self_intersect_face_frac": null
+   }
+  },
+  "iter0": {
+   "all": {
+    "n": 2,
+    "high_valence_frac": {
+     "n": 2,
+     "mean": 0.0007,
+     "median": 0.0007
+    },
+    "loop_bad_term_per100": {
+     "n": 2,
+     "mean": 78.0567,
+     "median": 78.0567
+    },
+    "betti_norm_l1": {
+     "n": 2,
+     "mean": 0.8165,
+     "median": 0.8165
+    },
+    "fscore_1_ty": {
+     "n": 2,
+     "mean": 0.0633,
+     "median": 0.0633
+    },
+    "fscore_2_ty": {
+     "n": 2,
+     "mean": 0.1212,
+     "median": 0.1212
+    },
+    "normal_consistency_ty": {
+     "n": 2,
+     "mean": 0.5762,
+     "median": 0.5762
+    },
+    "non_manifold_frac": {
+     "n": 2,
+     "mean": 0.0147,
+     "median": 0.0147
+    },
+    "closed_parts_frac": {
+     "n": 2,
+     "mean": 0.5366,
+     "median": 0.5366
+    },
+    "self_intersect_face_frac": {
+     "n": 2,
+     "mean": 0.0196,
+     "median": 0.0196
+    }
+   },
+   "organic": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0015,
+     "median": 0.0015
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 20.4741,
+     "median": 20.4741
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 0.6298,
+     "median": 0.6298
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.0134,
+     "median": 0.0134
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.0303,
+     "median": 0.0303
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.5592,
+     "median": 0.5592
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.0294,
+     "median": 0.0294
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 0.0732,
+     "median": 0.0732
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    }
+   },
+   "manufactured": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 135.6394,
+     "median": 135.6394
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 1.0032,
+     "median": 1.0032
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.1132,
+     "median": 0.1132
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.2121,
+     "median": 0.2121
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.5932,
+     "median": 0.5932
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 1.0,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0391,
+     "median": 0.0391
+    }
+   }
+  },
+  "iter1": {
+   "all": {
+    "n": 2,
+    "high_valence_frac": {
+     "n": 2,
+     "mean": 0.0001,
+     "median": 0.0001
+    },
+    "loop_bad_term_per100": {
+     "n": 2,
+     "mean": 67.6254,
+     "median": 67.6254
+    },
+    "betti_norm_l1": {
+     "n": 2,
+     "mean": 0.9374,
+     "median": 0.9374
+    },
+    "fscore_1_ty": {
+     "n": 2,
+     "mean": 0.0627,
+     "median": 0.0627
+    },
+    "fscore_2_ty": {
+     "n": 2,
+     "mean": 0.119,
+     "median": 0.119
+    },
+    "normal_consistency_ty": {
+     "n": 2,
+     "mean": 0.57,
+     "median": 0.57
+    },
+    "non_manifold_frac": {
+     "n": 2,
+     "mean": 0.0974,
+     "median": 0.0974
+    },
+    "closed_parts_frac": {
+     "n": 2,
+     "mean": 0.7177,
+     "median": 0.7177
+    },
+    "self_intersect_face_frac": {
+     "n": 2,
+     "mean": 0.0208,
+     "median": 0.0208
+    }
+   },
+   "organic": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0002,
+     "median": 0.0002
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 0.2148,
+     "median": 0.2148
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 0.9227,
+     "median": 0.9227
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.0121,
+     "median": 0.0121
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.0262,
+     "median": 0.0262
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.5461,
+     "median": 0.5461
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.1948,
+     "median": 0.1948
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 0.4355,
+     "median": 0.4355
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    }
+   },
+   "manufactured": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 135.0359,
+     "median": 135.0359
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 0.9522,
+     "median": 0.9522
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.1132,
+     "median": 0.1132
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.2118,
+     "median": 0.2118
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.5939,
+     "median": 0.5939
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 1.0,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0415,
+     "median": 0.0415
+    }
+   }
+  },
+  "iter2": {
+   "all": {
+    "n": 2,
+    "high_valence_frac": {
+     "n": 2,
+     "mean": 0.0013,
+     "median": 0.0013
+    },
+    "loop_bad_term_per100": {
+     "n": 2,
+     "mean": 7.8053,
+     "median": 7.8053
+    },
+    "betti_norm_l1": {
+     "n": 2,
+     "mean": 0.9629,
+     "median": 0.9629
+    },
+    "fscore_1_ty": {
+     "n": 2,
+     "mean": 0.1805,
+     "median": 0.1805
+    },
+    "fscore_2_ty": {
+     "n": 2,
+     "mean": 0.2606,
+     "median": 0.2606
+    },
+    "normal_consistency_ty": {
+     "n": 2,
+     "mean": 0.6074,
+     "median": 0.6074
+    },
+    "non_manifold_frac": {
+     "n": 2,
+     "mean": 0.0974,
+     "median": 0.0974
+    },
+    "closed_parts_frac": {
+     "n": 2,
+     "mean": 0.7177,
+     "median": 0.7177
+    },
+    "self_intersect_face_frac": {
+     "n": 2,
+     "mean": 0.0002,
+     "median": 0.0002
+    }
+   },
+   "organic": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0002,
+     "median": 0.0002
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 0.2148,
+     "median": 0.2148
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 0.9227,
+     "median": 0.9227
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.0121,
+     "median": 0.0121
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.0262,
+     "median": 0.0262
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.5461,
+     "median": 0.5461
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.1948,
+     "median": 0.1948
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 0.4355,
+     "median": 0.4355
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    }
+   },
+   "manufactured": {
+    "n": 1,
+    "high_valence_frac": {
+     "n": 1,
+     "mean": 0.0024,
+     "median": 0.0024
+    },
+    "loop_bad_term_per100": {
+     "n": 1,
+     "mean": 15.3957,
+     "median": 15.3957
+    },
+    "betti_norm_l1": {
+     "n": 1,
+     "mean": 1.0032,
+     "median": 1.0032
+    },
+    "fscore_1_ty": {
+     "n": 1,
+     "mean": 0.3489,
+     "median": 0.3489
+    },
+    "fscore_2_ty": {
+     "n": 1,
+     "mean": 0.495,
+     "median": 0.495
+    },
+    "normal_consistency_ty": {
+     "n": 1,
+     "mean": 0.6687,
+     "median": 0.6687
+    },
+    "non_manifold_frac": {
+     "n": 1,
+     "mean": 0.0,
+     "median": 0.0
+    },
+    "closed_parts_frac": {
+     "n": 1,
+     "mean": 1.0,
+     "median": 1.0
+    },
+    "self_intersect_face_frac": {
+     "n": 1,
+     "mean": 0.0004,
+     "median": 0.0004
+    }
+   }
+  }
+ },
+ "clay_gt": null
+}

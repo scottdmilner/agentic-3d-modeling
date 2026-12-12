@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "HerbivoreFactory", "verts": 26094, "edges": 52897, "faces": 26887, "tris": 1956, "quads": 24893, "ngons": 38, "non_manifold_edges": 56, "boundary_edges": 56, "loose_parts": 44, "closed_parts": 41, "modifiers": [], "cage_faces": 26887, "cage_tris": 1956, "cage_quads": 24893, "cage_ngons": 38, "subsurf_levels": 0}]}

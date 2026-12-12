@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "ArmChairFactory", "verts": 87831, "edges": 176800, "faces": 88400, "tris": 0, "quads": 88400, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 12, "closed_parts": 12, "modifiers": [], "cage_faces": 88400, "cage_tris": 0, "cage_quads": 88400, "cage_ngons": 0, "subsurf_levels": 0}]}

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "GrassTuftFactory", "verts": 4608, "edges": 8640, "faces": 4096, "tris": 640, "quads": 3456, "ngons": 0, "non_manifold_edges": 1536, "boundary_edges": 1536, "loose_parts": 96, "closed_parts": 0, "modifiers": [], "cage_faces": 4096, "cage_tris": 640, "cage_quads": 3456, "cage_ngons": 0, "subsurf_levels": 0}]}

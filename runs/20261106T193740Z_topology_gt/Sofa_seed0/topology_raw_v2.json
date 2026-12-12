@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "SofaFactory", "verts": 70791, "edges": 143872, "faces": 73056, "tris": 0, "quads": 73056, "ngons": 0, "non_manifold_edges": 2272, "boundary_edges": 0, "loose_parts": 8, "closed_parts": 5, "modifiers": [], "cage_faces": 73056, "cage_tris": 0, "cage_quads": 73056, "cage_ngons": 0, "subsurf_levels": 0}]}

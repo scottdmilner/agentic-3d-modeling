@@ -1,0 +1,9 @@
+stage,instance,status,creator_calls,creator_cost_usd,judge_calls,judge_cost_usd,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,cost_usd,served_models,critique_iters
+attempt0,Branch_seed0,OK,1,0.034313,0,0,1896,2725,6046,10667,0,0,0.034313,gemini-3.6-flash,0
+iter0,Branch_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+attempt0,SimpleDesk_seed0,OK,1,0.039271,0,0,1876,1472,8625,11973,0,0,0.039271,gemini-3.6-flash,0
+iter0,SimpleDesk_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+attempt0,Bathtub_seed0,OK,1,0.052896,0,0,1898,2926,10800,15624,0,0,0.052896,gemini-3.6-flash,0
+iter0,Bathtub_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+attempt0,Vase_seed0,OK,1,0.058153,0,0,1893,3271,11858,17022,0,0,0.058153,gemini-3.6-flash,0
+iter0,Vase_seed0,OK,1,0.032044,0,0,5680,3441,3968,13089,0,0,0.032044,gemini-3.6-flash,0

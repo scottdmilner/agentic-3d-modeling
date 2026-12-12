@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CoffeeTableFactory", "verts": 35840, "edges": 69632, "faces": 33810, "tris": 0, "quads": 33792, "ngons": 18, "non_manifold_edges": 2048, "boundary_edges": 2048, "loose_parts": 11, "closed_parts": 8, "modifiers": [], "cage_faces": 33810, "cage_tris": 0, "cage_quads": 33792, "cage_ngons": 18, "subsurf_levels": 0}]}

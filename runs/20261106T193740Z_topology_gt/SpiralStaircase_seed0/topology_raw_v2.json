@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "SpiralStaircaseFactory", "verts": 2058, "edges": 3772, "faces": 1840, "tris": 0, "quads": 1796, "ngons": 44, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 63, "closed_parts": 63, "modifiers": [], "cage_faces": 1840, "cage_tris": 0, "cage_quads": 1796, "cage_ngons": 44, "subsurf_levels": 0}]}

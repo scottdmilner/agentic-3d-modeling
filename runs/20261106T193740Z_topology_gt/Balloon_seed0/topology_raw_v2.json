@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BalloonFactory", "verts": 295620, "edges": 591184, "faces": 295592, "tris": 0, "quads": 295592, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 24, "closed_parts": 24, "modifiers": [], "cage_faces": 295592, "cage_tris": 0, "cage_quads": 295592, "cage_ngons": 0, "subsurf_levels": 0}]}

@@ -1,0 +1,15 @@
+#!/bin/sh
+# Launch the pinned Blender 5.0.0 with the project's uv venv (.blender-venv) on PYTHONPATH.
+# Blender ignores PYTHONPATH unless started with --python-use-system-env.
+# PYTHONNOUSERSITE keeps ~/.local site-packages out. PYTHONPATH is scoped to this
+# process only; do not export it globally (the 3DCodeBench runner is Python 3.12).
+# Deps: harness/blender-requirements.txt
+HERE="$(cd "$(dirname "$0")" && pwd)"
+PROJECT="$(cd "$HERE/../.." && pwd)"
+BLENDER_BIN="${BLENDER5_BIN:-$HOME/Applications/Blender 5.0.0.app/Contents/MacOS/Blender}"
+SITE="$PROJECT/.blender-venv/lib/python3.11/site-packages"
+[ -d "$SITE" ] || { echo "blender5: missing $SITE (run: uv venv -p 3.11.13 .blender-venv && uv pip install -p .blender-venv -r harness/blender-requirements.txt)" >&2; exit 2; }
+# BLENDER5_THREADS=N caps Blender's render/CPU threads per process (default: unset = all cores).
+# Use it when running many Blender processes in parallel: set N ~= cores / parallel processes.
+# Output is pixel-identical to uncapped (verified by the user 2026-12-09); it only affects speed.
+PYTHONPATH="$SITE" PYTHONNOUSERSITE=1 exec "$BLENDER_BIN" ${BLENDER5_THREADS:+--threads "$BLENDER5_THREADS"} --python-use-system-env "$@"

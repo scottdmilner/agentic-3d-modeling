@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FlowerPlantFactory", "verts": 32084, "edges": 64568, "faces": 32856, "tris": 2312, "quads": 30540, "ngons": 4, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 186, "closed_parts": 186, "modifiers": [], "cage_faces": 32856, "cage_tris": 2312, "cage_quads": 30540, "cage_ngons": 4, "subsurf_levels": 0}]}

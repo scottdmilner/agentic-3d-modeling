@@ -1,0 +1,15 @@
+api_key: <redacted>
+model: gemini-3.6-flash
+temperature: 0.7
+thinking: medium
+max_output_tokens: <redacted>
+prompt_type: description
+instances: null
+max_workers: 50
+overwrite: false
+output_dir: null
+rpm: 1000
+tpm: 2000000
+max_sweeps: 3
+parse_retries: 3
+task: text_to_3d

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Monitor", "verts": 2656, "edges": 5318, "faces": 2668, "tris": 40, "quads": 2627, "ngons": 1, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 3, "closed_parts": 3, "modifiers": [], "cage_faces": 2668, "cage_tris": 40, "cage_quads": 2627, "cage_ngons": 1, "subsurf_levels": 0}]}

@@ -1,0 +1,22 @@
+{
+ "run": "20261209T162511Z_B1T3_smoke",
+ "sources": [],
+ "stages": {
+  "attempt0": {
+   "n": 4,
+   "computed": 4,
+   "copied": 0,
+   "copied_from": {}
+  },
+  "iter0": {
+   "n": 4,
+   "computed": 1,
+   "copied": 3,
+   "copied_from": {
+    "Bathtub_seed0": "20261209T162511Z_B1T3_smoke/attempt0",
+    "Branch_seed0": "20261209T162511Z_B1T3_smoke/attempt0",
+    "SimpleDesk_seed0": "20261209T162511Z_B1T3_smoke/attempt0"
+   }
+  }
+ }
+}

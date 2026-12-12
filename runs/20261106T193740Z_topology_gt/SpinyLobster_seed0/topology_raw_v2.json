@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "SpinyLobsterFactory", "verts": 286529, "edges": 579838, "faces": 293460, "tris": 0, "quads": 293460, "ngons": 0, "non_manifold_edges": 11062, "boundary_edges": 122, "loose_parts": 1, "closed_parts": 0, "modifiers": [], "cage_faces": 293460, "cage_tris": 0, "cage_quads": 293460, "cage_ngons": 0, "subsurf_levels": 0}]}

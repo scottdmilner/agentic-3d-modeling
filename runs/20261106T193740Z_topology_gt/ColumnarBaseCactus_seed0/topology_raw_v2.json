@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "ColumnarCactus", "verts": 12222, "edges": 24318, "faces": 12110, "tris": 0, "quads": 12096, "ngons": 14, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 7, "closed_parts": 7, "modifiers": [], "cage_faces": 12110, "cage_tris": 0, "cage_quads": 12096, "cage_ngons": 14, "subsurf_levels": 0}]}

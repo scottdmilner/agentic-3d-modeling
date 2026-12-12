@@ -1,0 +1,210 @@
+{
+ "power": 0.8,
+ "note": "post-hoc sensitivity, not pre-registered",
+ "results": [
+  {
+   "analysis": "runs/_analysis/facts_ablation_s1s2.json",
+   "plan": "facts_ablation_s1s2",
+   "A": [
+    "20261209T020459Z_L1_g36flash_212",
+    "20261209T080027Z_L1_init_g36flash_212_s2"
+   ],
+   "B": [
+    "20261209T055554Z_L1nofacts_init_g36flash_212",
+    "20261209T080027Z_L1nofacts_init_g36flash_212_s2"
+   ],
+   "metrics": {
+    "cd_trueyaw": {
+     "family": "primary",
+     "n": 208,
+     "n_nontied": 107,
+     "observed_B_win_frac": 0.505,
+     "mde_win_frac_80pct": 0.6525,
+     "alpha_used": 0.025,
+     "mean_delta": -0.00063,
+     "mean_delta_ci95": [
+      -0.00272,
+      0.00097
+     ],
+     "ci_abs_bound": 0.00272,
+     "ref_within_arm_mean_delta": {
+      "A": -0.00258,
+      "B": -0.0032
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 1.05,
+      "B": 0.85
+     }
+    },
+    "dinov3_centered": {
+     "family": "primary",
+     "n": 208,
+     "n_nontied": 107,
+     "observed_B_win_frac": 0.514,
+     "mde_win_frac_80pct": 0.6525,
+     "alpha_used": 0.025,
+     "mean_delta": 0.00523,
+     "mean_delta_ci95": [
+      0.00083,
+      0.00991
+     ],
+     "ci_abs_bound": 0.00991,
+     "ref_within_arm_mean_delta": {
+      "A": 0.01017,
+      "B": 0.0154
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 0.97,
+      "B": 0.64
+     }
+    },
+    "penetrating_part_frac": {
+     "family": "secondary",
+     "n": 207,
+     "n_nontied": 55,
+     "observed_B_win_frac": 0.655,
+     "mde_win_frac_80pct": 0.715,
+     "alpha_used": 0.025,
+     "mean_delta": -0.02635,
+     "mean_delta_ci95": [
+      -0.04522,
+      -0.00833
+     ],
+     "ci_abs_bound": 0.04522,
+     "ref_within_arm_mean_delta": {
+      "A": 0.02703,
+      "B": 0.00066
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 1.67,
+      "B": 68.52
+     }
+    },
+    "floating_parts": {
+     "family": "secondary",
+     "n": 207,
+     "n_nontied": 15,
+     "observed_B_win_frac": 0.267,
+     "mde_win_frac_80pct": 0.8975,
+     "alpha_used": 0.025,
+     "mean_delta": 0.20048,
+     "mean_delta_ci95": [
+      -0.12077,
+      0.60628
+     ],
+     "ci_abs_bound": 0.60628,
+     "ref_within_arm_mean_delta": {
+      "A": -1.38406,
+      "B": -1.18357
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 0.44,
+      "B": 0.51
+     }
+    }
+   }
+  },
+  {
+   "analysis": "runs/_analysis/renders_r1_ablation.json",
+   "plan": "renders_r1",
+   "A": [
+    "20261209T055554Z_L1nofacts_init_g36flash_212",
+    "20261209T080027Z_L1nofacts_init_g36flash_212_s2"
+   ],
+   "B": [
+    "20261209T094136Z_R1nofacts_init_g36flash_212_s1",
+    "20261209T094136Z_R1nofacts_init_g36flash_212_s2"
+   ],
+   "metrics": {
+    "cd_trueyaw": {
+     "family": "primary",
+     "n": 208,
+     "n_nontied": 114,
+     "observed_B_win_frac": 0.456,
+     "mde_win_frac_80pct": 0.6475,
+     "alpha_used": 0.025,
+     "mean_delta": 0.0001,
+     "mean_delta_ci95": [
+      -0.00087,
+      0.00109
+     ],
+     "ci_abs_bound": 0.00109,
+     "ref_within_arm_mean_delta": {
+      "A": -0.0032,
+      "B": -0.0031
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 0.34,
+      "B": 0.35
+     }
+    },
+    "dinov3_centered": {
+     "family": "primary",
+     "n": 208,
+     "n_nontied": 114,
+     "observed_B_win_frac": 0.465,
+     "mde_win_frac_80pct": 0.6475,
+     "alpha_used": 0.025,
+     "mean_delta": -0.00167,
+     "mean_delta_ci95": [
+      -0.00749,
+      0.00492
+     ],
+     "ci_abs_bound": 0.00749,
+     "ref_within_arm_mean_delta": {
+      "A": 0.0154,
+      "B": 0.01373
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 0.49,
+      "B": 0.55
+     }
+    },
+    "penetrating_part_frac": {
+     "family": "secondary",
+     "n": 208,
+     "n_nontied": 61,
+     "observed_B_win_frac": 0.377,
+     "mde_win_frac_80pct": 0.6975,
+     "alpha_used": 0.025,
+     "mean_delta": 0.00239,
+     "mean_delta_ci95": [
+      -0.0187,
+      0.02129
+     ],
+     "ci_abs_bound": 0.02129,
+     "ref_within_arm_mean_delta": {
+      "A": 0.00066,
+      "B": 0.00306
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 32.26,
+      "B": 6.96
+     }
+    },
+    "floating_parts": {
+     "family": "secondary",
+     "n": 208,
+     "n_nontied": 11,
+     "observed_B_win_frac": 0.545,
+     "mde_win_frac_80pct": 0.925,
+     "alpha_used": 0.025,
+     "mean_delta": 0.34375,
+     "mean_delta_ci95": [
+      -0.22837,
+      1.125
+     ],
+     "ci_abs_bound": 1.125,
+     "ref_within_arm_mean_delta": {
+      "A": -1.18357,
+      "B": -0.83816
+     },
+     "ci_bound_as_frac_of_ref": {
+      "A": 0.95,
+      "B": 1.34
+     }
+    }
+   }
+  }
+ ]
+}

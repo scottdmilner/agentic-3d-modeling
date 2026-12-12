@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "StraightStaircaseFactory", "verts": 16540, "edges": 38492, "faces": 22044, "tris": 0, "quads": 22044, "ngons": 0, "non_manifold_edges": 28028, "boundary_edges": 11208, "loose_parts": 46, "closed_parts": 42, "modifiers": [], "cage_faces": 22044, "cage_tris": 0, "cage_quads": 22044, "cage_ngons": 0, "subsurf_levels": 0}]}

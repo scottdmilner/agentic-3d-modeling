@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FlyingBirdFactory", "verts": 61554, "edges": 120988, "faces": 60436, "tris": 40, "quads": 60396, "ngons": 0, "non_manifold_edges": 272, "boundary_edges": 272, "loose_parts": 514, "closed_parts": 501, "modifiers": [], "cage_faces": 60436, "cage_tris": 40, "cage_quads": 60396, "cage_ngons": 0, "subsurf_levels": 0}]}

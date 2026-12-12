@@ -1,0 +1,61 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+
+# --- environments (rebuilt from harness/*-requirements.lock.txt by harness/bin/setup.sh) ---
+.blender-venv/
+.vision-venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- upstream benchmark: cloned + patched by harness/bin/setup.sh (patches/3dcodebench.patch) ---
+external/
+
+# --- run outputs (63 GB; full copies are published separately, see ARTIFACTS.md) ---
+# Kept in git: each run's summary.json, usage.csv (tokens + cost), config.yaml, scores/ (no logs), the generated script at every stage
+# (snapshots/<stage>/<inst>/<inst>.py), the analysis JSONs, and the two small ground-truth runs
+# score_run.py / score_extra.py read by default. That is enough to rebuild every report table and
+# re-run every paired test without re-running models or Blender.
+runs/*/*
+!runs/*/summary.json
+!runs/*/usage.csv
+!runs/*/config.yaml
+!runs/*/scores/
+runs/*/scores/*.log
+!runs/*/snapshots/
+runs/*/snapshots/*/*/*
+!runs/*/snapshots/*/*/*.py
+!runs/_analysis/*
+!runs/20261106T193740Z_topology_gt/*
+!runs/20261209T152427Z_flow_gt/*
+runs/_metric_cache/
+runs/_sources/
+runs/_extra_work/
+runs/_external/
+runs/_partial/
+runs/_launch_logs/
+runs/smoke/
+
+# --- report: keep sources, scripts, tables, figures; drop bulky intermediates ---
+report/deliverables/
+report/final/gallery/_wire/
+report/**/*.aux
+report/**/*.log
+report/**/*.out
+report/**/*.synctex.gz
+report/**/*.fdb_latexmk
+report/**/*.fls
+report/**/*.bbl
+report/**/*.blg
+
+# --- local-only notes / course handouts ---
+_worker_migration/
+AGENTS.md
+TODO.md
+final_demo_spec.pdf
+report/final/final_report_spec.pdf
+Template_for_ICLR_2025_Conference_Submission-2.pdf
+harness/bin/sync_worker.sh

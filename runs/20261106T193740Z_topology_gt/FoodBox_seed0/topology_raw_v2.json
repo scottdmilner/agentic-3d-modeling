@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Cube", "verts": 24, "edges": 48, "faces": 26, "tris": 8, "quads": 18, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 26, "cage_tris": 8, "cage_quads": 18, "cage_ngons": 0, "subsurf_levels": 0}]}

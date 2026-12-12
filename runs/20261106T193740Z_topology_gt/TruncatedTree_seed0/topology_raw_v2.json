@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TruncatedTree", "verts": 84782, "edges": 169740, "faces": 84960, "tris": 360, "quads": 84600, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 84960, "cage_tris": 360, "cage_quads": 84600, "cage_ngons": 0, "subsurf_levels": 0}]}

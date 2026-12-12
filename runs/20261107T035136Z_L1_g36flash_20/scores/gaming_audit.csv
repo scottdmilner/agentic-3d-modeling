@@ -1,0 +1,8 @@
+instance,group,reliable,floating0,floating1,parts0,parts1,islands0,islands1,pen0,pen1,buried0,buried1,faces0,faces1,d_cd_trueyaw,d_cd_yawmin,d_siglip2,d_dinov3,d_siglip2_centered,d_dinov3_centered,mechanism,flag_defect_up_shape_down
+Auger_seed0,manufactured,True,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,431360,573952,-0.006903,-0.000174,-0.003731,0.022757,-0.003998,0.022679,no_floating_at_iter0,False
+BushCoral_seed0,organic,True,18.0,0.0,43.0,1.0,19.0,1.0,0.093,0.0,0.0002,0.0,43526,94694,-0.031681,-0.011745,0.046956,0.209775,0.043233,0.19597,fused,False
+FlyingBird_seed0,organic,True,0.0,0.0,211.0,187.0,1.0,1.0,0.6919,0.0,0.263,0.0,10014,9576,-0.041753,-0.002807,0.032346,-0.068313,0.031852,-0.068453,no_floating_at_iter0,False
+FruitBlackberry_seed0,organic,True,110.0,0.0,117.0,206.0,111.0,1.0,0.0427,1.0,0.043,0.8086,1101,64004,-0.030583,-0.028184,0.0,0.0,0.02021,0.308461,sunk,False
+GrassesMonocot_seed0,organic,True,0.0,0.0,95.0,13.0,1.0,1.0,0.0,0.0,0.0,0.0,32544,23808,-0.005275,0.008368,0.001032,-0.150404,0.001117,-0.150283,no_floating_at_iter0,False
+Rack_seed0,manufactured,True,4.0,0.0,1432.0,888.0,5.0,1.0,0.066,0.052,0.0005,0.0002,24968,26128,0.005376,0.015531,0.008492,-0.013366,0.007855,0.022496,attached,True
+Shirt_seed0,manufactured,True,0.0,0.0,4.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,84384,62064,-0.00312,-0.00171,-0.021825,-0.002075,-0.021784,-0.002062,no_floating_at_iter0,False

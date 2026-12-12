@@ -1,0 +1,20 @@
+Model: attempt0  (212 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [25/212]  ok=12  elapsed=3.4s
+  [50/212]  ok=31  elapsed=9.7s
+  [75/212]  ok=45  elapsed=14.2s
+  [100/212]  ok=57  elapsed=18.7s
+  [125/212]  ok=71  elapsed=24.7s
+  [150/212]  ok=86  elapsed=29.7s
+  [175/212]  ok=100  elapsed=33.0s
+  [200/212]  ok=115  elapsed=37.9s
+  [212/212]  ok=122  elapsed=40.0s
+
+=== shape Chamfer — attempt0 ===
+  Instances:                212
+  Generated GLBs loaded:    122
+  CD             cond=   0.0656  pen=   0.2896
+  CD (yaw-min)   cond=   0.0568  pen=   0.2712
+  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T020459Z_L1_g36flash_212/snapshots/attempt0/_metrics/shape_chamfer.json
+
+--- stderr ---

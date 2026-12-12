@@ -1,0 +1,9 @@
+stage,instance,status,creator_calls,creator_cost_usd,judge_calls,judge_cost_usd,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,cost_usd,served_models,critique_iters
+attempt0,ArmChair_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,2
+iter0,ArmChair_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,2
+iter1,ArmChair_seed0,OK,1,0.043232,0,0,7608,5680,4327,17615,0,0,0.043232,google/gemini-3.6-flash,2
+iter2,ArmChair_seed0,OK,1,0.051908,0,0,7650,5998,6314,19962,0,0,0.051908,google/gemini-3.6-flash,2
+attempt0,Bird_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,1
+iter0,Bird_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,1
+iter1,Bird_seed0,OK,1,0.084742,0,0,8400,7678,13240,29318,0,0,0.084742,google/gemini-3.6-flash,1
+iter2,Bird_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,1

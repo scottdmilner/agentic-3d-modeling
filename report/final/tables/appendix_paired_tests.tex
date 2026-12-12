@@ -1,0 +1,249 @@
+\begin{table}[h]\centering\small
+\caption{API reference. A = B1 (L1_212 attempt0/iter0), B = B1+apiref. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{exec\_attempt0} & 58/33 (0.011)$^*$ & 26/20 (0.46) & 32/13 (0.0066)$^*$ & 55/31 (0.013)$^*$ \\
+secondary & \texttt{exec\_iter0} & 4/1 (0.61) & 2/0 (1) & 2/1 (1) & 4/0 (0.25) \\
+secondary & \texttt{creator\_calls\_to\_iter0} & 68/37 (0.0097)$^*$ & 29/22 (1) & 39/15 (0.0045)$^*$ & 63/34 (0.013)$^*$ \\
+secondary & \texttt{cost\_usd\_to\_iter0} & 114/98 (0.61) & 54/54 (1) & 60/44 (0.28) & 105/86 (0.25) \\
+exploratory & \texttt{cd\_trueyaw} & 113/94 (0.84) & 54/52 (1) & 59/42 (0.44) & 104/83 (0.57) \\
+exploratory & \texttt{dinov3\_centered} & 111/96 (0.99) & 62/44 (0.39) & 49/52 (1) & 104/83 (0.57) \\
+exploratory & \texttt{floating\_parts} & 19/16 (0.99) & 12/13 (1) & 7/3 (1) & 17/10 (0.57) \\
+exploratory & \texttt{penetrating\_part\_frac} & 73/63 (0.99) & 34/29 (1) & 39/34 (1) & 66/56 (0.57) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{T3 modeling helpers. A = B1, B = B1+T3. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{loop\_bad\_term\_per100} & 110/88 (0.41) & 50/51 (1) & 60/37 (0.1) & 97/80 (0.69) \\
+primary & \texttt{high\_valence\_frac} & 96/86 (0.5) & 52/46 (1) & 44/40 (0.85) & 85/78 (1) \\
+primary & \texttt{floating\_parts} & 26/17 (0.44) & 17/12 (1) & 9/5 (0.85) & 21/16 (1) \\
+primary & \texttt{n\_islands} & 35/20 (0.23) & 20/14 (1) & 15/6 (0.24) & 30/19 (0.61) \\
+secondary & \texttt{cd\_trueyaw} & 124/82 (0.021)$^*$ & 63/42 (0.3) & 61/40 (0.23) & 113/72 (0.019)$^*$ \\
+secondary & \texttt{dinov3\_centered} & 102/104 (1) & 56/49 (1) & 46/55 (1) & 95/90 (1) \\
+secondary & \texttt{fscore\_2\_ty} & 117/89 (0.24) & 62/43 (0.39) & 55/46 (1) & 108/77 (0.11) \\
+secondary & \texttt{exec\_attempt0} & 62/31 (0.01)$^*$ & 26/18 (1) & 36/13 (0.0084)$^*$ & 58/30 (0.019)$^*$ \\
+secondary & \texttt{exec\_iter0} & 4/2 (1) & 2/1 (1) & 2/1 (1) & 4/2 (1) \\
+secondary & \texttt{dinov3\_clay} & 102/101 (1) & 50/52 (1) & 52/49 (1) & 90/93 (1) \\
+exploratory & \texttt{penetrating\_part\_frac} & 65/89 (0.57) & 31/48 (0.71) & 34/41 (1) & 59/79 (0.95) \\
+exploratory & \texttt{betti0} & 87/88 (1) & 46/47 (1) & 41/41 (1) & 74/83 (1) \\
+exploratory & \texttt{n\_parts} & 90/85 (1) & 49/45 (1) & 41/40 (1) & 76/81 (1) \\
+exploratory & \texttt{closed\_parts\_frac} & 71/64 (1) & 42/35 (1) & 29/29 (1) & 61/60 (1) \\
+exploratory & \texttt{non\_manifold\_frac} & 74/66 (1) & 44/38 (1) & 30/28 (1) & 65/61 (1) \\
+exploratory & \texttt{cage\_quad\_ratio} & 100/94 (1) & 48/52 (1) & 52/42 (1) & 90/85 (1) \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 116/82 (0.19) & 50/51 (1) & 66/31 (0.0054)$^*$ & 104/73 (0.24) \\
+exploratory & \texttt{irregular\_vertex\_frac} & 94/109 (1) & 39/63 (0.25) & 55/46 (1) & 86/96 (1) \\
+exploratory & \texttt{betti\_norm\_l1} & 79/96 (1) & 43/48 (1) & 36/48 (1) & 70/90 (1) \\
+exploratory & \texttt{creator\_calls\_to\_iter0} & 70/35 (0.009)$^*$ & 30/19 (1) & 40/16 (0.018)$^*$ & 65/34 (0.026)$^*$ \\
+exploratory & \texttt{cost\_usd\_to\_iter0} & 114/98 (1) & 56/52 (1) & 58/46 (1) & 103/88 (1) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Part facts for the judge. A = L1 (facts), B = L1-facts; 2 samples each. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{cd\_trueyaw} & 54/53 (1) & 28/34 (1) & 26/19 (0.47) & 49/47 (1) \\
+primary & \texttt{dinov3\_centered} & 55/52 (1) & 28/34 (1) & 27/18 (0.47) & 47/49 (1) \\
+secondary & \texttt{penetrating\_part\_frac} & 36/19 (0.06) & 15/13 (0.85) & 21/6 (0.012)$^*$ & 32/18 (0.13) \\
+secondary & \texttt{floating\_parts} & 4/11 (0.12) & 3/7 (0.69) & 1/4 (0.38) & 3/9 (0.15) \\
+exploratory & \texttt{cd\_rot24} & 63/44 (0.49) & 35/27 (1) & 28/17 (0.81) & 56/40 (0.75) \\
+exploratory & \texttt{cd\_yawmin} & 65/42 (0.26) & 37/25 (1) & 28/17 (0.81) & 58/38 (0.36) \\
+exploratory & \texttt{siglip2} & 57/50 (1) & 34/28 (1) & 23/22 (1) & 49/47 (1) \\
+exploratory & \texttt{dinov3} & 56/51 (1) & 27/35 (1) & 29/16 (0.51) & 48/48 (1) \\
+exploratory & \texttt{siglip2\_centered} & 52/55 (1) & 31/31 (1) & 21/24 (1) & 45/51 (1) \\
+exploratory & \texttt{n\_islands} & 9/14 (1) & 4/9 (1) & 5/5 (1) & 8/11 (1) \\
+exploratory & \texttt{buried\_area\_frac} & 36/24 (0.78) & 14/18 (1) & 22/6 (0.03)$^*$ & 32/22 (1) \\
+exploratory & \texttt{n\_parts} & 42/26 (0.48) & 29/14 (0.25) & 13/12 (1) & 39/22 (0.32) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Clay + part-id renders. A = L1-facts, B = R1-facts; 2 samples each. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{cd\_trueyaw} & 52/62 (0.8) & 30/31 (1) & 22/31 (0.54) & 48/58 (0.76) \\
+primary & \texttt{dinov3\_centered} & 53/61 (0.8) & 30/31 (1) & 23/30 (0.54) & 51/55 (0.77) \\
+secondary & \texttt{penetrating\_part\_frac} & 23/38 (0.14) & 11/21 (0.22) & 12/17 (0.92) & 22/34 (0.28) \\
+secondary & \texttt{floating\_parts} & 6/5 (1) & 3/4 (1) & 3/1 (0.92) & 6/3 (0.51) \\
+exploratory & \texttt{cd\_rot24} & 48/66 (0.78) & 26/35 (1) & 22/31 (1) & 45/61 (0.84) \\
+exploratory & \texttt{cd\_yawmin} & 44/70 (0.15) & 24/37 (0.99) & 20/33 (0.69) & 41/65 (0.2) \\
+exploratory & \texttt{siglip2} & 56/58 (1) & 29/32 (1) & 27/26 (1) & 53/53 (1) \\
+exploratory & \texttt{dinov3} & 56/58 (1) & 30/31 (1) & 26/27 (1) & 54/52 (1) \\
+exploratory & \texttt{siglip2\_centered} & 54/60 (1) & 28/33 (1) & 26/27 (1) & 50/56 (1) \\
+exploratory & \texttt{n\_islands} & 8/10 (1) & 4/8 (1) & 4/2 (1) & 8/8 (1) \\
+exploratory & \texttt{buried\_area\_frac} & 28/42 (0.78) & 17/19 (1) & 11/23 (0.46) & 26/39 (0.84) \\
+exploratory & \texttt{n\_parts} & 30/43 (0.8) & 19/26 (1) & 11/17 (1) & 28/42 (0.84) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Part facts, metrics_v2 (post hoc plan). A = L1, B = L1-facts. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+quad modeling & \texttt{high\_valence\_frac} & 46/45 (1) & 31/25 (1) & 15/20 (1) & 41/40 (1) \\
+quad modeling & \texttt{loop\_bad\_term\_per100} & 51/48 (1) & 32/26 (1) & 19/22 (1) & 48/42 (1) \\
+mesh quality & \texttt{non\_manifold\_frac} & 30/29 (1) & 20/20 (1) & 10/9 (1) & 28/27 (1) \\
+mesh quality & \texttt{closed\_parts\_frac} & 24/25 (1) & 16/18 (1) & 8/7 (1) & 23/23 (1) \\
+mesh quality & \texttt{self\_intersect\_face\_frac} & 21/18 (1) & 13/14 (1) & 8/4 (1) & 20/17 (1) \\
+shape & \texttt{fscore\_1\_ty} & 50/57 (1) & 26/36 (0.76) & 24/21 (1) & 45/51 (1) \\
+shape & \texttt{fscore\_2\_ty} & 56/51 (1) & 29/33 (1) & 27/18 (0.7) & 51/45 (1) \\
+shape & \texttt{normal\_consistency\_ty} & 55/52 (1) & 30/32 (1) & 25/20 (1) & 49/47 (1) \\
+topology vs gt & \texttt{betti\_norm\_l1} & 32/44 (0.21) & 18/32 (0.065) & 14/12 (0.85) & 27/43 (0.072) \\
+exploratory & \texttt{irregular\_vertex\_frac} & 49/54 (1) & 23/37 (0.74) & 26/17 (1) & 45/47 (1) \\
+exploratory & \texttt{loop\_pole\_term\_per100} & 36/34 (1) & 17/21 (1) & 19/13 (1) & 34/31 (1) \\
+exploratory & \texttt{closed\_loop\_edge\_frac} & 50/48 (1) & 28/28 (1) & 22/20 (1) & 45/45 (1) \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 51/48 (1) & 32/26 (1) & 19/22 (1) & 47/43 (1) \\
+exploratory & \texttt{loop\_turn\_deg} & 62/38 (0.19) & 37/19 (0.2) & 25/19 (1) & 58/33 (0.1) \\
+exploratory & \texttt{fscore\_2\_r24} & 57/50 (1) & 32/30 (1) & 25/20 (1) & 51/45 (1) \\
+exploratory & \texttt{normal\_consistency\_r24} & 44/63 (0.65) & 25/37 (1) & 19/26 (1) & 39/57 (0.66) \\
+exploratory & \texttt{boundary\_frac} & 30/26 (1) & 20/18 (1) & 10/8 (1) & 28/24 (1) \\
+exploratory & \texttt{cage\_ngon\_ratio} & 28/31 (1) & 11/18 (1) & 17/13 (1) & 26/30 (1) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Renders, metrics_v2 (post hoc plan). A = L1-facts, B = R1-facts. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+quad modeling & \texttt{high\_valence\_frac} & 45/52 (1) & 29/30 (1) & 16/22 (0.84) & 43/47 (1) \\
+quad modeling & \texttt{loop\_bad\_term\_per100} & 53/54 (1) & 29/30 (1) & 24/24 (1) & 48/52 (1) \\
+mesh quality & \texttt{non\_manifold\_frac} & 30/31 (1) & 20/21 (1) & 10/10 (1) & 28/29 (1) \\
+mesh quality & \texttt{closed\_parts\_frac} & 29/21 (0.97) & 22/14 (0.73) & 7/7 (1) & 27/19 (0.91) \\
+mesh quality & \texttt{self\_intersect\_face\_frac} & 24/23 (1) & 16/15 (1) & 8/8 (1) & 23/22 (1) \\
+shape & \texttt{fscore\_1\_ty} & 55/59 (1) & 32/29 (1) & 23/30 (0.82) & 51/55 (1) \\
+shape & \texttt{fscore\_2\_ty} & 50/64 (0.67) & 30/31 (1) & 20/33 (0.3) & 45/61 (0.43) \\
+shape & \texttt{normal\_consistency\_ty} & 57/57 (1) & 28/33 (1) & 29/24 (0.82) & 54/52 (1) \\
+topology vs gt & \texttt{betti\_norm\_l1} & 45/35 (0.31) & 28/21 (0.39) & 17/14 (0.72) & 45/32 (0.17) \\
+exploratory & \texttt{irregular\_vertex\_frac} & 52/58 (1) & 30/30 (1) & 22/28 (1) & 49/53 (1) \\
+exploratory & \texttt{loop\_pole\_term\_per100} & 45/36 (1) & 24/18 (1) & 21/18 (1) & 44/32 (1) \\
+exploratory & \texttt{closed\_loop\_edge\_frac} & 60/45 (1) & 30/26 (1) & 30/19 (1) & 55/43 (1) \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 58/49 (1) & 30/29 (1) & 28/20 (1) & 53/47 (1) \\
+exploratory & \texttt{loop\_turn\_deg} & 47/61 (1) & 26/31 (1) & 21/30 (1) & 44/56 (1) \\
+exploratory & \texttt{fscore\_2\_r24} & 50/64 (1) & 28/33 (1) & 22/31 (1) & 47/59 (1) \\
+exploratory & \texttt{normal\_consistency\_r24} & 64/50 (1) & 32/29 (1) & 32/21 (1) & 60/46 (1) \\
+exploratory & \texttt{boundary\_frac} & 30/27 (1) & 20/18 (1) & 10/9 (1) & 28/26 (1) \\
+exploratory & \texttt{cage\_ngon\_ratio} & 34/33 (1) & 16/16 (1) & 18/17 (1) & 32/33 (1) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Ask for clean topology (60 objects). A = B1 via OpenRouter, B = B1+instruct. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{loop\_bad\_term\_per100} & 40/10 (5e-05)$^*$ & 21/3 (6e-04)$^*$ & 19/7 (0.058) & 40/10 (5e-05)$^*$ \\
+primary & \texttt{high\_valence\_frac} & 29/12 (0.012)$^*$ & 18/2 (6e-04)$^*$ & 11/10 (1) & 29/12 (0.012)$^*$ \\
+secondary & \texttt{cd\_trueyaw} & 29/24 (1) & 13/12 (1) & 16/12 (1) & 29/24 (1) \\
+secondary & \texttt{fscore\_2\_ty} & 34/19 (0.37) & 14/11 (1) & 20/8 (0.25) & 34/19 (0.37) \\
+secondary & \texttt{dinov3\_clay} & 30/23 (1) & 14/11 (1) & 16/12 (1) & 30/23 (1) \\
+secondary & \texttt{n\_islands} & 8/5 (1) & 4/3 (1) & 4/2 (1) & 8/5 (1) \\
+secondary & \texttt{floating\_parts} & 6/4 (1) & 2/3 (1) & 4/1 (1) & 6/4 (1) \\
+secondary & \texttt{exec\_attempt0} & 9/15 (1) & 3/4 (1) & 6/11 (1) & 9/15 (1) \\
+secondary & \texttt{exec\_iter0} & 3/4 (1) & 2/3 (1) & 1/1 (1) & 3/4 (1) \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 40/10 (2e-04)$^*$ & 21/3 (0.0028)$^*$ & 19/7 (0.2) & 40/10 (2e-04)$^*$ \\
+exploratory & \texttt{irregular\_vertex\_frac} & 24/28 (1) & 7/17 (0.38) & 17/11 (1) & 24/28 (1) \\
+exploratory & \texttt{cage\_quad\_ratio} & 42/5 (2e-07)$^*$ & 19/4 (0.023)$^*$ & 23/1 (3e-05)$^*$ & 42/5 (2e-07)$^*$ \\
+exploratory & \texttt{closed\_parts\_frac} & 18/20 (1) & 10/7 (1) & 8/13 (1) & 18/20 (1) \\
+exploratory & \texttt{penetrating\_part\_frac} & 19/16 (1) & 5/8 (1) & 14/8 (1) & 19/16 (1) \\
+exploratory & \texttt{betti0} & 32/10 (0.0066)$^*$ & 15/5 (0.33) & 17/5 (0.14) & 32/10 (0.0066)$^*$ \\
+exploratory & \texttt{n\_parts} & 34/8 (6e-04)$^*$ & 15/5 (0.33) & 19/3 (0.0077)$^*$ & 34/8 (6e-04)$^*$ \\
+exploratory & \texttt{dinov3\_centered} & 23/30 (1) & 10/15 (1) & 13/15 (1) & 23/30 (1) \\
+exploratory & \texttt{creator\_calls\_to\_iter0} & 10/21 (0.35) & 4/8 (1) & 6/13 (0.84) & 10/21 (0.35) \\
+exploratory & \texttt{cost\_usd\_to\_iter0} & 21/39 (0.16) & 11/19 (1) & 10/20 (0.59) & 21/39 (0.16) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Own-output topology repair (60 objects). A = own iter0, B = after <=2 repair rounds. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{loop\_bad\_term\_per100} & 49/0 (7e-15)$^*$ & 23/0 (5e-07)$^*$ & 26/0 (6e-08)$^*$ & 49/0 (7e-15)$^*$ \\
+primary & \texttt{high\_valence\_frac} & 33/8 (1e-04)$^*$ & 22/0 (5e-07)$^*$ & 11/8 (0.65) & 33/8 (1e-04)$^*$ \\
+secondary & \texttt{cd\_trueyaw} & 23/26 (1) & 10/13 (1) & 13/13 (1) & 23/26 (1) \\
+secondary & \texttt{fscore\_2\_ty} & 24/25 (1) & 10/13 (1) & 14/12 (1) & 24/25 (1) \\
+secondary & \texttt{dinov3\_clay} & 23/26 (1) & 12/11 (1) & 11/15 (1) & 23/26 (1) \\
+secondary & \texttt{n\_islands} & 5/5 (1) & 0/3 (1) & 5/2 (1) & 5/5 (1) \\
+secondary & \texttt{floating\_parts} & 3/5 (1) & 0/2 (1) & 3/3 (1) & 3/5 (1) \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 48/1 (1e-12)$^*$ & 22/1 (5e-05)$^*$ & 26/0 (2e-07)$^*$ & 48/1 (1e-12)$^*$ \\
+exploratory & \texttt{irregular\_vertex\_frac} & 32/17 (0.22) & 11/12 (1) & 21/5 (0.015)$^*$ & 32/17 (0.22) \\
+exploratory & \texttt{cage\_quad\_ratio} & 45/1 (9e-12)$^*$ & 22/1 (5e-05)$^*$ & 23/0 (2e-06)$^*$ & 45/1 (9e-12)$^*$ \\
+exploratory & \texttt{closed\_parts\_frac} & 14/5 (0.25) & 7/3 (1) & 7/2 (0.39) & 14/5 (0.25) \\
+exploratory & \texttt{penetrating\_part\_frac} & 15/11 (0.56) & 7/5 (1) & 8/6 (0.79) & 15/11 (0.56) \\
+exploratory & \texttt{betti0} & 18/9 (0.37) & 5/4 (1) & 13/5 (0.39) & 18/9 (0.37) \\
+exploratory & \texttt{n\_parts} & 17/5 (0.1) & 6/3 (1) & 11/2 (0.11) & 17/5 (0.1) \\
+exploratory & \texttt{dinov3\_centered} & 20/31 (0.37) & 11/13 (1) & 9/18 (0.39) & 20/31 (0.37) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{3DCodeBench self-critique vs our judge. A = L1-facts (OpenRouter), B = upstream self-critique. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{cd\_trueyaw} & 77/88 (0.87) & 40/48 (0.46) & 37/40 (0.82) & 69/80 (0.83) \\
+primary & \texttt{dinov3\_centered} & 84/81 (0.88) & 37/51 (0.33) & 47/30 (0.14) & 75/74 (1) \\
+secondary & \texttt{floating\_parts} & 11/10 (1) & 7/6 (1) & 4/4 (1) & 9/8 (1) \\
+secondary & \texttt{n\_islands} & 15/13 (1) & 10/9 (1) & 5/4 (1) & 13/11 (1) \\
+secondary & \texttt{fscore\_2\_ty} & 81/84 (1) & 45/43 (1) & 36/41 (1) & 70/79 (1) \\
+exploratory & \texttt{cd\_rot24} & 80/85 (1) & 42/46 (1) & 38/39 (1) & 71/78 (1) \\
+exploratory & \texttt{siglip2\_centered} & 88/77 (1) & 44/44 (1) & 44/33 (1) & 80/69 (1) \\
+exploratory & \texttt{dinov3} & 87/78 (1) & 39/49 (1) & 48/29 (0.2) & 78/71 (1) \\
+exploratory & \texttt{loop\_bad\_term\_per100} & 71/83 (1) & 37/45 (1) & 34/38 (1) & 66/72 (1) \\
+exploratory & \texttt{high\_valence\_frac} & 68/65 (1) & 39/38 (1) & 29/27 (1) & 63/56 (1) \\
+no direction & \texttt{penetrating\_part\_frac} & 46/38 (0.45) & 24/15 (0.23) & 22/23 (1) & 41/37 (0.73) \\
+no direction & \texttt{n\_parts} & 79/36 (2e-04) & 41/27 (0.23) & 38/9 (5e-05) & 73/30 (5e-05) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Topology facts in the judge loop (60 objects). A = L1-facts (OpenRouter), B = + topology facts. Cells: B better/worse (Holm $p$).}
+\begin{tabular}{llllll}
+\toprule
+family & metric & all & organic & manufactured & reliable \\
+\midrule
+primary & \texttt{loop\_bad\_term\_per100} & 48/3 (4e-11)$^*$ & 24/1 (3e-06)$^*$ & 24/2 (2e-05)$^*$ & 48/3 (4e-11)$^*$ \\
+primary & \texttt{high\_valence\_frac} & 33/11 (0.0013)$^*$ & 21/3 (3e-04)$^*$ & 12/8 (0.5) & 33/11 (0.0013)$^*$ \\
+secondary & \texttt{cd\_trueyaw} & 27/25 (1) & 14/12 (1) & 13/13 (1) & 27/25 (1) \\
+secondary & \texttt{dinov3\_centered} & 26/26 (1) & 17/9 (0.51) & 9/17 (0.84) & 26/26 (1) \\
+secondary & \texttt{fscore\_2\_ty} & 29/23 (1) & 14/12 (1) & 15/11 (1) & 29/23 (1) \\
+secondary & \texttt{floating\_parts} & 3/0 (1) & ties & 3/0 (1) & 3/0 (1) \\
+secondary & \texttt{n\_islands} & 3/1 (1) & ties & 3/1 (1) & 3/1 (1) \\
+exploratory & \texttt{cage\_quad\_ratio} & 45/2 (8e-11)$^*$ & 24/1 (6e-06)$^*$ & 21/1 (5e-05)$^*$ & 45/2 (8e-11)$^*$ \\
+exploratory & \texttt{clean\_loop\_edge\_frac} & 47/4 (1e-09)$^*$ & 25/0 (3e-07)$^*$ & 22/4 (0.0021)$^*$ & 47/4 (1e-09)$^*$ \\
+exploratory & \texttt{fscore\_1\_ty} & 23/29 (1) & 11/15 (1) & 12/14 (1) & 23/29 (1) \\
+exploratory & \texttt{normal\_consistency\_ty} & 25/27 (1) & 10/16 (0.98) & 15/11 (1) & 25/27 (1) \\
+exploratory & \texttt{cd\_rot24} & 26/26 (1) & 14/12 (1) & 12/14 (1) & 26/26 (1) \\
+no direction & \texttt{penetrating\_part\_frac} & 6/20 (0.016) & 4/7 (0.55) & 2/13 (0.015) & 6/20 (0.016) \\
+no direction & \texttt{n\_parts} & 22/7 (0.016) & 11/3 (0.11) & 11/4 (0.12) & 22/7 (0.016) \\
+\bottomrule
+\end{tabular}
+\end{table}
+

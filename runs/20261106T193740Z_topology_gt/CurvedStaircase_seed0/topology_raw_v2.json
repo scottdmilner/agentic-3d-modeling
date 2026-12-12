@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CurvedStaircaseFactory", "verts": 61114, "edges": 120840, "faces": 60216, "tris": 0, "quads": 59808, "ngons": 408, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 245, "closed_parts": 245, "modifiers": [], "cage_faces": 60216, "cage_tris": 0, "cage_quads": 59808, "cage_ngons": 408, "subsurf_levels": 0}]}

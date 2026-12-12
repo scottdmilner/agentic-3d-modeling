@@ -1,0 +1,181 @@
+import bpy
+import math
+
+# Reset scene: remove default objects
+bpy.ops.wm.read_factory_settings(use_empty=True)
+
+# Main Dimensions
+W = 2.4          # Total width (X)
+H = 0.70         # Total height (Z)
+D = 0.36         # Total depth (Y)
+T = 0.018        # Cabinet panel thickness (18mm)
+T_BACK = 0.008   # Back panel thickness (8mm)
+
+NUM_BAYS = 4
+W_INNER = W - 2 * T
+W_BAY = (W_INNER - (NUM_BAYS - 1) * T) / NUM_BAYS
+
+def apply_bevel(obj, width=0.0015, segments=3):
+    mod = obj.modifiers.new(name="Bevel", type='BEVEL')
+    mod.width = width
+    mod.segments = segments
+    mod.limit_method = 'ANGLE'
+    mod.angle_limit = math.radians(30)
+
+def add_box(name, loc, size, rot=(0,0,0)):
+    bpy.ops.mesh.primitive_cube_add(size=1.0, location=loc, rotation=rot)
+    obj = bpy.context.active_object
+    obj.name = name
+    obj.scale = size
+    bpy.ops.object.transform_apply(scale=True)
+    apply_bevel(obj)
+    return obj
+
+def add_cylinder(name, loc, radius, depth, rot=(0,0,0)):
+    bpy.ops.mesh.primitive_cylinder_add(radius=radius, depth=depth, location=loc, rotation=rot)
+    obj = bpy.context.active_object
+    obj.name = name
+    return obj
+
+# Root Object
+root = bpy.data.objects.new("KitchenCabinet_Root", None)
+bpy.context.scene.collection.objects.link(root)
+
+# ---------------------------------------------------------
+# CARCASS STRUCTURE (-Y is Front, +Y is Back)
+# ---------------------------------------------------------
+# Solid continuous back panel for wall mounting at +Y
+back_panel = add_box("Carcass_Back", (0, D/2 - T_BACK/2, 0), (W, T_BACK, H))
+
+top_panel = add_box("Carcass_Top", (0, -T_BACK/2, H/2 - T/2), (W, D - T_BACK, T))
+bot_panel = add_box("Carcass_Bottom", (0, -T_BACK/2, -H/2 + T/2), (W, D - T_BACK, T))
+left_panel = add_box("Carcass_Left", (-W/2 + T/2, -T_BACK/2, 0), (T, D - T_BACK, H - 2*T))
+right_panel = add_box("Carcass_Right", (W/2 - T/2, -T_BACK/2, 0), (T, D - T_BACK, H - 2*T))
+
+bay_x_centers = []
+for i in range(NUM_BAYS):
+    cx = -W/2 + T + W_BAY/2 + i * (W_BAY + T)
+    bay_x_centers.append(cx)
+    if i < NUM_BAYS - 1:
+        div_x = -W/2 + T + (i + 1) * W_BAY + i * T + T/2
+        add_box(f"Carcass_Divider_{i+1}", (div_x, -T_BACK/2, 0), (T, D - T_BACK - 0.005, H - 2*T))
+
+# Internal alignment variables
+shelf_d = D - T_BACK - 0.02
+shelf_y = (D/2 - T_BACK) - shelf_d/2
+door_y = -D/2 - T/2
+h_inner = H - 2*T
+
+# ---------------------------------------------------------
+# BAY 0: DOUBLE CLOSED DOORS (FAR LEFT)
+# ---------------------------------------------------------
+cx0 = bay_x_centers[0]
+door_w0 = (W_BAY - 0.004) / 2
+door_h0 = H - 2*T - 0.004
+
+add_box("Door_B0_Left", (cx0 - door_w0/2 - 0.001, door_y, 0), (door_w0, T, door_h0))
+add_box("Door_B0_Right", (cx0 + door_w0/2 + 0.001, door_y, 0), (door_w0, T, door_h0))
+
+# Sleek Minimalist Vertical Bar Handles (Facing Front)
+h_radius = 0.005
+h_len = 0.22
+h_y = door_y - T/2 - 0.012
+add_cylinder("Handle_B0_L", (cx0 - 0.02, h_y, -0.05), h_radius, h_len)
+add_cylinder("Handle_B0_R", (cx0 + 0.02, h_y, -0.05), h_radius, h_len)
+
+# Handle Standoff Mounts
+for hx in [cx0 - 0.02, cx0 + 0.02]:
+    for hz in [-0.05 - h_len/2 + 0.02, -0.05 + h_len/2 - 0.02]:
+        add_cylinder("HandleMount", (hx, door_y - T/2 - 0.006, hz), 0.004, 0.012, rot=(math.pi/2, 0, 0))
+
+# ---------------------------------------------------------
+# BAY 1: OPEN SHELVING & DISPLAY (CENTER LEFT)
+# ---------------------------------------------------------
+cx1 = bay_x_centers[1]
+for s in range(2):
+    sz = -h_inner/2 + (s + 1) * (h_inner / 3)
+    add_box(f"Shelf_B1_{s+1}", (cx1, shelf_y, sz), (W_BAY - 0.002, shelf_d, T))
+    # Metal shelf pin accents
+    for px in [-W_BAY/2 + 0.04, W_BAY/2 - 0.04]:
+        for py in [-shelf_d/2 + 0.04, shelf_d/2 - 0.04]:
+            add_cylinder("ShelfPin", (cx1 + px, shelf_y + py, sz - T/2 - 0.003), 0.003, 0.008)
+
+# Lower Shelf Display Props: Storage Canisters
+sz0 = -h_inner/2 + (0 + 1) * (h_inner / 3)
+for c_idx, c_x_off in enumerate([-0.13, 0.0, 0.13]):
+    c_h = 0.11 + (c_idx % 2) * 0.03
+    c_r = 0.042
+    add_cylinder(f"Canister_{c_idx}", (cx1 + c_x_off, shelf_y, sz0 + T/2 + c_h/2), c_r, c_h)
+    add_cylinder(f"CanisterLid_{c_idx}", (cx1 + c_x_off, shelf_y, sz0 + T/2 + c_h + 0.006), c_r + 0.002, 0.012)
+    add_cylinder(f"CanisterKnob_{c_idx}", (cx1 + c_x_off, shelf_y, sz0 + T/2 + c_h + 0.016), 0.008, 0.01)
+
+# Middle Shelf Display Props: Stacked Ceramics
+sz1 = -h_inner/2 + (1 + 1) * (h_inner / 3)
+for p in range(5):
+    add_cylinder(f"Plate_{p}", (cx1 - 0.1, shelf_y, sz1 + T/2 + p * 0.009 + 0.0045), 0.075, 0.009)
+
+add_cylinder("Mug_1", (cx1 + 0.08, shelf_y - 0.03, sz1 + T/2 + 0.045), 0.035, 0.09)
+add_cylinder("Mug_2", (cx1 + 0.08, shelf_y + 0.04, sz1 + T/2 + 0.045), 0.035, 0.09)
+
+# ---------------------------------------------------------
+# BAY 2: FLUTED / SLATTED ACCENT DOOR (CENTER RIGHT)
+# ---------------------------------------------------------
+cx2 = bay_x_centers[2]
+door_b2_w = W_BAY - 0.003
+add_box("Door_B2_Base", (cx2, door_y, 0), (door_b2_w, T, door_h0))
+
+# Vertical Decorative Slats on Front Face
+num_slats = 24
+slat_w = 0.007
+slat_d = 0.006
+slat_spacing = (door_b2_w - slat_w) / (num_slats - 1)
+slat_start_x = cx2 - door_b2_w/2 + slat_w/2
+
+for i in range(num_slats):
+    sx = slat_start_x + i * slat_spacing
+    add_box(f"Slat_{i}", (sx, door_y - T/2 - slat_d/2, 0), (slat_w, slat_d, door_h0 - 0.004))
+
+# Recessed Edge Pull Handle
+add_box("PullHandle_B2", (cx2, door_y - T/2 - 0.004, -door_h0/2 + 0.012), (0.16, 0.01, 0.005))
+
+# ---------------------------------------------------------
+# BAY 3: CUBBY GRID & WINE/TRAY RACK (FAR RIGHT)
+# ---------------------------------------------------------
+cx3 = bay_x_centers[3]
+
+# Mid horizontal divider
+add_box("Divider_B3_Horiz", (cx3, shelf_y, 0), (W_BAY - 0.002, shelf_d, T))
+
+# Upper section shelf
+add_box("Shelf_B3_Top", (cx3, shelf_y, h_inner/4), (W_BAY - 0.002, shelf_d, T))
+
+# Lower section vertical cubby dividers
+num_cubbies = 4
+v_div_w = T
+cubby_w = (W_BAY - (num_cubbies + 1) * v_div_w) / num_cubbies
+sub_h = (h_inner / 2) - T
+
+for i in range(1, num_cubbies):
+    vx = cx3 - W_BAY/2 + v_div_w + i * (cubby_w + v_div_w) - v_div_w/2
+    add_box(f"Cubby_VDiv_{i}", (vx, shelf_y, -h_inner/4), (v_div_w, shelf_d, sub_h))
+
+# Wine Bottle Props in Cubbies
+for b_i, cubby_idx in enumerate([0, 2]):
+    bx = cx3 - W_BAY/2 + v_div_w + cubby_idx * (cubby_w + v_div_w) + cubby_w/2
+    by = shelf_y
+    bz = -h_inner/4 + 0.025
+    add_cylinder(f"BottleBody_{b_i}", (bx, by + 0.04, bz), 0.033, 0.19, rot=(math.pi/2, 0, 0))
+    add_cylinder(f"BottleNeck_{b_i}", (bx, by - 0.09, bz), 0.013, 0.07, rot=(math.pi/2, 0, 0))
+
+# ---------------------------------------------------------
+# UNDER-CABINET LIGHTING STRIP
+# ---------------------------------------------------------
+add_box("LED_Channel", (0, -D/2 + 0.04, -H/2 - 0.006), (W - 0.04, 0.02, 0.01))
+add_box("LED_Diffuser", (0, -D/2 + 0.04, -H/2 - 0.012), (W - 0.06, 0.016, 0.003))
+
+# ---------------------------------------------------------
+# PARENT ALL TO ROOT
+# ---------------------------------------------------------
+for obj in bpy.data.objects:
+    if obj != root and obj.parent is None:
+        obj.parent = root

@@ -1,0 +1,402 @@
+{
+  "source": "/Users/scotthomework/CS329Z/project/runs/20261211T194453Z_SC_upstream_init_g36flash_212_or/snapshots/iter1",
+  "all": {
+    "n": 147,
+    "n_ok": 147,
+    "cage_quad_ratio": {
+      "mean": 0.8859,
+      "median": 0.9574
+    },
+    "cage_tri_ratio": {
+      "mean": 0.1019,
+      "median": 0.0178
+    },
+    "cage_ngon_ratio": {
+      "mean": 0.0121,
+      "median": 0.0
+    },
+    "cage_faces": {
+      "mean": 16740.5374,
+      "median": 4800
+    },
+    "subsurf_objects_frac": {
+      "mean": 0.3517,
+      "median": 0.0
+    },
+    "quad_ratio": {
+      "mean": 0.9362,
+      "median": 0.9957
+    },
+    "tri_ratio": {
+      "mean": 0.0575,
+      "median": 0.0
+    },
+    "ngon_ratio": {
+      "mean": 0.0063,
+      "median": 0.0
+    },
+    "closed_parts_frac": {
+      "mean": 0.6737,
+      "median": 1.0
+    },
+    "non_manifold_frac": {
+      "mean": 0.0733,
+      "median": 0.0
+    },
+    "boundary_frac": {
+      "mean": 0.0718,
+      "median": 0.0
+    },
+    "loose_parts": {
+      "mean": 1140.6871,
+      "median": 28
+    },
+    "n_mesh_objects": {
+      "mean": 7.5714,
+      "median": 1
+    },
+    "faces": {
+      "mean": 51572.4626,
+      "median": 15896
+    },
+    "primitive_add_calls": {
+      "mean": 0.5782,
+      "median": 0
+    },
+    "bmesh_ops_calls": {
+      "mean": 1.8435,
+      "median": 1
+    },
+    "uses_modifiers": {
+      "mean": 0.6735,
+      "median": 1
+    },
+    "geometry_nodes": {
+      "mean": 0,
+      "median": 0
+    },
+    "n_parts": {
+      "mean": 1140.6122,
+      "median": 28
+    },
+    "eff_parts": {
+      "mean": 60.1376,
+      "median": 3.6955
+    },
+    "largest_part_share": {
+      "mean": 0.5022,
+      "median": 0.4392
+    },
+    "n_part_types": {
+      "mean": 17.5959,
+      "median": 11.0
+    },
+    "penetrating_part_frac": {
+      "mean": 0.2479,
+      "median": 0.0
+    },
+    "penetrating_area_frac": {
+      "mean": 0.3108,
+      "median": 0.0
+    },
+    "buried_area_frac": {
+      "mean": 0.0396,
+      "median": 0.0003
+    },
+    "intersecting_part_frac": {
+      "mean": 0.6239,
+      "median": 0.7858
+    },
+    "floating_parts": {
+      "mean": 0.7329,
+      "median": 0.0
+    },
+    "floating_area_frac": {
+      "mean": 0.0038,
+      "median": 0.0
+    },
+    "n_islands": {
+      "mean": 1.9932,
+      "median": 1.0
+    },
+    "largest_island_share": {
+      "mean": 0.9865,
+      "median": 1.0
+    },
+    "self_intersect_face_frac": {
+      "mean": 0.0184,
+      "median": 0.0
+    },
+    "analyzed_area_share": {
+      "mean": 0.9672,
+      "median": 1.0
+    }
+  },
+  "organic": {
+    "n": 77,
+    "n_ok": 77,
+    "cage_quad_ratio": {
+      "mean": 0.8357,
+      "median": 0.9601
+    },
+    "cage_tri_ratio": {
+      "mean": 0.1601,
+      "median": 0.0281
+    },
+    "cage_ngon_ratio": {
+      "mean": 0.0042,
+      "median": 0.0
+    },
+    "cage_faces": {
+      "mean": 28678.6234,
+      "median": 10560
+    },
+    "subsurf_objects_frac": {
+      "mean": 0.4951,
+      "median": 0.3333
+    },
+    "quad_ratio": {
+      "mean": 0.9127,
+      "median": 1.0
+    },
+    "tri_ratio": {
+      "mean": 0.0847,
+      "median": 0.0
+    },
+    "ngon_ratio": {
+      "mean": 0.0025,
+      "median": 0.0
+    },
+    "closed_parts_frac": {
+      "mean": 0.4834,
+      "median": 0.5
+    },
+    "non_manifold_frac": {
+      "mean": 0.116,
+      "median": 0.0046
+    },
+    "boundary_frac": {
+      "mean": 0.1153,
+      "median": 0.0038
+    },
+    "loose_parts": {
+      "mean": 2136.2468,
+      "median": 83
+    },
+    "n_mesh_objects": {
+      "mean": 5.5065,
+      "median": 1
+    },
+    "faces": {
+      "mean": 70270.1039,
+      "median": 33536
+    },
+    "primitive_add_calls": {
+      "mean": 0.0649,
+      "median": 0
+    },
+    "bmesh_ops_calls": {
+      "mean": 1.2857,
+      "median": 0
+    },
+    "uses_modifiers": {
+      "mean": 0.5844,
+      "median": 1
+    },
+    "geometry_nodes": {
+      "mean": 0,
+      "median": 0
+    },
+    "n_parts": {
+      "mean": 2136.1039,
+      "median": 83
+    },
+    "eff_parts": {
+      "mean": 110.1744,
+      "median": 7.6055
+    },
+    "largest_part_share": {
+      "mean": 0.4254,
+      "median": 0.267
+    },
+    "n_part_types": {
+      "mean": 25.2237,
+      "median": 16.0
+    },
+    "penetrating_part_frac": {
+      "mean": 0.2082,
+      "median": 0.0
+    },
+    "penetrating_area_frac": {
+      "mean": 0.2956,
+      "median": 0.0
+    },
+    "buried_area_frac": {
+      "mean": 0.036,
+      "median": 0.0
+    },
+    "intersecting_part_frac": {
+      "mean": 0.5735,
+      "median": 0.6659
+    },
+    "floating_parts": {
+      "mean": 1.3816,
+      "median": 0.0
+    },
+    "floating_area_frac": {
+      "mean": 0.0027,
+      "median": 0.0
+    },
+    "n_islands": {
+      "mean": 2.7895,
+      "median": 1.0
+    },
+    "largest_island_share": {
+      "mean": 0.9904,
+      "median": 1.0
+    },
+    "self_intersect_face_frac": {
+      "mean": 0.0222,
+      "median": 0.0
+    },
+    "analyzed_area_share": {
+      "mean": 0.9369,
+      "median": 1.0
+    }
+  },
+  "manufactured": {
+    "n": 70,
+    "n_ok": 70,
+    "cage_quad_ratio": {
+      "mean": 0.9412,
+      "median": 0.9573
+    },
+    "cage_tri_ratio": {
+      "mean": 0.0379,
+      "median": 0.0
+    },
+    "cage_ngon_ratio": {
+      "mean": 0.0209,
+      "median": 0.0039
+    },
+    "cage_faces": {
+      "mean": 3608.6429,
+      "median": 1184.0
+    },
+    "subsurf_objects_frac": {
+      "mean": 0.1938,
+      "median": 0.0
+    },
+    "quad_ratio": {
+      "mean": 0.962,
+      "median": 0.9853
+    },
+    "tri_ratio": {
+      "mean": 0.0275,
+      "median": 0.0002
+    },
+    "ngon_ratio": {
+      "mean": 0.0105,
+      "median": 0.0012
+    },
+    "closed_parts_frac": {
+      "mean": 0.883,
+      "median": 1.0
+    },
+    "non_manifold_frac": {
+      "mean": 0.0264,
+      "median": 0.0
+    },
+    "boundary_frac": {
+      "mean": 0.024,
+      "median": 0.0
+    },
+    "loose_parts": {
+      "mean": 45.5714,
+      "median": 13.5
+    },
+    "n_mesh_objects": {
+      "mean": 9.8429,
+      "median": 1.0
+    },
+    "faces": {
+      "mean": 31005.0571,
+      "median": 3270.5
+    },
+    "primitive_add_calls": {
+      "mean": 1.1429,
+      "median": 0.0
+    },
+    "bmesh_ops_calls": {
+      "mean": 2.4571,
+      "median": 1.0
+    },
+    "uses_modifiers": {
+      "mean": 0.7714,
+      "median": 1.0
+    },
+    "geometry_nodes": {
+      "mean": 0,
+      "median": 0.0
+    },
+    "n_parts": {
+      "mean": 45.5714,
+      "median": 13.5
+    },
+    "eff_parts": {
+      "mean": 5.8118,
+      "median": 2.8205
+    },
+    "largest_part_share": {
+      "mean": 0.5855,
+      "median": 0.5249
+    },
+    "n_part_types": {
+      "mean": 9.3143,
+      "median": 6.0
+    },
+    "penetrating_part_frac": {
+      "mean": 0.2911,
+      "median": 0.1135
+    },
+    "penetrating_area_frac": {
+      "mean": 0.3272,
+      "median": 0.0566
+    },
+    "buried_area_frac": {
+      "mean": 0.0436,
+      "median": 0.003
+    },
+    "intersecting_part_frac": {
+      "mean": 0.6786,
+      "median": 0.8833
+    },
+    "floating_parts": {
+      "mean": 0.0286,
+      "median": 0.0
+    },
+    "floating_area_frac": {
+      "mean": 0.005,
+      "median": 0.0
+    },
+    "n_islands": {
+      "mean": 1.1286,
+      "median": 1.0
+    },
+    "largest_island_share": {
+      "mean": 0.9822,
+      "median": 1.0
+    },
+    "self_intersect_face_frac": {
+      "mean": 0.0144,
+      "median": 0.0
+    },
+    "analyzed_area_share": {
+      "mean": 1.0,
+      "median": 1.0
+    }
+  }
+}
+wrote /Users/scotthomework/CS329Z/project/runs/20261211T194453Z_SC_upstream_init_g36flash_212_or/snapshots/iter1/_metrics
+
+--- stderr ---

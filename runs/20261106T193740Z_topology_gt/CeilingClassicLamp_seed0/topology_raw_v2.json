@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "CeilingClassicLampFactory", "verts": 16402, "edges": 33373, "faces": 16985, "tris": 1360, "quads": 15623, "ngons": 2, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 10, "closed_parts": 10, "modifiers": [], "cage_faces": 16985, "cage_tris": 1360, "cage_quads": 15623, "cage_ngons": 2, "subsurf_levels": 0}]}

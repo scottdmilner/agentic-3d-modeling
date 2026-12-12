@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Circle", "verts": 38642, "edges": 77272, "faces": 38636, "tris": 0, "quads": 38636, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 3, "closed_parts": 3, "modifiers": [], "cage_faces": 38636, "cage_tris": 0, "cage_quads": 38636, "cage_ngons": 0, "subsurf_levels": 0}]}

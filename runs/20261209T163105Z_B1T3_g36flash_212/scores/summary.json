@@ -1,0 +1,481 @@
+{
+  "run": "/Users/scotthomework/CS329Z/project/runs/20261209T163105Z_B1T3_g36flash_212",
+  "stages": {
+    "attempt0": {
+      "all": {
+        "n": 212,
+        "exec_rate": 0.7217,
+        "cd_yawmin": {
+          "mean": 0.0649,
+          "median": 0.0316,
+          "n": 153
+        },
+        "cd_trueyaw": {
+          "mean": 0.0338,
+          "median": 0.0231,
+          "n": 153
+        },
+        "cd_rot24": {
+          "mean": 0.03,
+          "median": 0.0209,
+          "n": 153
+        },
+        "siglip2": {
+          "mean": 0.8064,
+          "median": 0.8036,
+          "n": 153
+        },
+        "dinov3": {
+          "mean": 0.5258,
+          "median": 0.5213,
+          "n": 153
+        },
+        "siglip2_centered": {
+          "mean": 0.8063,
+          "median": 0.8019,
+          "n": 153
+        },
+        "dinov3_centered": {
+          "mean": 0.5251,
+          "median": 0.5217,
+          "n": 153
+        },
+        "penetrating_part_frac": {
+          "mean": 0.2963,
+          "median": 0.1759,
+          "n": 153
+        },
+        "buried_area_frac": {
+          "mean": 0.0533,
+          "median": 0.0053,
+          "n": 153
+        },
+        "floating_parts": {
+          "mean": 0.6993,
+          "median": 0,
+          "n": 153
+        },
+        "n_islands": {
+          "mean": 1.915,
+          "median": 1,
+          "n": 153
+        },
+        "n_parts": {
+          "mean": 642.3529,
+          "median": 45,
+          "n": 153
+        },
+        "cage_quad_ratio": {
+          "mean": 0.9006,
+          "median": 0.979,
+          "n": 153
+        },
+        "cost_usd_total": 13.1524
+      },
+      "organic": {
+        "n": 108,
+        "exec_rate": 0.7037,
+        "cd_yawmin": {
+          "mean": 0.0469,
+          "median": 0.0293,
+          "n": 76
+        },
+        "cd_trueyaw": {
+          "mean": 0.04,
+          "median": 0.0267,
+          "n": 76
+        },
+        "cd_rot24": {
+          "mean": 0.0354,
+          "median": 0.0244,
+          "n": 76
+        },
+        "siglip2": {
+          "mean": 0.814,
+          "median": 0.8171,
+          "n": 76
+        },
+        "dinov3": {
+          "mean": 0.5109,
+          "median": 0.5099,
+          "n": 76
+        },
+        "siglip2_centered": {
+          "mean": 0.8136,
+          "median": 0.8155,
+          "n": 76
+        },
+        "dinov3_centered": {
+          "mean": 0.5088,
+          "median": 0.5098,
+          "n": 76
+        },
+        "penetrating_part_frac": {
+          "mean": 0.28,
+          "median": 0.0543,
+          "n": 76
+        },
+        "buried_area_frac": {
+          "mean": 0.0494,
+          "median": 0.0009,
+          "n": 76
+        },
+        "floating_parts": {
+          "mean": 1.3421,
+          "median": 0.0,
+          "n": 76
+        },
+        "n_islands": {
+          "mean": 2.6974,
+          "median": 1.0,
+          "n": 76
+        },
+        "n_parts": {
+          "mean": 1239.5658,
+          "median": 119.0,
+          "n": 76
+        },
+        "cage_quad_ratio": {
+          "mean": 0.8402,
+          "median": 0.9658,
+          "n": 76
+        },
+        "cost_usd_total": 6.5734
+      },
+      "manufactured": {
+        "n": 104,
+        "exec_rate": 0.7404,
+        "cd_yawmin": {
+          "mean": 0.0828,
+          "median": 0.039,
+          "n": 77
+        },
+        "cd_trueyaw": {
+          "mean": 0.0276,
+          "median": 0.0156,
+          "n": 77
+        },
+        "cd_rot24": {
+          "mean": 0.0246,
+          "median": 0.0136,
+          "n": 77
+        },
+        "siglip2": {
+          "mean": 0.7989,
+          "median": 0.7892,
+          "n": 77
+        },
+        "dinov3": {
+          "mean": 0.5405,
+          "median": 0.541,
+          "n": 77
+        },
+        "siglip2_centered": {
+          "mean": 0.7991,
+          "median": 0.7891,
+          "n": 77
+        },
+        "dinov3_centered": {
+          "mean": 0.5412,
+          "median": 0.5413,
+          "n": 77
+        },
+        "penetrating_part_frac": {
+          "mean": 0.3124,
+          "median": 0.2449,
+          "n": 77
+        },
+        "buried_area_frac": {
+          "mean": 0.0571,
+          "median": 0.0139,
+          "n": 77
+        },
+        "floating_parts": {
+          "mean": 0.0649,
+          "median": 0,
+          "n": 77
+        },
+        "n_islands": {
+          "mean": 1.1429,
+          "median": 1,
+          "n": 77
+        },
+        "n_parts": {
+          "mean": 52.8961,
+          "median": 26,
+          "n": 77
+        },
+        "cage_quad_ratio": {
+          "mean": 0.9602,
+          "median": 0.9871,
+          "n": 77
+        },
+        "cost_usd_total": 6.5789
+      }
+    },
+    "iter0": {
+      "all": {
+        "n": 212,
+        "exec_rate": 0.9906,
+        "cd_yawmin": {
+          "mean": 0.0661,
+          "median": 0.0318,
+          "n": 210
+        },
+        "cd_trueyaw": {
+          "mean": 0.0402,
+          "median": 0.0234,
+          "n": 210
+        },
+        "cd_rot24": {
+          "mean": 0.0328,
+          "median": 0.0207,
+          "n": 210
+        },
+        "siglip2": {
+          "mean": 0.8049,
+          "median": 0.8061,
+          "n": 210
+        },
+        "dinov3": {
+          "mean": 0.5182,
+          "median": 0.5181,
+          "n": 210
+        },
+        "siglip2_centered": {
+          "mean": 0.805,
+          "median": 0.8053,
+          "n": 210
+        },
+        "dinov3_centered": {
+          "mean": 0.5181,
+          "median": 0.517,
+          "n": 210
+        },
+        "penetrating_part_frac": {
+          "mean": 0.2839,
+          "median": 0.1318,
+          "n": 210
+        },
+        "buried_area_frac": {
+          "mean": 0.0504,
+          "median": 0.0054,
+          "n": 210
+        },
+        "floating_parts": {
+          "mean": 0.8286,
+          "median": 0.0,
+          "n": 210
+        },
+        "n_islands": {
+          "mean": 2.0667,
+          "median": 1.0,
+          "n": 210
+        },
+        "n_parts": {
+          "mean": 642.7381,
+          "median": 43.0,
+          "n": 210
+        },
+        "cage_quad_ratio": {
+          "mean": 0.9001,
+          "median": 0.9753,
+          "n": 210
+        },
+        "cost_usd_total": 16.2595
+      },
+      "organic": {
+        "n": 108,
+        "exec_rate": 0.9907,
+        "cd_yawmin": {
+          "mean": 0.055,
+          "median": 0.0309,
+          "n": 107
+        },
+        "cd_trueyaw": {
+          "mean": 0.0456,
+          "median": 0.0279,
+          "n": 107
+        },
+        "cd_rot24": {
+          "mean": 0.0402,
+          "median": 0.0249,
+          "n": 107
+        },
+        "siglip2": {
+          "mean": 0.8143,
+          "median": 0.8152,
+          "n": 107
+        },
+        "dinov3": {
+          "mean": 0.502,
+          "median": 0.5093,
+          "n": 107
+        },
+        "siglip2_centered": {
+          "mean": 0.814,
+          "median": 0.8129,
+          "n": 107
+        },
+        "dinov3_centered": {
+          "mean": 0.5006,
+          "median": 0.5039,
+          "n": 107
+        },
+        "penetrating_part_frac": {
+          "mean": 0.2689,
+          "median": 0.066,
+          "n": 107
+        },
+        "buried_area_frac": {
+          "mean": 0.0491,
+          "median": 0.004,
+          "n": 107
+        },
+        "floating_parts": {
+          "mean": 1.4112,
+          "median": 0,
+          "n": 107
+        },
+        "n_islands": {
+          "mean": 2.8037,
+          "median": 1,
+          "n": 107
+        },
+        "n_parts": {
+          "mean": 1180.1776,
+          "median": 94,
+          "n": 107
+        },
+        "cage_quad_ratio": {
+          "mean": 0.851,
+          "median": 0.9701,
+          "n": 107
+        },
+        "cost_usd_total": 8.1273
+      },
+      "manufactured": {
+        "n": 104,
+        "exec_rate": 0.9904,
+        "cd_yawmin": {
+          "mean": 0.0777,
+          "median": 0.0348,
+          "n": 103
+        },
+        "cd_trueyaw": {
+          "mean": 0.0346,
+          "median": 0.0169,
+          "n": 103
+        },
+        "cd_rot24": {
+          "mean": 0.0252,
+          "median": 0.0147,
+          "n": 103
+        },
+        "siglip2": {
+          "mean": 0.7952,
+          "median": 0.7912,
+          "n": 103
+        },
+        "dinov3": {
+          "mean": 0.535,
+          "median": 0.5363,
+          "n": 103
+        },
+        "siglip2_centered": {
+          "mean": 0.7958,
+          "median": 0.791,
+          "n": 103
+        },
+        "dinov3_centered": {
+          "mean": 0.5363,
+          "median": 0.5386,
+          "n": 103
+        },
+        "penetrating_part_frac": {
+          "mean": 0.2996,
+          "median": 0.2,
+          "n": 103
+        },
+        "buried_area_frac": {
+          "mean": 0.0517,
+          "median": 0.0086,
+          "n": 103
+        },
+        "floating_parts": {
+          "mean": 0.2233,
+          "median": 0,
+          "n": 103
+        },
+        "n_islands": {
+          "mean": 1.301,
+          "median": 1,
+          "n": 103
+        },
+        "n_parts": {
+          "mean": 84.4272,
+          "median": 26,
+          "n": 103
+        },
+        "cage_quad_ratio": {
+          "mean": 0.9511,
+          "median": 0.9783,
+          "n": 103
+        },
+        "cost_usd_total": 8.1322
+      }
+    }
+  },
+  "delta_iter0_vs_attempt0": {
+    "cd_yawmin": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "cd_trueyaw": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "cd_rot24": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "siglip2": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "dinov3": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "siglip2_centered": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "dinov3_centered": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "penetrating_part_frac": {
+      "n": 153,
+      "mean": 0.0,
+      "median": 0.0
+    },
+    "floating_parts": {
+      "n": 153,
+      "mean": 0,
+      "median": 0
+    },
+    "n_islands": {
+      "n": 153,
+      "mean": 0,
+      "median": 0
+    }
+  }
+}

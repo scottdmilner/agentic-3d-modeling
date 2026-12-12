@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Oven", "verts": 83448, "edges": 168242, "faces": 84973, "tris": 4180, "quads": 80677, "ngons": 116, "non_manifold_edges": 312, "boundary_edges": 56, "loose_parts": 91, "closed_parts": 77, "modifiers": [], "cage_faces": 84973, "cage_tris": 4180, "cage_quads": 80677, "cage_ngons": 116, "subsurf_levels": 0}]}

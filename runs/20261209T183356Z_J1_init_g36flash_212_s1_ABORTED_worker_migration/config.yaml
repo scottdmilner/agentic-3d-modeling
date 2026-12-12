@@ -1,0 +1,22 @@
+# J1 (ranked + segmentation judge): R1-facts with a new judge prompt, judge_system_ranked.txt (segment the object into
+# same-piece vs separate-piece parts, then rank issues missing > shape > proportion > gap > merge > detail, no issue cap,
+# no scores, part-level fixes, done-gate on types 1-4). Paired against R1-facts (same renders, same iter0 via --init-from L1_212),
+# so the only difference is the judge prompt. DRAFT: not launched; pre-registered plan to be fixed before the smoke test.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 3
+error_retries: 2
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+measured_facts: false
+judge_prompt: judge_system_ranked.txt
+render_condition:
+  - {shading: clay, views: turntable4+ortho3, framing: centered}
+  - {shading: part_ids, views: turntable4, framing: centered}
+max_feedback_issues: null      # pass every issue to the creator (all earlier runs truncated to 5)

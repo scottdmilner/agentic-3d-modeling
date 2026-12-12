@@ -1,0 +1,15 @@
+{
+ "run": "20261209T192057Z_B1instruct_or_ladder60",
+ "fail": [],
+ "warn": [],
+ "checked": {
+  "instances": 60,
+  "prompts": 112,
+  "images": 0,
+  "unique_scripts": 111,
+  "gt_reference_images_hashed": 240,
+  "prompt_type": "description",
+  "init_from": null
+ },
+ "status": "PASS"
+}

@@ -1,0 +1,40 @@
+{
+ "run": "20261209T192057Z_B1instruct_or_ladder60",
+ "sources": [],
+ "stages": {
+  "attempt0": {
+   "n": 60,
+   "computed": 60,
+   "copied": 0,
+   "copied_from": {}
+  },
+  "iter0": {
+   "n": 60,
+   "computed": 39,
+   "copied": 21,
+   "copied_from": {
+    "BathroomSink_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "Bowl_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "BoxComforter_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "CabinetDoorBase_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "CabinetDrawerBase_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "CellShelf_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "Comforter_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "GlobularCactus_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "KitchenCabinet_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "LeafGinko_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "LeafPalmPlant_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "LeafPine_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "Mattress_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "PrickyPearBaseCactus_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "ReactionDiffusionBaseCoral_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "ReedMonocot_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "SpatulaBase_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "StandingSink_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "TaroMonocot_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "TussockMonocot_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0",
+    "Urchin_seed0": "20261209T192057Z_B1instruct_or_ladder60/attempt0"
+   }
+  }
+ }
+}

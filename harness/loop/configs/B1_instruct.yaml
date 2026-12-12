@@ -1,0 +1,18 @@
+# B1+instruct (topology ladder rung 2): B1 protocol (no judge) with explicit clean-topology modeling requirements
+# (harness/loop/prompts/topology_instructions.txt) appended to the creator system prompt; no helpers, no API reference.
+# Paired with L1_212 attempt0/iter0 on harness/topology_ladder_60.txt. Plan: analyze_apiref.py --plan ladder_instruct.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml   # provider, thinking=medium, prompt_type...
+  model: gemini-3.6-flash                                       # what "3.5" is served as anyway
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 0                 # no judge rounds: stages are attempt0 (B0+apiref) and iter0 (B1+apiref)
+error_retries: 2             # per creator turn, upstream multi-turn template (B1 protocol)
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+render_condition:            # only used for the judge, which never runs here
+  - {shading: cycles_default, views: turntable4, framing: centered}
+creator_extra_prompt: harness/loop/prompts/topology_instructions.txt

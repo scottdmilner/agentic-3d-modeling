@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "DragonflyFactory", "verts": 134382, "edges": 272866, "faces": 138548, "tris": 14024, "quads": 124524, "ngons": 0, "non_manifold_edges": 5564, "boundary_edges": 5564, "loose_parts": 92, "closed_parts": 6, "modifiers": [], "cage_faces": 138548, "cage_tris": 14024, "cage_quads": 124524, "cage_ngons": 0, "subsurf_levels": 0}]}

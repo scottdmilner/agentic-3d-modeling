@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Microwave", "verts": 7021, "edges": 12406, "faces": 5547, "tris": 2274, "quads": 3268, "ngons": 5, "non_manifold_edges": 4852, "boundary_edges": 4852, "loose_parts": 126, "closed_parts": 73, "modifiers": [], "cage_faces": 5547, "cage_tris": 2274, "cage_quads": 3268, "cage_ngons": 5, "subsurf_levels": 0}]}

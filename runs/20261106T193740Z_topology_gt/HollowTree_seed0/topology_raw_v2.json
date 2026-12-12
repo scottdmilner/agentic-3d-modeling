@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "HollowTree", "verts": 195243, "edges": 390782, "faces": 195423, "tris": 128, "quads": 195295, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 195423, "cage_tris": 128, "cage_quads": 195295, "cage_ngons": 0, "subsurf_levels": 0}]}

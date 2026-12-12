@@ -1,0 +1,44 @@
+# === Modeling helpers (already defined in your script; do not redefine or import them) ===
+
+These functions are available in your script's global namespace. They build clean quad topology and make
+parts meet properly. Prefer them over stacking bpy.ops primitives. You can still use plain bpy/bmesh for
+anything they don't cover. All coordinates are world space, Z up. Each returns the bpy object it created or
+changed (attach returns the distance moved).
+
+Building shapes
+- box(size=(sx, sy, sz), location=(x, y, z), segments=(nx, ny, nz), name="Box")
+    Axis-aligned quad box. Use segments > 1 when you will extrude parts of a face (legs, arms, handles).
+- lathe(profile, segments=32, location=(x, y, z), name="Lathe", cap_ends=True)
+    Surface of revolution around local Z. profile = [(radius, z), ...] bottom to top. Vases, bottles, cups,
+    lamp shades, pots, stems, mushroom caps, fruit. Keep end radii > 0 for clean quad caps.
+- sweep(points, radius=0.05, radii=None, segments=12, name="Sweep", cap_ends=True)
+    Round tube along a polyline [(x, y, z), ...]; radii=[...] per point to taper. Branches, stems, handles,
+    pipes, legs, tails, tentacles, wire.
+
+Box modeling (editing an existing mesh)
+- extrude_faces(obj, direction=(0, 0, 1), distance=1.0, select=None, scale=1.0, individual=False)
+    Extrudes the faces that face `direction` (and pass select(center_xyz) -> bool, if given) by `distance`,
+    then scales the new end faces by `scale` (taper). individual=True extrudes each selected face on its own.
+    Example, four table legs from one slab:
+        top = box((1.2, 0.7, 0.05), (0, 0, 0.75), segments=(6, 4, 1))
+        extrude_faces(top, (0, 0, -1), 0.7, select=lambda c: abs(c.x) > 0.45 and abs(c.y) > 0.22, individual=True)
+- inset_faces(obj, direction=(0, 0, 1), thickness=0.05, depth=0.0, select=None)
+    Quad rim inside the selected faces; depth < 0 recesses them (panels, drawer fronts, screens, bowls).
+
+Assembly (no floating or interpenetrating parts)
+- attach(child, parent, direction=(0, 0, -1), gap=0.0)
+    Slides child along direction until it just touches parent. Use it instead of guessing coordinates
+    whenever one part rests on, hangs from, or sticks out of another.
+- union(objects, name=None)
+    Boolean-merges a list of overlapping objects into the first one: one closed mesh with no hidden inner
+    faces. Booleans leave n-gons and break edge loops, so prefer attach() or extruding from one mesh; use
+    union() only when overlapping parts must become one solid. Keep genuinely separate parts (a lid, a
+    drawer) as separate objects that touch.
+
+Modifiers
+- mirror(obj, axis="X", merge=True)   model one half of a symmetric object, mirrored and welded at the seam.
+- smooth(obj, levels=2)               Subdivision Surface + smooth shading on a quad cage (organic shapes).
+- bevel(obj, width=0.02, segments=2)  rounds hard edges (furniture, appliances).
+
+Good practice: model each logical part as one connected quad mesh; put parts in contact (attach) or merge
+them (union) rather than overlapping or leaving gaps; use lathe/sweep for round and tubular parts.

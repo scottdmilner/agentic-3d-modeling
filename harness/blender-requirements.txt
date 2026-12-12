@@ -1,0 +1,10 @@
+# Extra packages for scripts that run INSIDE Blender 5.0 (Python 3.11.13).
+# Installed into .blender-venv (uv) and exposed only to Blender via harness/bin/blender5.
+# numpy is pinned to Blender 5.0's bundled version: PYTHONPATH shadows the bundled copy.
+numpy==1.26.4
+scipy==1.17.1
+# Used by some ground-truth factories (CauliflowerCoral: skimage; Countertop: shapely).
+# Upstream requirements.txt lists scikit-image, so their Blender env evidently had it.
+scikit-image
+shapely
+pillow==11.3.0

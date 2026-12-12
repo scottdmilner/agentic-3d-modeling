@@ -1,0 +1,18 @@
+# Route-matched L1-facts (2026-12-11), OpenRouter route. Identical to L1_nofacts.yaml except creator/judge provider
+# + model. Comparison arm for SC_upstream_or.yaml (#10, all 212) and for L1nofacts_topo_or.yaml (#7, its
+# topology_ladder_60 subset). Run with --init-from L1_212.
+creator:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+judge:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+  thinking: low
+max_iters: 3
+error_retries: 2
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+measured_facts: false
+render_condition:
+  - {shading: cycles_default, views: turntable4, framing: centered}

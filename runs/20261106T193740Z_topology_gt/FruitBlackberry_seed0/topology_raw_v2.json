@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "FruitFactoryBlackberry", "verts": 115967, "edges": 231264, "faces": 115506, "tris": 16, "quads": 115488, "ngons": 2, "non_manifold_edges": 16, "boundary_edges": 16, "loose_parts": 105, "closed_parts": 104, "modifiers": [], "cage_faces": 115506, "cage_tris": 16, "cage_quads": 115488, "cage_ngons": 2, "subsurf_levels": 0}]}

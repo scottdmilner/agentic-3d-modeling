@@ -1,0 +1,9 @@
+stage,instance,status,creator_calls,creator_cost_usd,judge_calls,judge_cost_usd,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,cost_usd,served_models,critique_iters
+attempt0,AgaveMonocot_seed0,OK,1,0.063125,0,0,5686,2583,13113,21382,0,0,0.063125,gemini-3.6-flash,0
+iter0,AgaveMonocot_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+attempt0,FruitApple_seed0,OK,1,0.051546,0,0,5743,3500,9097,18340,0,0,0.051546,gemini-3.6-flash,0
+iter0,FruitApple_seed0,OK,1,0.034333,0,0,9733,3300,3909,16942,0,0,0.034333,gemini-3.6-flash,0
+attempt0,Bathtub_seed0,OK,1,0.064524,0,0,5722,3318,12744,21784,0,0,0.064524,gemini-3.6-flash,0
+iter0,Bathtub_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+attempt0,Dishwasher_seed0,OK,1,0.093244,0,0,5701,7451,16274,29426,0,0,0.093244,gemini-3.6-flash,0
+iter0,Dishwasher_seed0,OK,2,0.097001,0,0,26480,13093,7478,47051,0,0,0.097001,gemini-3.6-flash,0

@@ -1,0 +1,1 @@
+{"version": "fscore_v2", "n": 60, "n_ok": 34, "n_points": 32768, "taus": {"1": 0.01, "2": 0.02}, "fscore_1_ty_mean": 0.2470059111544267, "fscore_2_ty_mean": 0.4010184385035038, "normal_consistency_ty_mean": 0.5872823930838171, "fscore_2_r24_mean": 0.43932977454276234}

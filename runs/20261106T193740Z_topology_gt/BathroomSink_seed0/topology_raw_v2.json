@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BathroomSink", "verts": 7538, "edges": 14823, "faces": 7295, "tris": 108, "quads": 7178, "ngons": 9, "non_manifold_edges": 240, "boundary_edges": 240, "loose_parts": 8, "closed_parts": 4, "modifiers": [], "cage_faces": 7295, "cage_tris": 108, "cage_quads": 7178, "cage_ngons": 9, "subsurf_levels": 0}]}

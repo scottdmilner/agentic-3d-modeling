@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "LShapedStaircaseFactory", "verts": 9150, "edges": 17760, "faces": 8678, "tris": 0, "quads": 8656, "ngons": 22, "non_manifold_edges": 832, "boundary_edges": 512, "loose_parts": 37, "closed_parts": 25, "modifiers": [], "cage_faces": 8678, "cage_tris": 0, "cage_quads": 8656, "cage_ngons": 22, "subsurf_levels": 0}]}

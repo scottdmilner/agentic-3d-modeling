@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Plane", "verts": 128514, "edges": 257024, "faces": 128512, "tris": 0, "quads": 128512, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 128512, "cage_tris": 0, "cage_quads": 128512, "cage_ngons": 0, "subsurf_levels": 0}]}

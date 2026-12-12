@@ -1,0 +1,208 @@
+\documentclass{article}
+\usepackage{iclr2025_conference,times}
+\usepackage{iftex}
+\ifXeTeX  % local tectonic/XeTeX builds: times (pdfLaTeX fonts) has no bold/italic there
+  \usepackage{fontspec}\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\input{math_commands.tex}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{caption}
+\setlist{nosep,leftmargin=*}
+\newcommand{\TBD}{\textcolor{red}{TBD}}
+
+\title{Improving Tools for Agentic 3D Modeling:\\Midway Report}
+
+% TODO(author): replace with your name.
+\author{Scott Milner \\
+Stanford University \\
+\texttt{sdm222@stanford.edu}}
+
+\iclrfinalcopy
+\emergencystretch=1em
+\begin{document}
+\maketitle
+
+\begin{abstract}
+LLM agents can now write Blender scripts that build 3D objects, but the results are often crude assemblies of primitives whose parts float, interpenetrate, or fail to run. We ask whether the agent's \emph{environment} (its modeling tools, the renders a separate judge critiques, and measured facts about its own geometry) can close that gap in shape quality, not just execution. We have found that on 3DCodeBench, most execution failures for one-shot agent attempts turn out to be Blender API errors that error feedback already fixes, and that the benchmark's shape and image metrics needed correcting. A separate judge that sees renders plus measured facts about the model (e.g.\ which parts float) improves shape and removes floating parts, unlike self-critique; next we will test which feedback renders help the judge most and whether modeling tools reduce defects further.
+\end{abstract}
+
+\section{Problem statement}
+The proposal asked two questions: \textbf{(Q1)} can domain-specific tools and skills move an LLM agent from laying out primitives to real box modeling, and \textbf{(Q2)} can changing the judge's feedback renders (shading, lighting, views, extra passes) improve the result? Our first experiments looked at both.
+
+\textbf{Benchmark and metrics.} In the proposal, our related work consisted primarily of CAD benchmarks. Additional research led us to \textbf{3DCodeBench}~\citep{gao2026codebench}, a paper less than a month old that focuses on 3D modeling for entertainment content and architecture, closer to our problem domain. \textbf{3DCodeBench} has 212 object categories generated procedurally by Infinigen~\citep{raistrick2023infinigen}, about half organic and half manufactured. Given a text description, the model writes a Blender~5.0 Python script; the script is run and its meshes are exported. We use the benchmark's metrics:
+\emph{executability}, the fraction of scripts that run without error and produce at least one mesh;
+\emph{Chamfer distance} between 8,192 points sampled on the generated and ground-truth surfaces, both scaled to a unit sphere (lower is better; alignment variants in \S2);
+and \emph{SigLIP-2}~\citep{tschannen2025siglip2} and \emph{DINOv3}~\citep{simeoni2025dinov3} similarity, the cosine similarity of image embeddings of four rendered views of the output and of the reference (higher is better).
+Shape and image metrics are reported \emph{conditional} (mean over outputs that executed) or \emph{penalized} (failures count as 0, so rows with different executability stay comparable).
+
+Adding error feedback alone to the agentic system (retrying with the error message from Blender's API) already lifts executability from 0.50 to 0.95 (\S\ref{sec:results}). The open problem is \textbf{geometry quality once a script runs}. We therefore refine the questions:
+\begin{itemize}
+\item \textbf{Q1$'$:} do modeling and verification tools reduce structural defects (floating and interpenetrating parts, defined in \S2) and API errors on the first attempt without hurting shape fidelity?
+\item \textbf{Q2$'$:} at matched cost, does a separate judge that sees alternative renders plus \emph{measured} geometry facts improve shape fidelity over the error-feedback baseline?
+\end{itemize}
+
+\section{Methodology}
+\textbf{Conditions.} All use the benchmark's own system prompt; a \emph{round} is one critique followed by one rewrite.
+\begin{itemize}
+\item \textbf{Single-shot:} one script, no feedback.
+\item \textbf{Self-critique:} the benchmark's visual-feedback mode. The same model critiques four renders of its running script and rewrites it, up to 2 rounds.
+\item \textbf{Error feedback:} the benchmark's multi-turn mode. When a script fails, its code and error message are sent back for a corrected script, up to 2 retries.
+\item \textbf{Judge loop (ours):} a \emph{creator} writes a script, with error feedback, then a separate \emph{judge} reviews it for up to 3 rounds. The judge sees renders in the benchmark's own Cycles look.
+\item \textbf{Judge loop, clay + part ids:} the same, but the judge sees clay, orthographic and part-id renders.
+\end{itemize}
+
+\textbf{Harness.} We considered the Blender Foundation's MCP server~\citep{blendermcp2026} but wrote our own small JSON-RPC server running inside headless Blender. Four requirements decided it. (1)~\emph{Version:} the benchmark pins Blender~5.0, while the MCP server requires 5.1 or later, and we did not want to worry about backwards compatibility when comparing our results to the benchmark paper. (2)~\emph{Robustness at batch scale:} we run many headless Blender processes in parallel, and a generated script that hangs or crashes must not stall an experiment. Each call has a client-side timeout that kills and restarts Blender, and snapshot/restore lets the loop revert a failed rewrite. (3)~\emph{The tool set is the experimental variable:} Q1$'$ compares tool sets, so we need full control over which tools exist, their signatures and their outputs (e.g.\ the part analysis and feedback renderer), independent of any client. (4)~\emph{Accounting:} our own loop, rather than an MCP client, logs every call, prompt, response, token and dollar. The tools can still be exposed over MCP later.
+
+\textbf{Reproducing the baseline.} Making the self-critique and error-feedback modes run at all took seven patches, including missing prompt templates and a self-critique loop that never re-exported the refined mesh. An \textbf{oracle check} runs each category's ground-truth script through our pipeline: 21 categories don't reproduce their own reference, so we mark them \emph{unreliable}. ``Reliable categories'' are the other 191 (95 organic, 96 manufactured). We then \textbf{replayed the authors' published Gemini~3.5~Flash outputs} through our pipeline, without calling the API.
+
+\textbf{Measurement problems we found and fixed.}
+\begin{enumerate}
+\item \emph{Chamfer ``yaw'' alignment rotates about the wrong axis.} The benchmark takes the best of 4 rotations of the output (``yaw-min''), but the exported meshes are Y-up and it rotates about Z, so it tries the object on its side and upside down and never turns it about the vertical. We report three variants: \emph{original} (as released), \emph{true yaw} (best of 4 rotations about the vertical axis; fixed seeds, mean of 3 draws) and \emph{rot24} (best of all 24 axis-aligned rotations, as in 3DHarnessBench~\citep{harnessbench2026}, which also forgives an upside-down build). Fig.~\ref{fig:chamfer}.
+\item \emph{Off-center evaluation renders.} The renderer recenters by moving only top-level objects, so meshes parented to an Empty (a transform-only Blender object; 76/212 published scripts do this) are rendered off-center (Fig.~\ref{fig:renders}a), penalizing SigLIP-2/DINOv3 for a coding style. A centered re-render with the identical rig raises DINOv3 by +0.012 on average for parented scripts (up to +0.17).
+\item \emph{Our own tools' starting scene} lacked the World object and \texttt{\_\_main\_\_} semantics that scripts rely on. After the fix, our executability matches the benchmark's on every script.
+\end{enumerate}
+
+\textbf{Part-structure metric (for Q1$'$).} Q1$'$ needs a measure of ``stacked-primitive'' modeling, and the two obvious candidates fail. Quad ratio is saturated: Subdivision Surface makes evaluated meshes about 100\% quads, and even the \emph{cage} (the mesh before modifiers) is about 98\% quads for both the model and the ground truth. Counting separate parts penalizes objects that legitimately have many pieces (a fern's reference has 63,801 leaflets). So we measure how parts \emph{relate}, not how many there are. A \emph{part} is a connected piece of mesh: a part is \emph{penetrating} if $\geq$2\% of its surface samples lie inside another closed part (3-direction ray parity), and \emph{floating} if no other part lies within 1\% of the scene diagonal (probed along edges, so line contacts count). On 7 synthetic tests it separates a chair stacked from primitives (all parts penetrating) from a box-modeled one (1 part), and touching from floating parts.
+
+\textbf{Feedback renderer (for Q2$'$).} One tool renders any combination of views, shading modes, wireframe overlays and unlit passes as a labeled contact sheet, leaving the scene unchanged (Fig.~\ref{fig:renders}). Its Cycles mode is a pixel-exact port of the benchmark's rig.
+
+\textbf{Judge loop.} Creator and judge are separate calls to the same model: Gemini~3.6~Flash, which the API now serves for requests to 3.5 (the judge runs at low thinking). Every creator turn gets error feedback, and a scene Blender can't evaluate in time counts as a failure. The judge gets the description, the feedback renders and measured facts (bounding box, part count, floating parts with locations, penetration), never the ground truth. It returns JSON with \texttt{done}, five 1--10 scores and at most five concrete issues. Unless \texttt{done}, the creator rewrites the script from the task, its current code and the issues. A rewrite that never runs is discarded and the last working script kept. The script after each round is re-scored with the benchmark's own exporter and renderer, exactly like the baselines.
+
+\section{Results}\label{sec:results}
+\begin{figure}[t]
+\begin{minipage}[t]{0.48\linewidth}\centering
+\vspace{0pt}
+\includegraphics[width=\linewidth]{figs/chamfer_alignment.pdf}
+\caption{Chamfer under three alignments (replay, reliable categories).}
+\label{fig:chamfer}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}\centering
+\vspace{0pt}
+\includegraphics[width=\linewidth]{figs/failures_kind.pdf}
+\caption{Why 114 of 212 replayed scripts fail. Drift: removed in Blender~5.0. Invented: never existed. By location: Fig.~\ref{fig:failapp}.}
+\label{fig:fail}
+\end{minipage}
+\end{figure}
+
+\textbf{The pipeline reproduces the paper} (full comparison in Table~\ref{tab:repro}, appendix): replaying the authors' outputs gives executability 0.462 (paper 0.410--0.479), conditional Chamfer 0.0675 (0.064--0.072) and SigLIP-2 0.827 (0.820--0.824), and self-critique's paired SigLIP-2 gain is +0.0071 (+0.0062). Self-critique leaves shape unchanged: of 68 reliable categories, Chamfer got better in 13, worse in 16 and moved less than 0.005 in 39.
+
+\begin{figure}[t]
+\begin{minipage}[c]{0.75\linewidth}
+\includegraphics[width=\linewidth]{figs/renders.jpg}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.23\linewidth}
+\captionsetup{justification=raggedright,singlelinecheck=false}
+\caption{Eight feedback-render conditions: (a) the benchmark's off-center render, (b) centered, (c) clay+wireframe, (d) cage wireframe, (e) part ids, (f) normals, (g) depth, (h) matcap. So far the judge has seen only (b), or plain clay plus (e).}
+\label{fig:renders}
+\end{minipage}
+\end{figure}
+
+\textbf{Alignment changes the group comparison.} Under the original Chamfer, manufactured objects score worse than organic ones (0.094 vs 0.041); under true-yaw Chamfer they score better (0.023 vs 0.040). The original's best match is the object upside down for 32/97 outputs, and correctly shaped objects facing another way are scored as poor (e.g.\ Fork 0.584 vs 0.008).
+
+
+
+\textbf{Failures are API knowledge, not modeling} (Fig.~\ref{fig:fail}). 89\% of execution failures use Blender API that is outdated (removed in 5.0) or never existed, such as \texttt{ShaderNodeValToColorRamp} or \texttt{bmesh.ops.recalculate\_face\_normals}. 41\% happen in \emph{material} code, which the benchmark strips before scoring, so about 22\% of all outputs are lost to code that can't affect their score.
+
+\textbf{Part structure versus the references} (fewer floating or penetrating parts is better). We expected outputs to interpenetrate more than the references, the signature of stacked primitives, but over 89 categories they don't: the references are built from overlapping pieces too. Outputs are worse on \emph{disconnection}. In 12 categories the output has more floating parts than its reference, against 4 the other way (manufactured: 10 vs 1). Since the references aren't clean either, we score axis~1 by how few floating and penetrating parts an output has, not by similarity to the reference.
+
+\begin{table}[t]
+\centering\small
+\caption{Live runs, Gemini~3.6~Flash, the same 20 reliable categories (10 organic, 10 manufactured). Chamfer and ``cond.'' are conditional means (subsets differ between rows); ``pen.'' is penalized. Floating: mean count of floating parts per executed output. Cost: list-price total for the 20.}
+\label{tab:live}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+& Exec & \multicolumn{3}{c}{Chamfer $\downarrow$} & SigLIP-2 & SigLIP & Floating & Cost \\
+\cmidrule(lr){3-5}
+Condition & /20 & original & true yaw & rot24 & cond. & pen. & parts$\downarrow$ & \$ \\
+\midrule
+Single-shot & 10 & 0.035 & 0.080 & 0.029 & 0.821 & 0.410 & 0.2 & 1.06 \\
+Self-critique ($\leq$2 rounds) & 10 & 0.031 & 0.075 & 0.026 & 0.819 & 0.410 & 0.1 & 1.40 \\
+Error feedback ($\leq$2 retries) & 19 & 0.037 & 0.058 & 0.027 & 0.800 & 0.760 & 3.4 & 1.44 \\
+Judge loop, before review & 18 & 0.037 & 0.059 & 0.028 & 0.805 & 0.725 & 7.3 & 1.66 \\
+Judge loop, after $\leq$3 rounds & 18 & 0.036 & 0.052 & 0.023 & 0.809 & 0.728 & \textbf{0.0} & 2.45 \\
+\quad clay + part-id renders & 19 & 0.035 & 0.051 & 0.021 & 0.813 & 0.772 & \textbf{0.0} & 2.15 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/blackberry.jpg}
+\caption{FruitBlackberry in the judge loop (same clay rig for all). The first script (b) runs, but its body is missing, leaving 110 floating hairs. Judge: ``the cluster of drupelet spheres forming the main body is completely absent''. After one rewrite (c) it accepts. Overlays: reference orange, output blue. Chamfer 0.036$\rightarrow$0.006.}
+\label{fig:blackberry}
+\end{figure}
+
+\textbf{Live baselines and the judge loop} (Table~\ref{tab:live}). Error feedback reaches 19/20, the lift the paper reports (0.48$\rightarrow$0.95), and is \emph{cheaper} per working output (\$0.076 vs \$0.106). Retries fix crashes, not geometry: one rescued script has 60 floating parts. Executability is noisy at n=20: two independent single-shot samples scored 10/20 and 14/20 and agreed on only 10 categories. So we compare each script before vs.\ after a round. \textbf{The judge loop improves shape where it acts.} Of the 18 running scripts, the judge accepted 11 in its first round and sent 7 back for rewriting (1--3 rounds). Paired on those 7, true-yaw Chamfer improved in 6/7 (mean 0.042$\rightarrow$0.025), and \emph{every} floating part was removed (e.g.\ FruitBlackberry 110$\rightarrow$0, Fig.~\ref{fig:blackberry}), while SigLIP-2 and DINOv3 stayed flat (4/7 and 2/7 improved). Judge calls are cheap (\$0.07 of the loop's \$2.45). Self-critique, by contrast, leaves shape unchanged. With clay and part-id renders the loop replicates this (5/6 rewrites better, floating parts removed); ranking the two needs repeated samples. More examples: Appendix~\ref{app:examples}.
+
+
+
+\textbf{What didn't work.} Quad ratio and raw part counts as metrics (saturated, misleading).
+
+\section{Assets}
+Code and run logs: \href{https://drive.google.com/drive/folders/1lLsma4oFqGyEuBrWyvgo25Nd0BsKqzdn?usp=sharing}{Google Drive folder}. One archive has the code, report source and every run's logs, scripts and scores; a second has the HTML comparison reports.
+
+\section{Timeline}
+\begin{itemize}
+\item \textbf{Nov 9--20 (Q2$'$):} render-condition sweep for the judge loop, $\geq$3 samples per category; judge calibration.
+\item \textbf{Nov 16--29 (Q1$'$):} box-modeling tools; API-validation tools scored on the 114 known failures; API-reference and materials ablations.
+\item \textbf{Nov 30--Dec 10:} full 212-category runs (error feedback, best loop, best tools) by Dec 6; final report by Dec 10.
+\end{itemize}
+
+\bibliography{refs}
+\bibliographystyle{iclr2025_conference}
+
+\section*{AI use disclosure}
+% TODO(author): edit to reflect your own usage accurately.
+An AI coding assistant (Claude Code), was used under the author's direction to write and debug the harness and loop, run and monitor experiments in the background, assist in aggregating and analyzing results, and write a first draft this report.
+
+
+\appendix
+\section{Reproduction and failure details}
+\begin{table}[h]
+\centering\small
+\caption{Reproduction: the authors' published Gemini~3.5~Flash outputs replayed through our pipeline (no API calls). Paper values span its tables.}
+\label{tab:repro}
+\setlength{\tabcolsep}{3pt}
+\resizebox{0.62\linewidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+Text$\rightarrow$3D, Gemini~3.5~Flash & Ours & Paper \\
+\midrule
+Executability (212) & 0.462 & 0.410--0.479 \\
+Chamfer, original (cond.) & 0.0675 & 0.064--0.072 \\
+SigLIP-2 (cond.) & 0.827 & 0.820--0.824$^\dagger$ \\
+Self-critique: change in SigLIP-2 (n=75) & +0.0071 & +0.0062 \\
+Self-critique: Chamfer (68 reliable) & 0.0686$\rightarrow$0.0685 & -- \\
+\bottomrule
+\multicolumn{3}{l}{\footnotesize $^\dagger$averaged over the text and image tracks.}
+\end{tabular}}
+\end{table}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{figs/failures.pdf}
+\caption{Execution failures of the 212 replayed scripts, by kind (left) and by the part of the script that raised the error (right). Materials are stripped before scoring, so the 41\% in material code are lost to code that can't affect the score.}
+\label{fig:failapp}
+\end{figure}
+
+\section{Additional loop examples}\label{app:examples}
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figs/appendix_examples.jpg}
+\caption{Two more judge-loop rewrites (same clay rig for reference and output). FlyingBird: true-yaw Chamfer 0.055$\rightarrow$0.013. BushCoral: rescued by error feedback, then two judge rounds removed 18 floating parts (Chamfer 0.055$\rightarrow$0.023). It still reads as branching coral, not the reference's fine bush, so a lower Chamfer doesn't mean a match.}
+\label{fig:appx}
+\end{figure}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\linewidth]{figs/loop_example.jpg}
+\caption{LeafPalmPlant in the 2-category pilot run (Cycles feedback renders, as seen by the judge). Judge: ``segments form a 360$^\circ$ dome; restrict to a 180--240$^\circ$ arc''; ``extend the petiole''. Chamfer 0.078$\rightarrow$0.054, SigLIP-2 0.76$\rightarrow$0.86.}
+\label{fig:loop}
+\end{figure}
+\end{document}

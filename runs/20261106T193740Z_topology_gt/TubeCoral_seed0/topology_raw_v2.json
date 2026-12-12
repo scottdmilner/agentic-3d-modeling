@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TubeCoralFactory", "verts": 156914, "edges": 313872, "faces": 156936, "tris": 0, "quads": 156936, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 156936, "cage_tris": 0, "cage_quads": 156936, "cage_ngons": 0, "subsurf_levels": 0}]}

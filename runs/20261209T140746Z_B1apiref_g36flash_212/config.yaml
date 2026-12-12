@@ -1,0 +1,18 @@
+# B1+apiref: the B1 protocol (one attempt + up to 2 error-feedback retries, no judge) with the upstream
+# Blender 5.0 API reference appended to the creator system prompt. Compared against L1_212's
+# attempt0/iter0 (20261209T020459Z_L1_g36flash_212), which used the identical creator prompt minus the
+# reference. Pre-registered analysis: harness/analyze_apiref.py. Judge settings are unused (max_iters: 0).
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml   # provider, thinking=medium, prompt_type...
+  model: gemini-3.6-flash                                       # what "3.5" is served as anyway
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 0                 # no judge rounds: stages are attempt0 (B0+apiref) and iter0 (B1+apiref)
+error_retries: 2             # per creator turn, upstream multi-turn template (B1 protocol)
+budget_usd_per_instance: 0.50
+api_reference: external/3dcodebench/prompts/blender_5_api_reference.txt
+creator_sees_renders: false
+render_condition:            # only used for the judge, which never runs here
+  - {shading: cycles_default, views: turntable4, framing: centered}

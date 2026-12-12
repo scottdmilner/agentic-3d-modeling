@@ -1,0 +1,22 @@
+# #10 self-critique control (2026-12-11), OpenRouter route. 3DCodeBench's visual self-critique protocol
+# (upstream core/runner.py visual_feedback stage; prompts visual_critique_system_prompt_text.txt +
+# visual_critique_user_template_text.txt verbatim) transplanted onto our loop, started from L1_212's iter0
+# (--init-from), so it shares the identical first running script with every judge arm.
+# Per round: upstream's own renderer (4 turntable Cycles views, 64 spp, 512 px) renders the current script; ONE
+# creator call critiques its own renders and either stops (NEEDS_FIX: NO) or returns a full corrected script.
+# A malformed/unparseable answer stops; a fix that doesn't run reverts and stops (upstream); no error retries.
+# 2 rounds, as upstream's vf2. Route-matched comparison arm: L1nofacts_or.yaml. Plan: analyze_ablation.py --plan selfcrit.
+creator:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml   # thinking=medium, as the creator in every arm
+  model: google/gemini-3.6-flash
+judge:                       # unused (no separate judge in this arm); required by run_loop.py
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+  thinking: low
+max_iters: 2
+error_retries: 2             # only used for iter0, which is inherited
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+feedback_mode: self_critique_upstream
+measured_facts: false

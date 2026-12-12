@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TableCocktailFactory", "verts": 15360, "edges": 29120, "faces": 13764, "tris": 0, "quads": 13760, "ngons": 4, "non_manifold_edges": 2048, "boundary_edges": 2048, "loose_parts": 4, "closed_parts": 1, "modifiers": [], "cage_faces": 13764, "cage_tris": 0, "cage_quads": 13760, "cage_ngons": 4, "subsurf_levels": 0}]}

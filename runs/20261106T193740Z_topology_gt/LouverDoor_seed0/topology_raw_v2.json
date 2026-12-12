@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "LouverDoorFactory", "verts": 1976, "edges": 3909, "faces": 1955, "tris": 51, "quads": 1892, "ngons": 12, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 13, "closed_parts": 13, "modifiers": [], "cage_faces": 1955, "cage_tris": 51, "cage_quads": 1892, "cage_ngons": 12, "subsurf_levels": 0}]}

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "GrassesMonocotFactory", "verts": 42922, "edges": 111409, "faces": 68522, "tris": 59669, "quads": 8851, "ngons": 2, "non_manifold_edges": 8303, "boundary_edges": 8223, "loose_parts": 34, "closed_parts": 1, "modifiers": [], "cage_faces": 68522, "cage_tris": 59669, "cage_quads": 8851, "cage_ngons": 2, "subsurf_levels": 0}]}

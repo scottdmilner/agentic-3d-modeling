@@ -1,0 +1,21 @@
+{
+ "run": "20261209T140151Z_B1apiref_smoke",
+ "sources": [],
+ "stages": {
+  "attempt0": {
+   "n": 4,
+   "computed": 4,
+   "copied": 0,
+   "copied_from": {}
+  },
+  "iter0": {
+   "n": 4,
+   "computed": 2,
+   "copied": 2,
+   "copied_from": {
+    "AgaveMonocot_seed0": "20261209T140151Z_B1apiref_smoke/attempt0",
+    "Bathtub_seed0": "20261209T140151Z_B1apiref_smoke/attempt0"
+   }
+  }
+ }
+}

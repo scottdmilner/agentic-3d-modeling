@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "StandingSink", "verts": 34130, "edges": 68142, "faces": 34024, "tris": 108, "quads": 33914, "ngons": 2, "non_manifold_edges": 240, "boundary_edges": 240, "loose_parts": 9, "closed_parts": 5, "modifiers": [], "cage_faces": 34024, "cage_tris": 108, "cage_quads": 33914, "cage_ngons": 2, "subsurf_levels": 0}]}

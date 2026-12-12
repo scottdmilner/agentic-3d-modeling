@@ -1,0 +1,22 @@
+# OpenRouter route (2026-12-09; direct Gemini prepay depleted). Identical to B1_topofacts.yaml except creator/judge provider + model.
+# Topology ladder rung 4: from L1_212's iter0 (--init-from), up to 2 repair rounds where the creator sees ONLY
+# measured topology facts about its own current model (harness/mesh_flow.py per object; no judge, no ground truth).
+# A revision is kept only if its own measured bad loop terminations go down. Plan: analyze_apiref.py --plan ladder_repair.
+creator:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml   # OpenRouter route, thinking=medium
+  model: google/gemini-3.6-flash
+judge:
+  config: harness/loop/configs/providers/openrouter_g36flash.yaml
+  model: google/gemini-3.6-flash
+  thinking: low
+max_iters: 2                 # topology-facts repair rounds after iter0
+error_retries: 2             # per creator turn, upstream multi-turn template (B1 protocol)
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+render_condition:            # only used for the judge, which never runs here
+  - {shading: cycles_default, views: turntable4, framing: centered}
+feedback_mode: topology_facts
+measured_facts: false
+topology_target: 1.0       # stop when bad loop terminations <= 1 per 100 edges
+topology_max_objects: 12

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "DoorCasingFactory", "verts": 304, "edges": 552, "faces": 250, "tris": 0, "quads": 246, "ngons": 4, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 1, "closed_parts": 1, "modifiers": [], "cage_faces": 250, "cage_tris": 0, "cage_quads": 246, "cage_ngons": 4, "subsurf_levels": 0}]}

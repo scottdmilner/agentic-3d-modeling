@@ -1,0 +1,14 @@
+Model: attempt0  (60 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [25/60]  ok=13  elapsed=2.0s
+  [50/60]  ok=27  elapsed=5.6s
+  [60/60]  ok=34  elapsed=7.3s
+
+=== shape Chamfer — attempt0 ===
+  Instances:                60
+  Generated GLBs loaded:    34
+  CD             cond=   0.0871  pen=   0.3018
+  CD (yaw-min)   cond=   0.0681  pen=   0.2502
+  Wrote /Users/scotthomework/CS329Z/project/runs/20261211T194453Z_L1nofacts_topo_init_g36flash_ladder60_or/snapshots/attempt0/_metrics/shape_chamfer.json
+
+--- stderr ---

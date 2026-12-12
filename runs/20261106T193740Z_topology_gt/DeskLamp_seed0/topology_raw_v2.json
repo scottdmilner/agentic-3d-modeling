@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "DeskLampFactory", "verts": 10546, "edges": 21368, "faces": 10840, "tris": 624, "quads": 10216, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 12, "closed_parts": 12, "modifiers": [], "cage_faces": 10840, "cage_tris": 624, "cage_quads": 10216, "cage_ngons": 0, "subsurf_levels": 0}]}

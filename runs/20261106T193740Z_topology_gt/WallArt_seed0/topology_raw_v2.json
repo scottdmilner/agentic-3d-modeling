@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "WallArtFactory", "verts": 56, "edges": 116, "faces": 62, "tris": 16, "quads": 46, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 2, "closed_parts": 2, "modifiers": [], "cage_faces": 62, "cage_tris": 16, "cage_quads": 46, "cage_ngons": 0, "subsurf_levels": 0}]}

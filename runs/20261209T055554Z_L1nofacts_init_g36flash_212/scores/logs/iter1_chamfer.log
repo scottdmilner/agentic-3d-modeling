@@ -1,0 +1,15 @@
+Model: iter1  (87 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [25/87]  ok=25  elapsed=7.9s
+  [50/87]  ok=50  elapsed=18.3s
+  [75/87]  ok=75  elapsed=27.2s
+  [87/87]  ok=87  elapsed=31.5s
+
+=== shape Chamfer — iter1 ===
+  Instances:                87
+  Generated GLBs loaded:    87
+  CD             cond=   0.0801  pen=   0.0801
+  CD (yaw-min)   cond=   0.0663  pen=   0.0663
+  Wrote /Users/milner/Documents/VSCode/CS329Z/project/runs/20261209T055554Z_L1nofacts_init_g36flash_212/snapshots/iter1/_metrics/shape_chamfer.json
+
+--- stderr ---

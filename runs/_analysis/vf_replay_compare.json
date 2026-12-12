@@ -1,0 +1,73 @@
+{
+ "source_run": "20261106T135631Z_replay_gemini-3.5-flash",
+ "note": "Indirect harness comparison for the slides: 3DCodeBench's visual self-critique (replay of the authors'",
+ "results": {
+  "all|cd_trueyaw": {
+   "n": 74,
+   "better": 27,
+   "worse": 34,
+   "ties": 13,
+   "mean_before": 0.03886,
+   "mean_after": 0.03155,
+   "p_sign": 0.4426
+  },
+  "all|floating_parts": {
+   "n": 75,
+   "better": 8,
+   "worse": 5,
+   "ties": 62,
+   "mean_before": 1.29333,
+   "mean_after": 0.44,
+   "p_sign": 0.5811
+  },
+  "reliable|cd_trueyaw": {
+   "n": 68,
+   "better": 24,
+   "worse": 32,
+   "ties": 12,
+   "mean_before": 0.03051,
+   "mean_after": 0.03003,
+   "p_sign": 0.3497
+  },
+  "reliable|floating_parts": {
+   "n": 69,
+   "better": 7,
+   "worse": 5,
+   "ties": 57,
+   "mean_before": 1.28986,
+   "mean_after": 0.42029,
+   "p_sign": 0.7744
+  }
+ },
+ "ours_L1_within_arm": {
+  "runs": [
+   "20261209T020459Z_L1_g36flash_212",
+   "20261209T080027Z_L1_init_g36flash_212_s2"
+  ],
+  "stage": "iter0 -> iter3",
+  "cd_trueyaw": {
+   "n": 208,
+   "B_better": 42,
+   "B_worse": 31,
+   "ties": 135,
+   "mean_delta": -0.00258,
+   "mean_delta_ci95": [
+    -0.00461,
+    -0.00087
+   ],
+   "p_sign": 0.24164472314075197
+  },
+  "floating_parts": {
+   "n": 207,
+   "B_better": 19,
+   "B_worse": 4,
+   "ties": 184,
+   "mean_delta": -1.38406,
+   "mean_delta_ci95": [
+    -2.72464,
+    -0.36715
+   ],
+   "p_sign": 0.002599477767944336
+  }
+ }
+}

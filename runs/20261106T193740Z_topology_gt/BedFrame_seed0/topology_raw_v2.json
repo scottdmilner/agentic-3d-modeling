@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "BedFrameFactory", "verts": 40054, "edges": 93530, "faces": 53437, "tris": 25952, "quads": 27449, "ngons": 36, "non_manifold_edges": 2264, "boundary_edges": 584, "loose_parts": 9, "closed_parts": 7, "modifiers": [], "cage_faces": 53437, "cage_tris": 25952, "cage_quads": 27449, "cage_ngons": 36, "subsurf_levels": 0}]}

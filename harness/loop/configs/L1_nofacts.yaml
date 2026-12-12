@@ -1,0 +1,20 @@
+# L1-facts ablation: identical to L1_default.yaml except measured_facts: false.
+# part_report facts are still computed and saved per round (loop/<inst>/feedback_iterK/part_report.json)
+# but are withheld from both judge and creator. The judge gets judge_system_nofacts.txt, which keeps the
+# same defect guidance (floating / penetrating parts) phrased as things to look for in the renders, so
+# the only difference from L1 is whether the measured facts are given.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 3
+error_retries: 2
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+measured_facts: false
+render_condition:
+  - {shading: cycles_default, views: turntable4, framing: centered}

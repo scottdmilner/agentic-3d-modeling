@@ -1,0 +1,18 @@
+{
+  "total_cost_usd": 0.1799,
+  "creator_cost_usd": 0.1799,
+  "judge_cost_usd": 0,
+  "per_stage_cost_usd": {
+    "attempt0": 0,
+    "iter0": 0,
+    "iter1": 0.128,
+    "iter2": 0.0519
+  },
+  "stop_reasons": {
+    "ArmChair_seed0": "max_iters",
+    "Bird_seed0": "topology_ok@2"
+  },
+  "price_warnings": [],
+  "inherited_cost_usd": 0.331,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+}

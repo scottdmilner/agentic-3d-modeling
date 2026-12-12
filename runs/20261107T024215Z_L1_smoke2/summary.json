@@ -1,0 +1,16 @@
+{
+  "total_cost_usd": 0.1587,
+  "creator_cost_usd": 0.1507,
+  "judge_cost_usd": 0.008,
+  "per_stage_cost_usd": {
+    "iter0": 0.1005,
+    "iter1": 0.0561,
+    "iter2": 0.0022,
+    "iter3": 0
+  },
+  "stop_reasons": {
+    "LeafPalmPlant_seed0": "judge_done@2",
+    "Bowl_seed0": "judge_done@1"
+  },
+  "price_warnings": []
+}

@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "WheatEarMonocotFactory", "verts": 24338, "edges": 49884, "faces": 25756, "tris": 3272, "quads": 22482, "ngons": 2, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 105, "closed_parts": 105, "modifiers": [], "cage_faces": 25756, "cage_tris": 3272, "cage_quads": 22482, "cage_ngons": 2, "subsurf_levels": 0}]}

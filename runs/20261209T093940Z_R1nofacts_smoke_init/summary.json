@@ -1,0 +1,21 @@
+{
+  "total_cost_usd": 0.1192,
+  "creator_cost_usd": 0.0976,
+  "judge_cost_usd": 0.0216,
+  "per_stage_cost_usd": {
+    "attempt0": 0,
+    "iter0": 0,
+    "iter1": 0.1092,
+    "iter2": 0.01,
+    "iter3": 0
+  },
+  "stop_reasons": {
+    "BushCoral_seed0": "judge_done@2",
+    "AgaveMonocot_seed0": "judge_done@2",
+    "Dishwasher_seed0": "never_executed",
+    "Boulder_seed0": "judge_done@2"
+  },
+  "price_warnings": [],
+  "inherited_cost_usd": 0.3218,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+}

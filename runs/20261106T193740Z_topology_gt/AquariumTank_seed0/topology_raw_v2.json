@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "AquariumTank", "verts": 169300, "edges": 338152, "faces": 169076, "tris": 0, "quads": 169076, "ngons": 0, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 135, "closed_parts": 135, "modifiers": [], "cage_faces": 169076, "cage_tris": 0, "cage_quads": 169076, "cage_ngons": 0, "subsurf_levels": 0}]}

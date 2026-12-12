@@ -1,0 +1,9 @@
+stage,instance,status,creator_calls,creator_cost_usd,judge_calls,judge_cost_usd,input_tokens,output_tokens,thoughts_tokens,total_tokens,cache_read_tokens,cache_creation_tokens,cost_usd,served_models,critique_iters
+iter0,Bowl_seed0,OK,1,0.052712,0,0,982,2202,11658,14842,0,0,0.052712,gemini-3.6-flash,0
+iter1,Bowl_seed0,OK,0,0,1,0.001716,1798,98,0,1896,0,0,0.001716,gemini-3.6-flash,0
+iter2,Bowl_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+iter3,Bowl_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,0
+iter0,LeafPalmPlant_seed0,OK,1,0.04774,0,0,973,3751,8785,13509,0,0,0.04774,gemini-3.6-flash,1
+iter1,LeafPalmPlant_seed0,OK,1,0.050263,1,0.004154,7016,3917,9191,20124,0,0,0.054417,gemini-3.6-flash,1
+iter2,LeafPalmPlant_seed0,OK,0,0,1,0.002163,1794,109,109,2012,0,0,0.002163,gemini-3.6-flash,1
+iter3,LeafPalmPlant_seed0,OK,0,0,0,0,0,0,0,0,0,0,0,,1

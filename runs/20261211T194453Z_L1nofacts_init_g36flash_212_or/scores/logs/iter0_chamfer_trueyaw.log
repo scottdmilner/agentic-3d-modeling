@@ -1,0 +1,3 @@
+{"n": 90, "n_ok": 86, "seeds": 3, "axis": "Y (turntable yaw, Y-up GLB)", "cd_trueyaw_cond_mean": 0.04863877275140665, "cd_upstream_axis_cond_mean": 0.0810793002742668, "cd_rot24_cond_mean": 0.0364621558415242}
+
+--- stderr ---

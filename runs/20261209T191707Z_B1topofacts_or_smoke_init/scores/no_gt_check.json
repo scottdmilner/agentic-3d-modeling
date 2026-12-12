@@ -1,0 +1,15 @@
+{
+ "run": "20261209T191707Z_B1topofacts_or_smoke_init",
+ "fail": [],
+ "warn": [],
+ "checked": {
+  "instances": 2,
+  "prompts": 3,
+  "images": 0,
+  "unique_scripts": 7,
+  "gt_reference_images_hashed": 8,
+  "prompt_type": null,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+ },
+ "status": "PASS"
+}

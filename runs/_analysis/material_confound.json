@@ -1,0 +1,208 @@
+{
+ "note": "Free analysis #1 (2026-12-11, post hoc, exploratory): how much of the first-attempt executability gain of",
+ "baseline": "20261209T020459Z_L1_g36flash_212",
+ "material_regex": "\\.materials\\.append\\(|\\.active_material\\s*=|material_slots\\[.*\\]\\.material\\s*=|\\.data\\.materials\\[\\d+\\]\\s*=",
+ "baseline_summary": {
+  "material_code_rate": 0.8019,
+  "exec_by_material_code": {
+   "writes_material": {
+    "n": 170,
+    "exec_rate": 0.5471
+   },
+   "no_material": {
+    "n": 42,
+    "exec_rate": 0.6905
+   }
+  },
+  "failures_by_domain": {
+   "geometry": 48,
+   "other": 29,
+   "material": 13
+  }
+ },
+ "arms": {
+  "B1+apiref": {
+   "run": "20261209T140746Z_B1apiref_g36flash_212",
+   "summary": {
+    "material_code_rate": 0.4198,
+    "exec_by_material_code": {
+     "writes_material": {
+      "n": 89,
+      "exec_rate": 0.6742
+     },
+     "no_material": {
+      "n": 123,
+      "exec_rate": 0.7073
+     }
+    },
+    "failures_by_domain": {
+     "other": 17,
+     "geometry": 42,
+     "material": 5,
+     "unknown": 1
+    }
+   },
+   "all": {
+    "raw_exec": {
+     "n": 212,
+     "A_rate": 0.5755,
+     "B_rate": 0.6934,
+     "B_gained": 58,
+     "B_lost": 33,
+     "p_mcnemar": 0.011456340539425671
+    },
+    "material_neutral_exec": {
+     "n": 212,
+     "A_rate": 0.6368,
+     "B_rate": 0.717,
+     "B_gained": 51,
+     "B_lost": 34,
+     "p_mcnemar": 0.08205429958748713
+    }
+   },
+   "organic": {
+    "raw_exec": {
+     "n": 108,
+     "A_rate": 0.6296,
+     "B_rate": 0.6852,
+     "B_gained": 26,
+     "B_lost": 20,
+     "p_mcnemar": 0.4613911821367651
+    },
+    "material_neutral_exec": {
+     "n": 108,
+     "A_rate": 0.6944,
+     "B_rate": 0.7315,
+     "B_gained": 23,
+     "B_lost": 19,
+     "p_mcnemar": 0.6439689563703723
+    }
+   },
+   "manufactured": {
+    "raw_exec": {
+     "n": 104,
+     "A_rate": 0.5192,
+     "B_rate": 0.7019,
+     "B_gained": 32,
+     "B_lost": 13,
+     "p_mcnemar": 0.00660882284228137
+    },
+    "material_neutral_exec": {
+     "n": 104,
+     "A_rate": 0.5769,
+     "B_rate": 0.7019,
+     "B_gained": 28,
+     "B_lost": 15,
+     "p_mcnemar": 0.0659940344557981
+    }
+   },
+   "neither_writes_material": {
+    "n": 38,
+    "A_rate": 0.6579,
+    "B_rate": 0.5789,
+    "B_gained": 6,
+    "B_lost": 9,
+    "p_mcnemar": 0.60723876953125
+   },
+   "both_write_material": {
+    "n": 85,
+    "A_rate": 0.5529,
+    "B_rate": 0.6824,
+    "B_gained": 27,
+    "B_lost": 16,
+    "p_mcnemar": 0.12628947438543037
+   }
+  },
+  "B1+T3": {
+   "run": "20261209T163105Z_B1T3_g36flash_212",
+   "summary": {
+    "material_code_rate": 0.3821,
+    "exec_by_material_code": {
+     "writes_material": {
+      "n": 81,
+      "exec_rate": 0.7037
+     },
+     "no_material": {
+      "n": 131,
+      "exec_rate": 0.7328
+     }
+    },
+    "failures_by_domain": {
+     "other": 13,
+     "geometry": 42,
+     "material": 4
+    }
+   },
+   "all": {
+    "raw_exec": {
+     "n": 212,
+     "A_rate": 0.5755,
+     "B_rate": 0.7217,
+     "B_gained": 62,
+     "B_lost": 31,
+     "p_mcnemar": 0.0017127644224002388
+    },
+    "material_neutral_exec": {
+     "n": 212,
+     "A_rate": 0.6368,
+     "B_rate": 0.7406,
+     "B_gained": 56,
+     "B_lost": 34,
+     "p_mcnemar": 0.02630166513112228
+    }
+   },
+   "organic": {
+    "raw_exec": {
+     "n": 108,
+     "A_rate": 0.6296,
+     "B_rate": 0.7037,
+     "B_gained": 26,
+     "B_lost": 18,
+     "p_mcnemar": 0.2912152365458951
+    },
+    "material_neutral_exec": {
+     "n": 108,
+     "A_rate": 0.6944,
+     "B_rate": 0.7315,
+     "B_gained": 23,
+     "B_lost": 19,
+     "p_mcnemar": 0.6439689563703723
+    }
+   },
+   "manufactured": {
+    "raw_exec": {
+     "n": 104,
+     "A_rate": 0.5192,
+     "B_rate": 0.7404,
+     "B_gained": 36,
+     "B_lost": 13,
+     "p_mcnemar": 0.001402688503695515
+    },
+    "material_neutral_exec": {
+     "n": 104,
+     "A_rate": 0.5769,
+     "B_rate": 0.75,
+     "B_gained": 33,
+     "B_lost": 15,
+     "p_mcnemar": 0.013283281562245008
+    }
+   },
+   "neither_writes_material": {
+    "n": 40,
+    "A_rate": 0.7,
+    "B_rate": 0.775,
+    "B_gained": 8,
+    "B_lost": 5,
+    "p_mcnemar": 0.5810546875
+   },
+   "both_write_material": {
+    "n": 79,
+    "A_rate": 0.5949,
+    "B_rate": 0.6962,
+    "B_gained": 22,
+    "B_lost": 14,
+    "p_mcnemar": 0.2429849540349096
+   }
+  }
+ }
+}

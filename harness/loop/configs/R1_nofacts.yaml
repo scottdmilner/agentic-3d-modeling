@@ -1,0 +1,21 @@
+# R1-facts: L1-facts (measured_facts: false) with R1's judge renders: clay (turntable4 + ortho3) and
+# part-id contact sheets instead of the default Cycles look. Paired against L1_nofacts runs from the same
+# iter0 (run_loop.py --init-from), so the only difference from L1-facts is render_condition + the one
+# paragraph in judge_system_nofacts_renders.txt explaining what clay / ortho / part-id renders show.
+creator:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+judge:
+  config: external/3dcodebench/configs/gemini_3_5_flash.yaml
+  model: gemini-3.6-flash
+  thinking: low
+max_iters: 3
+error_retries: 2
+budget_usd_per_instance: 0.50
+api_reference: null
+creator_sees_renders: false
+measured_facts: false
+judge_prompt: judge_system_nofacts_renders.txt
+render_condition:
+  - {shading: clay, views: turntable4+ortho3, framing: centered}
+  - {shading: part_ids, views: turntable4, framing: centered}

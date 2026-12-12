@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TreeBaseCoralFactory", "verts": 49203, "edges": 112987, "faces": 63120, "tris": 23161, "quads": 39959, "ngons": 0, "non_manifold_edges": 2226, "boundary_edges": 89, "loose_parts": 7, "closed_parts": 4, "modifiers": [], "cage_faces": 63120, "cage_tris": 23161, "cage_quads": 39959, "cage_ngons": 0, "subsurf_levels": 0}]}

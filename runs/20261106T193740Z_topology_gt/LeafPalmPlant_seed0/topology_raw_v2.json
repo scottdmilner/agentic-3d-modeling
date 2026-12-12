@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "LeafPalmPlantFactory", "verts": 18816, "edges": 37245, "faces": 18452, "tris": 624, "quads": 17828, "ngons": 0, "non_manifold_edges": 1306, "boundary_edges": 1306, "loose_parts": 23, "closed_parts": 11, "modifiers": [], "cage_faces": 18452, "cage_tris": 624, "cage_quads": 17828, "cage_ngons": 0, "subsurf_levels": 0}]}

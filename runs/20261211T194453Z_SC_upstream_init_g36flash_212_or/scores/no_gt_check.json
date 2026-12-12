@@ -1,0 +1,43 @@
+{
+ "run": "20261211T194453Z_SC_upstream_init_g36flash_212_or",
+ "fail": [],
+ "warn": [
+  {
+   "inst": "Balloon_seed0",
+   "check": "E",
+   "file": "iter1.selfcrit.prompt.txt",
+   "n_lines": 1,
+   "examples": [
+    "bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)"
+   ]
+  },
+  {
+   "inst": "FanCoral_seed0",
+   "check": "E",
+   "file": "iter1.selfcrit.prompt.txt",
+   "n_lines": 1,
+   "examples": [
+    "curve_data.bevel_depth = 0.001"
+   ]
+  },
+  {
+   "inst": "FanCoral_seed0",
+   "check": "E",
+   "file": "iter2.selfcrit.prompt.txt",
+   "n_lines": 1,
+   "examples": [
+    "curve_data.bevel_depth = 0.001"
+   ]
+  }
+ ],
+ "checked": {
+  "instances": 212,
+  "prompts": 354,
+  "images": 1416,
+  "unique_scripts": 560,
+  "gt_reference_images_hashed": 848,
+  "prompt_type": null,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+ },
+ "status": "PASS"
+}

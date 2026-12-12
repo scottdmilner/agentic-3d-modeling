@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TV", "verts": 2328, "edges": 4502, "faces": 2184, "tris": 312, "quads": 1871, "ngons": 1, "non_manifold_edges": 576, "boundary_edges": 576, "loose_parts": 13, "closed_parts": 1, "modifiers": [], "cage_faces": 2184, "cage_tris": 312, "cage_quads": 1871, "cage_ngons": 1, "subsurf_levels": 0}]}

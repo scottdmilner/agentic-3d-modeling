@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Pants", "verts": 11010, "edges": 21796, "faces": 10784, "tris": 0, "quads": 10784, "ngons": 0, "non_manifold_edges": 456, "boundary_edges": 456, "loose_parts": 2, "closed_parts": 0, "modifiers": [], "cage_faces": 10784, "cage_tris": 0, "cage_quads": 10784, "cage_ngons": 0, "subsurf_levels": 0}]}

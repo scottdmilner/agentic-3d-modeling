@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "TaroMonocotFactory", "verts": 92941, "edges": 243729, "faces": 150801, "tris": 118234, "quads": 32555, "ngons": 12, "non_manifold_edges": 2539, "boundary_edges": 2421, "loose_parts": 13, "closed_parts": 1, "modifiers": [], "cage_faces": 150801, "cage_tris": 118234, "cage_quads": 32555, "cage_ngons": 12, "subsurf_levels": 0}]}

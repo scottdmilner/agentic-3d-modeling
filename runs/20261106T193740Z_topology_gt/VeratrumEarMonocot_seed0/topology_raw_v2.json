@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "VeratrumEarMonocotFactory", "verts": 6548, "edges": 15480, "faces": 8934, "tris": 7276, "quads": 1656, "ngons": 2, "non_manifold_edges": 2852, "boundary_edges": 2668, "loose_parts": 93, "closed_parts": 1, "modifiers": [], "cage_faces": 8934, "cage_tris": 7276, "cage_quads": 1656, "cage_ngons": 2, "subsurf_levels": 0}]}

@@ -1,0 +1,12 @@
+Model: attempt0  (20 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [20/20]  ok=12  elapsed=2.0s
+
+=== shape Chamfer — attempt0 ===
+  Instances:                20
+  Generated GLBs loaded:    12
+  CD             cond=   0.0469  pen=   0.0936
+  CD (yaw-min)   cond=   0.0364  pen=   0.0867
+  Wrote /Users/scotthomework/CS329Z/project/runs/20261209T033310Z_L1_g36flash_20_s3/snapshots/attempt0/_metrics/shape_chamfer.json
+
+--- stderr ---

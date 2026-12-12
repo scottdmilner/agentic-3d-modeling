@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "LeafBananaTreeFactory", "verts": 25281, "edges": 50558, "faces": 25280, "tris": 320, "quads": 24960, "ngons": 0, "non_manifold_edges": 316, "boundary_edges": 316, "loose_parts": 3, "closed_parts": 2, "modifiers": [], "cage_faces": 25280, "cage_tris": 320, "cage_quads": 24960, "cage_ngons": 0, "subsurf_levels": 0}]}

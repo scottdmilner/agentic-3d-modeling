@@ -1,0 +1,40 @@
+{
+ "run": "20261209T191707Z_B1topofacts_or_smoke_init",
+ "sources": [
+  "runs/20261209T020459Z_L1_g36flash_212"
+ ],
+ "stages": {
+  "attempt0": {
+   "n": 2,
+   "computed": 0,
+   "copied": 2,
+   "copied_from": {
+    "ArmChair_seed0": "20261209T020459Z_L1_g36flash_212/attempt0",
+    "Bird_seed0": "20261209T020459Z_L1_g36flash_212/attempt0"
+   }
+  },
+  "iter0": {
+   "n": 2,
+   "computed": 0,
+   "copied": 2,
+   "copied_from": {
+    "ArmChair_seed0": "20261209T020459Z_L1_g36flash_212/iter0",
+    "Bird_seed0": "20261209T020459Z_L1_g36flash_212/iter0"
+   }
+  },
+  "iter1": {
+   "n": 2,
+   "computed": 2,
+   "copied": 0,
+   "copied_from": {}
+  },
+  "iter2": {
+   "n": 2,
+   "computed": 1,
+   "copied": 1,
+   "copied_from": {
+    "Bird_seed0": "20261209T191707Z_B1topofacts_or_smoke_init/iter1"
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "total_cost_usd": 0.1947,
+  "creator_cost_usd": 0.1947,
+  "judge_cost_usd": 0,
+  "per_stage_cost_usd": {
+    "attempt0": 0,
+    "iter0": 0,
+    "iter1": 0.1224,
+    "iter2": 0.0723
+  },
+  "stop_reasons": {
+    "Bird_seed0": "fix_failed_reverted@1",
+    "Bowl_seed0": "self_critique_done@2",
+    "ArmChair_seed0": "max_iters",
+    "Sink_seed0": "self_critique_done@2"
+  },
+  "price_warnings": [],
+  "inherited_cost_usd": 0.526,
+  "init_from": "20261209T020459Z_L1_g36flash_212"
+}

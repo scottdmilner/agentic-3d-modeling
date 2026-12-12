@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "Shirt", "verts": 33215, "edges": 65596, "faces": 32336, "tris": 0, "quads": 32336, "ngons": 0, "non_manifold_edges": 1848, "boundary_edges": 1848, "loose_parts": 2, "closed_parts": 0, "modifiers": [], "cage_faces": 32336, "cage_tris": 0, "cage_quads": 32336, "cage_ngons": 0, "subsurf_levels": 0}]}

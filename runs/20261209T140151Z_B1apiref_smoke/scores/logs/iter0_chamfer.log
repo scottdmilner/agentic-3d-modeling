@@ -1,0 +1,12 @@
+Model: iter0  (2 instances)
+Sampling 8192 points per cloud, normalize unit-sphere, 4-yaw alignment.
+  [2/2]  ok=1  elapsed=0.2s
+
+=== shape Chamfer — iter0 ===
+  Instances:                2
+  Generated GLBs loaded:    1
+  CD             cond=   0.0731  pen=   0.0914
+  CD (yaw-min)   cond=   0.0674  pen=   0.0843
+  Wrote /Users/scotthomework/CS329Z/project/runs/20261209T140151Z_B1apiref_smoke/snapshots/iter0/_metrics/shape_chamfer.json
+
+--- stderr ---

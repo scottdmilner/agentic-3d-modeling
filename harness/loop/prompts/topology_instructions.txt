@@ -1,0 +1,17 @@
+# === Modeling requirements: clean topology ===
+
+Build the object the way a careful 3D modeler would, with clean quad topology:
+- Model each physical part as ONE connected mesh. Parts that are one piece in a real object (table legs and top,
+  a chair frame, a mug and its handle, a trunk and its branches) should be one mesh, built from a base shape by
+  extruding faces (bmesh.ops.extrude_face_region / extrude_discrete_faces, bmesh.ops.inset_region), not separate
+  primitives pushed into each other. Genuinely separate pieces (cushions, drawers, lids) may be separate objects
+  that touch; never leave gaps between parts that should touch.
+- Use quads: avoid triangles and n-gons. Do not use triangle-fan or n-gon caps (cylinders created with fan or
+  n-gon caps, cones with a center vertex): close round ends with quads, e.g. inset the end ring and fill with a
+  quad strip or grid. Avoid UV spheres (their poles have very high valence); build round forms from a subdivided
+  cube or a quad grid, optionally with a Subdivision Surface modifier on a low-poly quad cage.
+- Keep edge loops continuous: rings around limbs and stems, loops along edges of furniture; avoid poles of
+  valence 6 or more.
+- Round and tubular parts: revolve a profile (a ring of vertices stepped along the axis, quads between rings) or
+  sweep a ring along a path, instead of stacking primitives.
+These requirements are about how you build the geometry; the object must still match the description.

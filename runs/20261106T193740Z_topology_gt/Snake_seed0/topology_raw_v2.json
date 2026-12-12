@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "SnakeFactory", "verts": 4019, "edges": 8058, "faces": 4048, "tris": 122, "quads": 3926, "ngons": 0, "non_manifold_edges": 46, "boundary_edges": 46, "loose_parts": 5, "closed_parts": 4, "modifiers": [], "cage_faces": 4048, "cage_tris": 122, "cage_quads": 3926, "cage_ngons": 0, "subsurf_levels": 0}]}

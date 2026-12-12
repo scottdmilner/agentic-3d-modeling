@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "PrickyPearCactus", "verts": 8192, "edges": 16256, "faces": 8072, "tris": 0, "quads": 8064, "ngons": 8, "non_manifold_edges": 0, "boundary_edges": 0, "loose_parts": 4, "closed_parts": 4, "modifiers": [], "cage_faces": 8072, "cage_tris": 0, "cage_quads": 8064, "cage_ngons": 8, "subsurf_levels": 0}]}

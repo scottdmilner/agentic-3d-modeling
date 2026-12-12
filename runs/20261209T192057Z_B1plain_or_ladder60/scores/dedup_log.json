@@ -1,0 +1,46 @@
+{
+ "run": "20261209T192057Z_B1plain_or_ladder60",
+ "sources": [],
+ "stages": {
+  "attempt0": {
+   "n": 60,
+   "computed": 60,
+   "copied": 0,
+   "copied_from": {}
+  },
+  "iter0": {
+   "n": 60,
+   "computed": 33,
+   "copied": 27,
+   "copied_from": {
+    "Bed_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Book_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Bowl_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "BoxComforter_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "CabinetDoorBase_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "CeilingLight_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Comforter_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "CurvedStaircase_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Fish_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "FlowerPlant_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "GlobularBaseCactus_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "GlobularCactus_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "LargePlantContainer_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "LeafGinko_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "LeafPalmPlant_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "LeafPine_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Microwave_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Monitor_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "PrickyPearBaseCactus_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Rack_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "ReedMonocot_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "SingleCabinet_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "SpatulaBase_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "Spoon_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "TussockMonocot_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "UShapedStaircase_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0",
+    "VeratrumBranchMonocot_seed0": "20261209T192057Z_B1plain_or_ladder60/attempt0"
+   }
+  }
+ }
+}

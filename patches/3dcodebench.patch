@@ -1,0 +1,281 @@
+diff --git a/configs/claude_haiku_4_5.yaml b/configs/claude_haiku_4_5.yaml
+index 08050f3..6e3c090 100644
+--- a/configs/claude_haiku_4_5.yaml
++++ b/configs/claude_haiku_4_5.yaml
+@@ -3,7 +3,7 @@
+ 
+ # --- Auth ---
+ provider: anthropic
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${ANTHROPIC_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ # --- Model & generation ---
+ model: claude-haiku-4-5
+diff --git a/configs/claude_opus_4_7.yaml b/configs/claude_opus_4_7.yaml
+index 91fa66f..6de4412 100644
+--- a/configs/claude_opus_4_7.yaml
++++ b/configs/claude_opus_4_7.yaml
+@@ -3,7 +3,7 @@
+ 
+ # --- Auth ---
+ provider: anthropic
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${ANTHROPIC_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ # --- Model & generation ---
+ model: claude-opus-4-7
+diff --git a/configs/claude_sonnet_4_6.yaml b/configs/claude_sonnet_4_6.yaml
+index 206d71f..4ad9789 100644
+--- a/configs/claude_sonnet_4_6.yaml
++++ b/configs/claude_sonnet_4_6.yaml
+@@ -3,7 +3,7 @@
+ 
+ # --- Auth ---
+ provider: anthropic
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${ANTHROPIC_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ # --- Model & generation ---
+ model: claude-sonnet-4-6
+diff --git a/configs/gpt_5_4.yaml b/configs/gpt_5_4.yaml
+index d94799e..7120e07 100644
+--- a/configs/gpt_5_4.yaml
++++ b/configs/gpt_5_4.yaml
+@@ -2,7 +2,7 @@
+ # Pass to run_inference.py:  python run_inference.py --config config/gpt_5_4.yaml
+ 
+ provider: openai
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${OPENAI_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ model: gpt-5.4
+ # GPT-5.x: temperature ignored (only 1 accepted); adapter omits it.
+diff --git a/configs/gpt_5_4_mini.yaml b/configs/gpt_5_4_mini.yaml
+index a2133d6..b10357a 100644
+--- a/configs/gpt_5_4_mini.yaml
++++ b/configs/gpt_5_4_mini.yaml
+@@ -2,7 +2,7 @@
+ # Pass to run_inference.py:  python run_inference.py --config config/gpt_5_4_mini.yaml
+ 
+ provider: openai
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${OPENAI_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ model: gpt-5.4-mini
+ # GPT-5.x reasoning models accept only temperature=1 (default); the adapter
+diff --git a/configs/gpt_5_4_nano.yaml b/configs/gpt_5_4_nano.yaml
+index 35e0a19..5b34e45 100644
+--- a/configs/gpt_5_4_nano.yaml
++++ b/configs/gpt_5_4_nano.yaml
+@@ -2,7 +2,7 @@
+ # Pass to run_inference.py:  python run_inference.py --config config/gpt_5_4_nano.yaml
+ 
+ provider: openai
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${OPENAI_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ model: gpt-5.4-nano
+ # GPT-5.x: temperature ignored (only 1 accepted); adapter omits it.
+diff --git a/configs/gpt_5_5.yaml b/configs/gpt_5_5.yaml
+index d4306d8..f3ab035 100644
+--- a/configs/gpt_5_5.yaml
++++ b/configs/gpt_5_5.yaml
+@@ -3,7 +3,7 @@
+ 
+ # --- Auth ---
+ provider: openai
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${OPENAI_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ # --- Model & generation ---
+ model: gpt-5.5
+diff --git a/configs/gpt_5_5_pro.yaml b/configs/gpt_5_5_pro.yaml
+index 7bbcce6..2330aeb 100644
+--- a/configs/gpt_5_5_pro.yaml
++++ b/configs/gpt_5_5_pro.yaml
+@@ -7,7 +7,7 @@
+ 
+ # --- Auth ---
+ provider: openai
+-api_key: ${GEMINI_API_KEY}  # set via env var (or replace this placeholder)
++api_key: ${OPENAI_API_KEY}  # set via env var (or replace this placeholder)
+ 
+ # --- Model & generation ---
+ model: gpt-5.5-pro
+diff --git a/core/feedback.py b/core/feedback.py
+index 1b17df4..7cc7f76 100644
+--- a/core/feedback.py
++++ b/core/feedback.py
+@@ -15,7 +15,7 @@ Design choices:
+ from pathlib import Path
+ from typing import Union
+ 
+-_TEMPLATE_PATH = Path(__file__).resolve().parent.parent / "prompt" / "render_feedback_user_template.txt"
++_TEMPLATE_PATH = Path(__file__).resolve().parent.parent / "prompts" / "multi_turn_feedback_template.txt"
+ 
+ # Hard cap on the error text fed back to the model. Blender tracebacks +
+ # scene dumps can be tens of KB; truncating preserves head + tail (the
+diff --git a/core/providers.py b/core/providers.py
+index 51faf24..bcbed6a 100644
+--- a/core/providers.py
++++ b/core/providers.py
+@@ -293,6 +293,7 @@ def call_gemini(ctx, settings, system_prompt, user_content):
+         "thoughts_tokens": getattr(u, "thoughts_token_count", None),
+         "total_tokens":    getattr(u, "total_token_count", None),
+     } if u else {}
++    usage["served_model"] = getattr(resp, "model_version", None)  # cs329z
+     # Extract thinking content for caller (saved selectively to keep disk small)
+     thoughts_text = ""
+     try:
+@@ -327,7 +328,7 @@ def call_anthropic(ctx, settings, system_prompt, user_content):
+     }
+     if effort is None:
+         kwargs["thinking"] = {"type": "disabled"}
+-    elif "haiku" in settings.model:
++    elif "haiku-4" in settings.model:  # cs329z: Haiku 5.5 is adaptive-only (budget_tokens -> 400)
+         # Haiku 4.5: only enabled + budget_tokens (no effort param).
+         budget = min(ANTHROPIC_THINKING_BUDGET[effort],
+                      settings.max_output_tokens - 1024)
+@@ -335,7 +336,7 @@ def call_anthropic(ctx, settings, system_prompt, user_content):
+     else:
+         # Sonnet 4.6 / Opus 4.5+: adaptive + output_config.effort.
+         # Sonnet 4.6 rejects xhigh (Opus-only); clamp to max for Sonnet.
+-        if effort == "xhigh" and "opus" not in settings.model:
++        if effort == "xhigh" and "sonnet-4-6" in settings.model:  # cs329z: only Sonnet 4.6 lacks xhigh
+             effort = "max"
+         kwargs["thinking"] = {"type": "adaptive"}
+         kwargs["output_config"] = {"effort": effort}
+@@ -373,6 +374,7 @@ def call_anthropic(ctx, settings, system_prompt, user_content):
+         "input_tokens":          base_in,
+         "output_tokens":         out_tok,
+         "thoughts_tokens":       None,   # Anthropic does not split thinking tokens out
++        "served_model":          getattr(resp, "model", None),  # cs329z
+         "total_tokens":          base_in + cache_r + cache_w + out_tok,
+         "cache_read_tokens":     cache_r,
+         "cache_creation_tokens": cache_w,
+@@ -448,6 +450,7 @@ def call_openai_responses(ctx, settings, system_prompt, user_content):
+         "input_tokens":      in_tok - cached,
+         "output_tokens":     visible,
+         "thoughts_tokens":   reasoning,
++        "served_model":      getattr(resp, "model", None),  # cs329z
+         "total_tokens":      getattr(u, "total_tokens", in_tok + out_tok),
+         "cache_read_tokens": cached,
+     }
+@@ -501,6 +504,7 @@ def call_openai(ctx, settings, system_prompt, user_content):
+         "input_tokens":      prompt_tok - cached,
+         "output_tokens":     visible,
+         "thoughts_tokens":   reasoning,
++        "served_model":      getattr(resp, "model", None),  # cs329z
+         "total_tokens":      getattr(u, "total_tokens", prompt_tok + completion),
+         "cache_read_tokens": cached,
+     }
+diff --git a/core/runner.py b/core/runner.py
+index 9d90c30..52fd707 100644
+--- a/core/runner.py
++++ b/core/runner.py
+@@ -55,7 +55,7 @@ REPO_ROOT = CORE_DIR.parent
+ DEFAULT_DATA_DIR = REPO_ROOT / "benchmark" / "categories"
+ DEFAULT_PROMPT_DIR = REPO_ROOT / "prompts"
+ DEFAULT_OUTPUT_ROOT = REPO_ROOT / "results"
+-DEFAULT_LOG_ROOT = REPO_ROOT / "logs"
++DEFAULT_LOG_ROOT = Path(os.environ["TDCB_LOG_ROOT"]) if os.environ.get("TDCB_LOG_ROOT") else REPO_ROOT / "logs"  # cs329z: let run wrapper capture logs
+ # Kept for back-compat with code below that still references EVAL_ROOT for utils paths.
+ EVAL_ROOT = CORE_DIR
+ 
+@@ -320,6 +320,11 @@ def _accumulate_usage(record, usage, dt):
+         if v is None:
+             continue
+         record[k] = (record.get(k) or 0) + v
++    # cs329z: record the model that actually answered (aliases can silently
++    # redirect, e.g. gemini-3.5-flash -> gemini-3.6-flash)
++    served = usage.get("served_model")
++    if served and served not in record.setdefault("served_models", []):
++        record["served_models"].append(served)
+ 
+ 
+ def _archive_failed_render(out_dir, attempt_idx):
+@@ -828,6 +833,23 @@ def process_one_visual_feedback(ctx, settings, _system_prompt_unused, output_dir
+     _finalise_cost(record, settings)
+     log_path.write_text(json.dumps(record, indent=2) + "\n")
+ 
++    # cs329z patch: the upstream loop never re-exported the GLB, so shape
++    # metrics (Chamfer / Uni3D) silently scored the *baseline* mesh. If the
++    # final code differs from the baseline, archive the baseline GLB and
++    # export the final one.
++    if getattr(settings, "glb_export", False) and code_path.read_text() != baseline_code:
++        glb_dir = out_dir / "glb"
++        hist = out_dir / "glb_history" / "attempt0"
++        if glb_dir.exists():
++            if hist.exists():
++                shutil.rmtree(glb_dir)
++            else:
++                hist.parent.mkdir(parents=True, exist_ok=True)
++                shutil.move(str(glb_dir), str(hist))
++        _export_glb_for_instance(out_dir, name, settings.blender_path, settings.glb_timeout)
++        record["glb_reexported"] = True
++        log_path.write_text(json.dumps(record, indent=2) + "\n")
++
+     cost_s = f"${record['cost_usd']:.5f}" if record.get("cost_usd") is not None else "?"
+     decisions = "/".join(c["decision"] for c in record["critique_history"]) or "(no calls)"
+     extra = f", iters={len(record['critique_history'])}({decisions})"
+diff --git a/core/visual_critique.py b/core/visual_critique.py
+index 91a82a3..2cbfbcc 100644
+--- a/core/visual_critique.py
++++ b/core/visual_critique.py
+@@ -14,7 +14,7 @@ import re
+ from pathlib import Path
+ from typing import Optional, Tuple, Union, List
+ 
+-_PROMPT_DIR = Path(__file__).resolve().parent.parent / "prompt"
++_PROMPT_DIR = Path(__file__).resolve().parent.parent / "prompts"
+ _USER_TEMPLATE = {
+     "text_to_3d":  _PROMPT_DIR / "visual_critique_user_template_text.txt",
+     "image_to_3d": _PROMPT_DIR / "visual_critique_user_template_image.txt",
+diff --git a/prompts/visual_critique_user_template_image.txt b/prompts/visual_critique_user_template_image.txt
+new file mode 100644
+index 0000000..2998ff3
+--- /dev/null
++++ b/prompts/visual_critique_user_template_image.txt
+@@ -0,0 +1,17 @@
++# Your previous code
++
++```python
++{prev_code}
++```
++
++# Images
++
++Attached below, in order:
++1. The 4 ORIGINAL reference images of the target object (azimuths 45°, 135°, 225°, 315°).
++2. The 4 RENDERED views of what your script above actually produces, from the same 4 azimuths.
++
++# Iteration
++
++This is revision {iter_num} of at most {max_iter}.
++
++Compare your renders to the reference images directly, then respond using exactly one of the two patterns given in the system prompt (Pattern A: `NEEDS_FIX: NO`, or Pattern B: `NEEDS_FIX: YES` with an assessment and the full corrected script inside `<code>...</code>`).
+diff --git a/prompts/visual_critique_user_template_text.txt b/prompts/visual_critique_user_template_text.txt
+new file mode 100644
+index 0000000..035c595
+--- /dev/null
++++ b/prompts/visual_critique_user_template_text.txt
+@@ -0,0 +1,19 @@
++# Original task
++
++{original_task_block}
++
++# Your previous code
++
++```python
++{prev_code}
++```
++
++# Rendered result
++
++The 4 images attached below are renders of what the script above actually produces, from turntable azimuths 45°, 135°, 225° and 315°.
++
++# Iteration
++
++This is revision {iter_num} of at most {max_iter}.
++
++Compare the renders against the original task description, then respond using exactly one of the two patterns given in the system prompt (Pattern A: `NEEDS_FIX: NO`, or Pattern B: `NEEDS_FIX: YES` with an assessment and the full corrected script inside `<code>...</code>`).

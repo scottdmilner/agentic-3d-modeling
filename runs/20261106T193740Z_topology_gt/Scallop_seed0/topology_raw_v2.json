@@ -1,0 +1,1 @@
+{"status": "OK", "error": null, "objects": [{"name": "ScallopFactory", "verts": 132148, "edges": 263248, "faces": 131104, "tris": 0, "quads": 131104, "ngons": 0, "non_manifold_edges": 2080, "boundary_edges": 2080, "loose_parts": 4, "closed_parts": 0, "modifiers": [], "cage_faces": 131104, "cage_tris": 0, "cage_quads": 131104, "cage_ngons": 0, "subsurf_levels": 0}]}
