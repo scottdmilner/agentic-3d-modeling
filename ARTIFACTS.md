@@ -5,7 +5,7 @@ Links to the evidence behind the report. Every number in the report traces to a 
 | Artifact | Link | Contents |
 |---|---|---|
 | Code (this repo) | https://github.com/scottdmilner/agentic-3d-modeling | Harness, loop, scoring, analysis, report scripts; per-run `summary.json` + `scores/` |
-| Presentation slides | `[TODO: Google Slides URL]` | Final demo deck |
+| Presentation slides | https://docs.google.com/presentation/d/1ZVJEuQyceO5aRR9pZZKWjeSGw6LdllTAnFVmg70hqYo/view | Final demo deck (Google Slides) |
 | Full run outputs | [`cs329z_runs_no_glb.zip`](https://drive.google.com/file/d/1_ylA4BeJvzOulE_xrkcNEUwTzggTSVc_/view?usp=sharing) (Google Drive, Stanford login, 16.5 GB) | Every `runs/<id>/`: creator prompts and responses, scripts per stage, judge verdicts, feedback renders, eval renders, scores, `usage.csv`. Leaves out the `.glb` meshes (~50 GB), which `harness/score_run.py` rebuilds from the stage scripts |
 | Interactive gallery: "Shapes across runs" | https://claude.ai/artifact/8qVTv2rDwa8Fw749gVYix7?sk=IZRqkOQ_i0X1frVxFtKO9Q | The 60 topology-ladder objects side by side: ground truth, then one column per condition, all starting from the same first running script. Filter by group, switch view angle, shaded or wireframe renders, with Chamfer, bad loop ends and floating parts under each cell |
 | Static gallery | `report/final/gallery/` (in this repo) | Side-by-side panels used in the report and slides |
