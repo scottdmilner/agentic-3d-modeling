@@ -59,3 +59,6 @@ final_demo_spec.pdf
 report/final/final_report_spec.pdf
 Template_for_ICLR_2025_Conference_Submission-2.pdf
 harness/bin/sync_worker.sh
+
+# stale template PDF that ships with the ICLR source; the real paper PDF is linked from ARTIFACTS.md
+report/final/CS329Z_Final_Paper/iclr2025_conference.pdf

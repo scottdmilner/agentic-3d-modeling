@@ -1,0 +1,419 @@
+
+\documentclass{article} % For LaTeX2e
+\usepackage{iclr2025_conference,times}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{listings}
+\lstset{
+basicstyle=\small\ttfamily,
+columns=flexible,
+breaklines=true
+}
+
+
+\title{Improving Tools for Agentic 3D Modeling}
+
+% Authors must not appear in the submitted version. They should be hidden
+% as long as the \iclrfinalcopy macro remains commented out below.
+% Non-anonymous submissions will be rejected without review.
+
+\author{Scott Milner (sdm222)}
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to \LaTeX{} to determine where to break
+% the lines. Using \AND forces a linebreak at that point. So, if \LaTeX{}
+% puts 3 of 4 authors names on the first line, and the last on the second
+% line, try using \AND instead of \And before the third author name.
+
+\newcommand{\fix}{\marginpar{FIX}}
+\newcommand{\new}{\marginpar{NEW}}
+
+\iclrfinalcopy % Uncomment for camera-ready version, but NOT for submission.
+\begin{document}
+
+
+\maketitle
+
+\begin{abstract}
+Recent LLMs have shown ability in traditional 3D modeling. We build on Google's 3DCodeBench to probe a non-frontier VLM's ability (Gemini 3.6-Flash) and propose a VLM-as-a-judge system to improve the results. We examine different mitigations for three different failure modes and explore new metrics for evaluating a successful generation. We explore methods of pushing a model towards good topology suitable for use in 3D content creation. 
+\end{abstract}
+
+
+\section{Introduction}
+
+\subsection{Why 3D Modeling?}
+In current research, there are several methods for generating 3D mesh data with machine learning under active development. These include 
+
+\begin{itemize}
+    \item Volumetric diffusion, followed by a meshing algorithm
+    \item 3D gaussian splats and similar techniques that use optimization on clouds of simple primitives
+    \item 3D modeling via the APIs of Blender or similar modeling toolkits
+\end{itemize}
+
+We examine the third option. Since every Blender tool available to a user has a corresponding API call, an LLM can write a Python script that performs nearly any sequence of actions a human can take. In addition to being usable in standard 3D software, these outputs are, by definition, fully procedural, since the entire model provenance is kept in the script and can be tweaked at any time. This is a desirable property that combines the flexibility of Blender's robust destructive modeling toolkit with an agent's flexibility and Python's reproducibility in a way that would be time-consuming for a human to produce equivalent work.
+
+In addition to these proceduralism properties, agentic 3D modeling will often produce meshes that are cleaner and easier to work with than those from meshing the outputs of diffusion and splatting methods. Altogether, these benefits make agentic 3D modeling an avenue worth pursuing. 
+
+For our experiments, we chose to use Gemini 3.6-Flash. Frontier models have made significant advances in 3D modeling capabilities and we wanted to explore how we could improve the output of a cheaper model via an agentic system. Additionally, 3DCodeBench~\citep{gao2026codebench} has results from Gemini 3.5-Flash, a model in the same generation that we can compare our results directly against. 
+
+\subsection{3D Modeling Errors}
+The 3D modeling errors of Gemini 3.6-Flash ("the model") fall broadly into three categories:
+
+\begin{enumerate}
+    \item \textbf{API failure:} Blender and its users have been on the internet for two decades, and Blender's API changes much quicker than other 3D softwares. This causes frequent confusion on which API call to make. When attempting one-shot Blender Python scripts, the script is error-free only 57.5\% of the time. Giving the agent up to 3 attempts to write a correct script raised the success rate to 98\%.
+    \item \textbf{Wrong shape:} The model's script will usually create \textit{something} for each component of the target (ie for an animal, legs, eyes, body, etc; for a couch, armrests, cushions, body, legs), but the relative scale and shape of the components to each other can be significantly off. 
+    \item \textbf{Poor structure:} Frequently, the components the script creates will not actually be touching each other, creating a collection of floating pieces instead of a single model. This not only looks incorrect, but can also cause problems in downstream application like physics simulation or performance-oriented situations where many of the meshes triangles are wasted in hidden parts of the model. 
+\end{enumerate}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{fig1.png}
+    \caption{Error categories: 1. API failure 2. Wrong shape 3. Poor structure}
+    \label{fig:failure}
+\end{figure}
+
+The first of these is a fairly simple fix, as iterative coding with agents is well-established and Blender's API does have documentation. The other two are the more interesting problem. 
+
+\begin{wrapfigure}{r}{0.6\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{fig_box_modeling.png}
+    \caption{Primitive vs. box modeling. (a) Primitive modeling leaves interpenetrating and disconnected parts. (b) Box modeling grows the same chair from a single box, giving one connected mesh. (c) The box-modeling operations we expose to the agent. Orange marks the faces selected (before) and created (after).}
+    \label{fig:box_modeling}
+\end{wrapfigure}
+
+We argue that the latter two errors come from the model's preference for \textit{primitive modeling} instead of \textit{box modeling} techniques. In primitive modeling, the model creates a series of 3D primitives (ex. cube, sphere, cylinder) and then stretches, squashes, and arranges them into the shape it is trying to create. By contrast, in box modeling the agent uses operations like extrusion, insets, sweeping, and union. Layering box modeling operations on top of primitives allows for a complexity of shape that helps fix issue \#2, and forming the shape via box modeling operations on a single primitive fixes \#3 by limiting the number of primitives and improves connectivity by definition.
+
+We also note that primitive modeling is not inherently bad in all cases: CAD applications where exact form and volume are prioritized over mesh topological properties benefit from primitive modeling's precision. We choose to examine box modeling because of its benefits in downstream applications like animation and video games. 
+
+We want to incentivize creating models with good "quad topology": 3D polyhedra that have primarily 4-sided faces, and whose vertices primarily have a valence of 4. Meshes with quad topology have a continuous limit surface under Catmull-Clark subdivision and respond better to deformers commonly used in 3D rigging, important properties for animation and rendering. Preferring box modeling over primitive modeling is a component in promoting this.
+
+\subsection{Research Questions}
+
+\begin{enumerate}
+    \item \textbf{Tools:} Does a reminder of the modern Blender API and a set of box-modeling helper functions improve first-attempt executibility and model quality?
+    \item \textbf{Feedback:} Does a separate judge agent improve the shape and structure of the model? Do different types of renders improve the feedback the judge gives?
+\end{enumerate}
+
+\section{Related Work}
+
+We base our work off of 3DCodeBench~\citep{gao2026codebench}, a benchmark from Google that asks agents to model objects from a simple text prompt, then grades the results against ground truth models based on 2D embedding similarity (DINO~\citep{simeoni2025dinov3}),  3D embedding similarity (Uni3D) and shape similarity (chamfer distance). 3DHarnessBench~\citep{harnessbench2026} is a similar, more recent work that provides more tools to the modeling agent, and defines some useful additional metrics like using Betti numbers as a connectivity similarity metric, and uses a modified chamfer distance formula that accounts for different orientations between the generated model and the ground truth. Unfortunately, some of 3DHarnessBench's tools allow the agent to directly query the ground truth and pair it with unlimited attempts, so it does not represent a good baseline for our work. We will use 3DCodeBench as a reference point, and use its library of ground truth prompt/model pairs for our experiments.
+
+\section{Methods}
+
+\subsection{Task Formalization}
+The agent system is given a \textbf{plain-text prompt} asking it to create a 3D model of an object. The prompt has a couple sentences of detail about the object. The agent is expected to produce the 3D model as a Python script that generates a model in the Blender scene graph when run by the Blender binary. Examples:
+
+\begin{quote}
+    \textit{Beetle} \\ \\
+    A large beetle rendered as a textured 3D model. The creature has a broad, flat oval body with a dark brown to deep burgundy elytra (wing covers) featuring swirling organic patterns in vivid magenta-pink and dark crimson. The head is small and rounded with a prominent pair of large curved mandibles or horns projecting forward — dark reddish-brown with a slightly glossy surface. Six slender, articulated legs extend from beneath the body, each with pointed tips. The exoskeleton has a low surface roughness with subtle iridescence on the wing covers.
+\end{quote}
+
+\begin{quote}
+    \textit{ArmChair} \\ \\
+    A 3D model of an upholstered armchair rendered from an elevated three-quarter perspective, featuring a boxy frame with two raised armrests, a cushioned seat, a slightly reclined backrest, and a separate matching footrest or ottoman extending from the front.
+\end{quote}
+
+\subsection{Agent Environment}
+The creator agent writes a full script per turn. This matches 3D code bench~\citep{gao2026codebench} and significantly reduces the number of agent calls (though each call uses more tokens). The creator agent cannot make tool calls to get intermediate feedback, it only receives prompts, judge feedback, and statistics, and returns only a script.
+
+The judge agent writes one report per turn. It receives renders of the object and objective statistics (ie bounding box, floating piece count) and returns written feedback.
+
+\subsection{Agent Loop}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.8\linewidth]{image.png}
+    \caption{The agent system loop}
+    \label{fig:system_loop}
+\end{figure}
+
+The creator agent gets three chances at writing a Blender script that runs without erroring out. The judge then gets three chance to provide feedback to the model. At any point it may deem the existing 3D model "good enough" and break the loop.
+
+\subsection{Metrics}
+
+
+\begin{itemize}
+    \item Similar to 3DCodeBench, we use DINOv3~\citep{simeoni2025dinov3} cosine similarity between renders of the ground truth and our meshes to compare visual similarity. Higher is better.
+    \item Chamfer distance measures shape similarity. Following 3DCodeBench, we sample 8{,}192 points on the surface of each mesh, normalize both point clouds to the unit sphere, and compute the symmetric squared Chamfer distance. The generated object may face a different direction than the ground truth, so the metric is minimized over rotations. However, 3DCodeBench's implementation rotates about the wrong axis: the meshes are stored Y-up, but it rotates about Z, so its candidate orientations lay the object on its side or turn it upside down and never spin it on a turntable. We correct this by taking the minimum over four turntable rotations about the vertical axis ($0^\circ$, $90^\circ$, $180^\circ$, $270^\circ$):
+\[
+\mathrm{CD}_{\text{ty}} = \min_{\theta \in \{0^\circ, 90^\circ, 180^\circ, 270^\circ\}} \mathrm{CD}\!\left(R_y(\theta)\, m,\; m_{\text{GT}}\right).
+\]
+This forgives the facing direction but still requires the object to be upright. The correction matters: a correctly built fork scores 0.584 under the upstream metric and 0.008 with turntable yaw, and the upstream metric picks an upside-down orientation as the best match for 32 of 97 objects. Chamfer distance compares surfaces only, so it does not notice when parts float or interpenetrate. Lower is better.
+    \item Floating part count measures how many pieces of the mesh are disconnected from the others. A good mesh will not have any disconnected parts. We also compute the island count, which will catch when multiple pieces of the mesh (an "island") are floating together. Lower is better.
+    \item To measure how ``quad-topology-like'' a mesh is, we trace every edge loop on it, the way an artist's loop-cut tool would. A loop continues through a vertex only if the vertex has four edges and touches only quads; otherwise the loop ends there. A loop that closes on itself, ends on an open boundary, or ends at an all-quad pole of valence 3 or 5 (like the corners of a cube) is fine. A loop that ends at a high-valence vertex or next to a non-quad face counts as a \emph{bad termination}. We report bad terminations per 100 edges; lower is better (Figure~\ref{fig:topology-metrics}).
+    \item We also count high-valence vertices. In good quad topology most vertices have valence $4$, and $3$ or $5$ is acceptable where the surface changes direction. We report the share of vertices with valence $\geq 6$ ($\geq 5$ on an open boundary), such as the centers of triangle fans and the poles of UV spheres; lower is better.
+\end{itemize}
+
+\begin{figure}%{r}{0.6\linewidth}
+    \centering
+    \includegraphics[width=0.5\linewidth]{topology.png}
+    \caption{Understanding quad topology}
+    \label{fig:topology-metrics}
+\end{figure}
+
+\section{Experiments}
+
+All of our experiments use Gemini 3.6 Flash for both the creator and the judge model. We ran ten ablations, detailed below:  
+
+\begin{itemize}
+    \item \textbf{Single attempt}: The creator's first script, with no feedback of any kind. These measure the model's ability to one-shot the script, and therefore have a much higher failure rate.
+    \item \textbf{Error retries}: If the script crashes, the creator gets the error message and retries, up to 2 times. This is the starting point for every judged ablation.
+    \item \textbf{Error retries + self-critique}: Following 3DCodeBench's protocol~\citep{gao2026codebench}, we skip the judge model and instead prompt the creator to critique itself up to 2 times.
+    \item \textbf{Judge, renders only}: Our standard harness loop: the judge sees four renders of the model and provides critique to the creator.
+    \item \textbf{Judge + part facts}: The judge and creator both see statistics about the model (bounding box, connected parts count, island count, penetrating part fraction, buried surface area, and a list of Blender objects that are floating parts) in addition to their standard input. 
+    \item \textbf{Judge + clay renders}: The judge receives standardized clay renders and part-ID colorized renders instead of whatever material the agent applied (or forgot to apply, leading to a pure black or pure white render). (Figure ~\ref{fig:clay})
+    \item \textbf{... + API docs}: The creator agent is given a reminder prompt ($\sim$4.7k tokens) with notes about common pitfalls with the Blender 5.0 API (prompt comes from 3DCodeBench~\citep{gao2026codebench}).
+    \item \textbf{... + helpers}: The creator agent is given a library of modelling functions loaded before every script: box, extrude, inset, lathe, sweep, attach, union, mirror, smooth, bevel. Its documentation goes in the prompt and includes good-practice advice such as "one connected mesh per part".
+\end{itemize}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{clay.png}
+    \caption{Clay and part-ID renders}
+    \label{fig:clay}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Only outputs that successfully executed are scored. $n$: executed, scored instances. exec: share of categories whose script ran and produced a mesh. CD-ty: median Chamfer distance to the ground truth after a turntable-yaw search. DINOv3-c: mean DINOv3 image similarity to the ground-truth renders (re-centered). float: mean number of parts touching no other part. pen: mean share of parts that penetrate another part. badloop: median edge loops ending at a bad vertex, per 100 edges. hi-val: median share of vertices with high valence ($\geq$6 interior, $\geq$5 boundary). \$/inst: mean API cost per category (USD), including all earlier stages. Arrows give the better direction.}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Condition & $n$ & exec$\uparrow$ & CD-ty$\downarrow$ & DINOv3-c$\uparrow$ & float$\downarrow$ & pen$\downarrow$ & badloop$\downarrow$ & hi-val$\downarrow$ & \$/inst$\downarrow$ \\
+\midrule
+Single attempt & 122 & 0.575 & 0.0227 & 0.534 & 1.98 & 0.229 & 19.42 & 0.0009 & 0.059 \\
+Error retries & 208 & 0.981 & 0.0254 & 0.530 & 1.68 & 0.238 & 20.92 & 0.0009 & 0.081 \\
+Error retries + self-critique & 208 & 0.981 & 0.0258 & 0.554 & 1.23 & 0.235 & 19.62 & 0.0007 & 0.126 \\
+Judge, renders only & 208 & 0.981 & 0.0260 & 0.545 & 0.50 & 0.237 & 19.94 & 0.0011 & 0.116 \\
+Judge + part facts & 208 & 0.981 & 0.0254 & 0.540 & 0.30 & 0.263 & 20.41 & 0.0009 & 0.106 \\
+Judge + clay renders & 208 & 0.981 & 0.0251 & 0.544 & 0.84 & 0.240 & 18.74 & 0.0011 & 0.115 \\
+Single attempt + API docs & 147 & 0.693 & 0.0221 & 0.544 & 1.36 & 0.177 & 15.41 & 0.0008 & 0.063 \\
+Error retries + API docs & 211 & 0.995 & 0.0233 & 0.533 & 2.86 & 0.204 & 15.41 & 0.0009 & 0.078 \\
+Single attempt + helpers & 153 & 0.722 & 0.0231 & 0.525 & 0.70 & 0.296 & 14.04 & 0.0006 & 0.062 \\
+Error retries + helpers & 210 & 0.991 & 0.0234 & 0.518 & 0.83 & 0.284 & 13.92 & 0.0006 & 0.077 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\section{Analysis}
+
+
+\paragraph{Statistical tests.}
+All comparisons are paired: both conditions are evaluated on the same objects, and judge and self-critique conditions also start from the same error-retry script for each object, so they differ only in the review rounds. For each metric we count the objects on which one condition is better, worse, or tied, and report these as better/worse counts (e.g.\ 62/36). We test them with a two-sided exact sign test, dropping ties. Objects whose final scripts are byte-identical in both conditions count as ties. For executability we use an exact McNemar test. Where a condition has two samples, we average each object's metrics over the samples before testing. Effect sizes are mean paired differences with 95\% bootstrap confidence intervals over objects (10{,}000 resamples). Before collecting any data, we fixed an analysis plan for each experiment, with its primary and secondary metric families, and we apply Holm--Bonferroni correction within each family; the plans, timestamps and any amendments are in our code. Analyses not in a plan are labelled post hoc or exploratory.
+
+\subsection{Tools fix first attempts}
+\label{sec:rq1}
+
+\paragraph{Error feedback saturates final executability.}
+Gemini 3.6 Flash's first script runs on 57.5\% of categories. Giving it the traceback and up to two retries raises this to 98.1\%: retries rescue 86 of the 90 first-attempt failures. This reproduces 3DCodeBench's finding for the previous model generation (0.479 to 0.946)~\citep{gao2026codebench}. We therefore treat error retries as part of every condition and ask whether tools can move the \emph{first} attempt, which determines how many calls, tokens and seconds a working object costs.
+
+\paragraph{The API reference prompt and the modelling helpers both raise first-attempt executability.}
+Adding the upstream Blender 5.0 API reference to the creator's prompt raises first-attempt executability from 57.5\% to 69.3\% (+11.8 points, 95\% CI [+3.3, +20.3]; 58 categories gained, 33 lost, $p=0.012$). The modeling helpers raise it to 72.2\% (62 gained, 31 lost, $p=0.010$).
+
+Invented API calls, functions or arguments that do not exist in Blender 5.0, are the largest category of first-attempt failure (45 of 90); with the API reference prompt they halve to 23. API drift, calls that existed in an older Blender version, falls less (28 to 22). The reference also reduces the number of creator calls needed to reach a running script (1.56 to 1.36, $p=0.010$), but the roughly 4.7k extra prompt tokens offset the savings, so the cost to reach a running script is unchanged. Once retries have run, both conditions execute almost everything, and shape and part structure at that stage do not differ from the plain error-retry condition.
+
+The helpers have a broader effect. Besides executability, objects built with the helper library in the prompt are closer to the ground truth on Chamfer distance in 124 categories and further in 82 ($p=0.021$), with no loss in material-independent image similarity (clay DINOv3 102/101). The helpers' main target, cleaner topology, is not significant after correction (bad loop ends 110/88, Holm $p>0.1$; manufactured 60/37, $p=0.10$). A likely reason is adoption: only 25.9\% of scripts call any helper. In an exploratory split, scripts that do use helpers have far fewer bad loop ends (38/13, $p=0.0006$) but unchanged shape. Since the helper documentation also contains generic modelling advice (``one connected mesh per part, no gaps or overlaps''), the shape gain
+may come from the advice rather than the functions.
+
+\subsection{A separate judge fixes floating pieces; what the judge sees does not matter}
+\label{sec:rq2}
+
+\paragraph{The judge reliably removes floating parts and slightly improves shape.}
+All judge turns start from the identical error-retry script for each object and differ only in the review rounds that follow. Comparing each judge condition with its own starting script, the judge removes floating parts in every condition (judge with part facts: 19 objects improved, 4 worsened, $p=0.005$; renders only: 14/2, $p=0.008$). Shape also improves, but the effect is small. With renders only, Chamfer distance improves in 62 objects and worsens in 36 ($p=0.011$) and DINOv3 similarity in 64 vs 34 ($p=0.006$), but the mean Chamfer change is only about $-0.003$. The judge's main reliable contribution is therefore to assembly, not to the overall form of the object.
+
+\paragraph{A separate judge is no better than the benchmark's own self-critique.}
+3DCodeBench's own visual feedback stage~\citep{gao2026codebench} has the creator critique renders of its own object and rewrite the script, with no separate judge. To test whether separating the roles matters, we ran this protocol verbatim from the same starting scripts, with the same model, objects and metrics, against a judge given renders only. The result is null. Self-critique beats the judge on Chamfer distance in 77 objects and loses in 88 (Holm
+$p=0.87$), and on DINOv3 similarity 84 vs 81 ($p=0.88$). Floating parts (11/10) and islands (15/13) do not differ either.
+
+The processes differ even though the outcomes do not. Self-critique revises 71\% of objects against the judge's 41\%, and 41 of its rewrites crashed and were reverted, because the upstream protocol does not retry failed fixes. It also removes floating parts by deleting them more often than the judge (9 objects vs 3). Self-critique is also more expensive: in a post hoc comparison it cost more for 145 objects and less for 62
+($p<10^{-8}$), \$0.045 vs \$0.034 per object for the review rounds. The judge acts as a cheap gatekeeper. It runs at low thinking effort, accepts most objects outright, and so triggers a full rewrite for only 86 objects, while self-critique makes a full creator call with images for every check. This comparison is between protocols, not between one and two agents: the protocols also differ in the number of rounds, retries on failed fixes and prompts.  We interpret this as showing that a separate judge is a reasonable design choice at lower cost, not that it is the cause of the judge's gains.
+
+\paragraph{Measured part facts and diagnostic renders do not change shape.}
+We then varied what the judge sees; Adding measured facts about the object's own parts (floating parts, islands, penetrations, with the location of each floating part) leaves shape unchanged head to head: Chamfer 54/53 and DINOv3 55/52 (both $p=1$). Replacing the shaded renders with clay, orthographic and part-coloured renders is also null (Chamfer 52/62, $p=0.80$; DINOv3 53/61, $p=0.80$). The quad-flow metrics are null in both comparisons.
+
+The facts do change \emph{how} gaps are fixed. Without facts, fewer parts penetrate another part (36 objects lower, 19 higher, $p=0.060$), mostly in manufactured objects (21/6, $p=0.006$). With facts, the judge more often asks the creator to embed a floating part in its neighbour (Section~\ref{sec:analyses}), which removes the gap at the cost of overlap. Penetration has no preferred direction under our part-structure ordering, since sinking a floating part into its support is a legitimate fix, so we read this as a difference in behaviour, not a harm.
+
+\subsection{Topology is a signal problem}
+\label{sec:rq3}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.75\linewidth]{hero.png}
+    \caption{Topology repair}
+    \label{fig:hero}
+\end{figure}
+
+None of the judge conditions improves topology: across the judge loop, bad loop ends improve in 39 objects and worsen in 26, which is not significant, and the judge never raises topology in its feedback (Section~\ref{sec:analyses}). This could mean the model cannot build clean quad topology, or that nothing in the loop asks it to. To distinguish the two, we ran a capability ladder on a 60-object subset (30 organic, 30 manufactured, all reliable), changing only the signal while keeping the model and objects fixed.
+% [verify] how the 60 were chosen (harness/topology_ladder_60.txt; PAPER_NOTES §3 ladder entry).
+
+\paragraph{Asking is enough to move topology.}
+Simply instructing the creator to model with clean quad topology reduces bad loop ends in 40 objects and increases them in 10 ($p=5\times10^{-5}$), with shape unchanged. The capability was there; the default prompt did not ask for it.
+
+\paragraph{Measuring helps more.}
+Giving the creator measured topology facts about its own mesh, with up to two repair rounds and keeping a repair only if its own bad loop ends drop, improves 49 of 57 objects and reduces mean bad loop ends from 40.2 to 3.1 per 100 edges.
+
+An obvious concern is that the agent improves topology by simplifying the mesh. A post hoc audit of the 49 repaired objects finds that fine-detail metrics are flat (clay DINOv3 23/26, normal consistency 26/23). Ten of the 49 cross a fixed detail-loss threshold, roughly matched by objects that gain detail by the same amount, but the face count collapses for some objects (below half of the original in 7), and a few visibly lose detail (the pineapple's clay similarity drops by 0.23, the fish's by 0.12; Figure~\ref{fig:failure}). Most repairs do not trade detail for topology, but a detail guard would be needed before using this in practice.
+
+\paragraph{Topology facts also work inside the judge loop.}
+The repair condition above has two advantages: it keeps a repair only if it lowers the very metric the facts report, and it runs after the judge has finished, so nothing else competes for the creator's attention. To test whether the signal still works without either advantage, we added the same topology facts to the judge's feedback in every round, without a keep rule, while the judge continued to ask for shape changes. We compared this against the same judge without topology facts. Bad loop ends improve in 48 objects and worsen in 3 ($p=4\times10^{-11}$), and high-valence vertices in 33 vs 11
+(Holm $p=0.0013$). Shape is unchanged (Chamfer 27/25, DINOv3 26/26, both $p=1$). Compared with each object's starting script, mean bad loop ends fall from 40.2 to 8.5 per 100 edges (median 22.4 to 0.09). That is less than the drop to 3.1 under dedicated repair, so competing feedback costs some of the improvement, but most of it survives. In manufactured objects, bad loop ends improve significantly but high-valence vertices do not ($p=0.50$). These rewrites also merge parts: parts per object fall in 22
+objects and rise in 7, and penetration rises in 20 and falls in 6 (both Holm $p=0.016$), consistent with separate primitives being rebuilt as connected meshes. The arm chair in Figure~\ref{fig:gallery} is an example, going from scattered pieces to a coherent chair.
+
+\subsection{Analyses: failure modes and how they are fixed}
+\label{sec:analyses}
+
+\paragraph{What the judge asks for.}
+We classified the 1,239 issues raised by the judge across runs. Floating parts make up 30\%, shape complaints 22\% and missing parts 17\%; no issue is about material or color, so the judge follows its geometry-only instruction. The judge never raises topology. Issues about missing parts and shape are followed by shape gains, whereas floating-part issues fix the count without improving
+shape. Repeated complaints are common: 23\% of issues in later rounds repeat a complaint from the previous round, (35\% among floating-part complaints), so the creator often needs more than one attempt to fix a gap.
+% [verify] which renders the judge sees when it ignores material (Cycles default vs clay).
+
+\paragraph{Is the judge informative?}
+The judge sends back the objects that are actually worse: at the first round, objects it rejects have a higher median Chamfer distance than those it accepts (0.034 vs 0.022, $p=0.010$). Without facts, the change in its score between rounds tracks real changes in shape and image similarity; with facts, the score change is decoupled from shape, consistent with the facts steering it toward the named defect rather than the overall object. The judge is therefore a useful filter for which objects need work, even though the fixes it prompts are modest.
+
+\paragraph{Cost.}
+Our full loop costs \$0.106 per object at 2026 prices, including the shared first attempt and retries, compared with \$0.12--0.68 per object for the coding agents in prior work (Figure~\ref{fig:cost}). This is not a quality-per-dollar comparison, since the settings differ, but it shows the loop is cheap enough to run at benchmark scale.
+
+
+\subsection{Conclusion}
+
+Topology is a signal problem
+
+judges feedback is not yet saturated so varying input doesn't matter, the issues are big enough it can't use the extra detail yet, also I used a weak vlm as the judge
+
+future work: different costs of judge and creator model; better models
+
+
+
+\bibliography{iclr2025_conference}
+\bibliographystyle{iclr2025_conference}
+
+\appendix
+
+\section{Additional artifacts}
+
+Interactively view renders of the models: \url{https://claude.ai/artifact/8qVTv2rDwa8Fw749gVYix7?sk=IZRqkOQ_i0X1frVxFtKO9Q}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{moremodels.png}
+    \caption{More models generated with our topology-promoting method}
+    \label{fig:placeholder}
+\end{figure}
+
+\section{Full Agent Prompt Text}
+The Creator agent's prompts for creating, Blender 5.0 API reference, and revising broken scripts are unchanged from the 3DCodeBench upstream to match their baseline. 
+
+\subsection{Judge System Prompt}
+\begin{lstlisting}
+You are a 3D modeling reviewer. A separate modeler wrote a Blender Python script to build an object from a text description. You see renders of the result and measured facts about its geometry. You do not edit anything: you critique, and the modeler revises.
+
+Judge the GEOMETRY ONLY. Materials, colors, textures and lighting do not matter and must not be mentioned: the evaluation strips all materials. Judge shape, proportions, part structure, completeness and whether the object reads as the described thing from every view.
+
+Use the measured facts. They are exact, not guesses:
+- "floating parts" are pieces that touch nothing else. Real objects rarely have them; they are almost always a defect (a handle, leaf or button not attached).
+- "penetrating parts" are pieces pushed into other pieces. This is often acceptable (legs sunk into a seat), but extreme cases (hundreds of spikes jammed into a sphere, a part mostly buried inside another) signal a crude assembly.
+- Part ids in the facts match the colors in the part-id renders when those are provided.
+- Bounding-box dimensions are in Blender units (meters); use them to judge proportions against the description.
+
+Be concrete and actionable. Name the part, say what is wrong, and say what to change ("the four legs stop 3 cm below the seat; extend them to z=0.45"), not vague advice ("improve realism"). At most 5 issues, most important first. Do not ask for changes the description doesn't call for.
+
+Set "done": true only if the object clearly matches the description and no high- or medium-severity geometry issue remains. A further revision risks breaking a working script, so don't request one for cosmetic nitpicks.
+
+Respond with ONE JSON object and nothing else (no markdown fences, no prose):
+{
+  "done": <true|false>,
+  "scores": {"prompt_match": <1-10>, "completeness": <1-10>, "proportion": <1-10>, "connectivity": <1-10>, "detail": <1-10>},
+  "summary": "<one sentence>",
+  "issues": [
+    {"part": "<which part>", "problem": "<what is wrong>", "severity": "<high|medium|low>", "suggestion": "<concrete fix>"}
+  ]
+}
+\end{lstlisting}
+
+\subsection{Creator Clean Topology Addendum}
+\begin{lstlisting}
+# === Modeling requirements: clean topology ===
+
+Build the object the way a careful 3D modeler would, with clean quad topology:
+- Model each physical part as ONE connected mesh. Parts that are one piece in a real object (table legs and top,
+  a chair frame, a mug and its handle, a trunk and its branches) should be one mesh, built from a base shape by
+  extruding faces (bmesh.ops.extrude_face_region / extrude_discrete_faces, bmesh.ops.inset_region), not separate
+  primitives pushed into each other. Genuinely separate pieces (cushions, drawers, lids) may be separate objects
+  that touch; never leave gaps between parts that should touch.
+- Use quads: avoid triangles and n-gons. Do not use triangle-fan or n-gon caps (cylinders created with fan or
+  n-gon caps, cones with a center vertex): close round ends with quads, e.g. inset the end ring and fill with a
+  quad strip or grid. Avoid UV spheres (their poles have very high valence); build round forms from a subdivided
+  cube or a quad grid, optionally with a Subdivision Surface modifier on a low-poly quad cage.
+- Keep edge loops continuous: rings around limbs and stems, loops along edges of furniture; avoid poles of
+  valence 6 or more.
+- Round and tubular parts: revolve a profile (a ring of vertices stepped along the axis, quads between rings) or
+  sweep a ring along a path, instead of stacking primitives.
+These requirements are about how you build the geometry; the object must still match the description.
+\end{lstlisting}
+
+\subsection{Creator Tools}
+\begin{lstlisting}
+# === Modeling helpers (already defined in your script; do not redefine or import them) ===
+
+These functions are available in your script's global namespace. They build clean quad topology and make
+parts meet properly. Prefer them over stacking bpy.ops primitives. You can still use plain bpy/bmesh for
+anything they don't cover. All coordinates are world space, Z up. Each returns the bpy object it created or
+changed (attach returns the distance moved).
+
+Building shapes
+- box(size=(sx, sy, sz), location=(x, y, z), segments=(nx, ny, nz), name="Box")
+    Axis-aligned quad box. Use segments > 1 when you will extrude parts of a face (legs, arms, handles).
+- lathe(profile, segments=32, location=(x, y, z), name="Lathe", cap_ends=True)
+    Surface of revolution around local Z. profile = [(radius, z), ...] bottom to top. Vases, bottles, cups,
+    lamp shades, pots, stems, mushroom caps, fruit. Keep end radii > 0 for clean quad caps.
+- sweep(points, radius=0.05, radii=None, segments=12, name="Sweep", cap_ends=True)
+    Round tube along a polyline [(x, y, z), ...]; radii=[...] per point to taper. Branches, stems, handles,
+    pipes, legs, tails, tentacles, wire.
+
+Box modeling (editing an existing mesh)
+- extrude_faces(obj, direction=(0, 0, 1), distance=1.0, select=None, scale=1.0, individual=False)
+    Extrudes the faces that face `direction` (and pass select(center_xyz) -> bool, if given) by `distance`,
+    then scales the new end faces by `scale` (taper). individual=True extrudes each selected face on its own.
+    Example, four table legs from one slab:
+        top = box((1.2, 0.7, 0.05), (0, 0, 0.75), segments=(6, 4, 1))
+        extrude_faces(top, (0, 0, -1), 0.7, select=lambda c: abs(c.x) > 0.45 and abs(c.y) > 0.22, individual=True)
+- inset_faces(obj, direction=(0, 0, 1), thickness=0.05, depth=0.0, select=None)
+    Quad rim inside the selected faces; depth < 0 recesses them (panels, drawer fronts, screens, bowls).
+
+Assembly (no floating or interpenetrating parts)
+- attach(child, parent, direction=(0, 0, -1), gap=0.0)
+    Slides child along direction until it just touches parent. Use it instead of guessing coordinates
+    whenever one part rests on, hangs from, or sticks out of another.
+- union(objects, name=None)
+    Boolean-merges a list of overlapping objects into the first one: one closed mesh with no hidden inner
+    faces. Booleans leave n-gons and break edge loops, so prefer attach() or extruding from one mesh; use
+    union() only when overlapping parts must become one solid. Keep genuinely separate parts (a lid, a
+    drawer) as separate objects that touch.
+
+Modifiers
+- mirror(obj, axis="X", merge=True)   model one half of a symmetric object, mirrored and welded at the seam.
+- smooth(obj, levels=2)               Subdivision Surface + smooth shading on a quad cage (organic shapes).
+- bevel(obj, width=0.02, segments=2)  rounds hard edges (furniture, appliances).
+
+Good practice: model each logical part as one connected quad mesh; put parts in contact (attach) or merge
+them (union) rather than overlapping or leaving gaps; use lathe/sweep for round and tubular parts.
+
+\end{lstlisting}
+
+
+\end{document}
+
+
+
