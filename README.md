@@ -15,6 +15,11 @@ The report is in `report/final/`. Experiment design: `loop_design.md`. Benchmark
 (Chamfer yaw axis, eval-render centering, missing upstream prompts): `harness/3DCODEBENCH_NOTES.md`.
 Links to run data and other artifacts: `ARTIFACTS.md`.
 
+**Full run outputs** (all runs: prompts, responses, stage scripts, judge verdicts, renders, scores, costs; 16.5 GB):
+[`cs329z_runs_no_glb.zip` on Google Drive](https://drive.google.com/file/d/1_ylA4BeJvzOulE_xrkcNEUwTzggTSVc_/view?usp=sharing). Requires a Stanford Google login.
+The `.glb` meshes (~50 GB) aren't in the zip; `harness/score_run.py` rebuilds them from the stage scripts.
+Unzip into the project root to get `runs/<id>/`, which is needed for `--init-from` and for re-scoring.
+
 ## Layout
 
 | Path | What |
@@ -120,7 +125,7 @@ Other conditions use the same command with a different config. See `loop_design.
 | SC: upstream-style self-critique | `SC_upstream_or.yaml` |
 
 The ablations start from the same first running script as L1. To do this, pass
-`--init-from runs/20261209T020459Z_L1_g36flash_212` (this needs that run's full outputs, see `ARTIFACTS.md`).
+`--init-from runs/20261209T020459Z_L1_g36flash_212` (this needs that run's full outputs from the Drive zip above).
 
 ## Reproducing the paper's numbers
 

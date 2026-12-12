@@ -7,7 +7,7 @@ Links to the evidence behind the report. Every number in the report traces to a 
 | Code (this repo) | https://github.com/scottdmilner/agentic-3d-modeling | Harness, loop, scoring, analysis, report scripts; per-run `summary.json` + `scores/` |
 | Final report (PDF) | `[TODO]` | |
 | Presentation slides | `[TODO: Google Slides URL]` | Final demo deck |
-| Full run outputs | `[TODO: Google Drive URL]` (`cs329z_runs_no_glb.zip`) | Every `runs/<id>/`: creator prompts and responses, scripts per stage, judge verdicts, feedback renders, eval renders, scores, `usage.csv`. Leaves out the `.glb` meshes (~50 GB), which `harness/score_run.py` rebuilds from the stage scripts |
+| Full run outputs | [`cs329z_runs_no_glb.zip`](https://drive.google.com/file/d/1_ylA4BeJvzOulE_xrkcNEUwTzggTSVc_/view?usp=sharing) (Google Drive, Stanford login, 16.5 GB) | Every `runs/<id>/`: creator prompts and responses, scripts per stage, judge verdicts, feedback renders, eval renders, scores, `usage.csv`. Leaves out the `.glb` meshes (~50 GB), which `harness/score_run.py` rebuilds from the stage scripts |
 | Gallery | `report/final/gallery/` (in this repo) | Side-by-side panels used in the report and slides |
 
 ## Runs in the main results table
