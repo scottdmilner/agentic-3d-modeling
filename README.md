@@ -20,6 +20,8 @@ Links to run data and other artifacts: `ARTIFACTS.md`.
 The `.glb` meshes (~50 GB) aren't in the zip; `harness/score_run.py` rebuilds them from the stage scripts.
 Unzip into the project root to get `runs/<id>/`, which is needed for `--init-from` and for re-scoring.
 
+**Interactive gallery** of results across conditions: [Shapes across runs](https://claude.ai/artifact/8qVTv2rDwa8Fw749gVYix7?sk=IZRqkOQ_i0X1frVxFtKO9Q).
+
 ## Layout
 
 | Path | What |
